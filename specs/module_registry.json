@@ -1,0 +1,408 @@
+{
+  "status": "append_only_stage_locks",
+  "modules": [
+    {
+      "module_name": "span_data",
+      "module_version": "1.0.0",
+      "lock_stage": "1",
+      "status": "locked",
+      "source_files": [
+        "scfc_lora/span_data.py",
+        "scfc_lora/span_prompt.py",
+        "scfc_lora/generative_span.py",
+        "scfc_lora/span_metrics.py",
+        "scripts/run_promptfree_span.py"
+      ],
+      "tests": [
+        "PYTHONPATH=. python -m pytest -q"
+      ],
+      "test_exit_code": 0,
+      "dependencies": [],
+      "smoke": "artifacts/scfc_stage1_scierc_span_smoke"
+    },
+    {
+      "module_name": "prompt",
+      "module_version": "1.0.0",
+      "lock_stage": "1",
+      "status": "locked",
+      "source_files": [
+        "scfc_lora/span_data.py",
+        "scfc_lora/span_prompt.py",
+        "scfc_lora/generative_span.py",
+        "scfc_lora/span_metrics.py",
+        "scripts/run_promptfree_span.py"
+      ],
+      "tests": [
+        "PYTHONPATH=. python -m pytest -q"
+      ],
+      "test_exit_code": 0,
+      "dependencies": [],
+      "smoke": "artifacts/scfc_stage1_scierc_span_smoke"
+    },
+    {
+      "module_name": "generative_core",
+      "module_version": "1.0.0",
+      "lock_stage": "1",
+      "status": "locked",
+      "source_files": [
+        "scfc_lora/span_data.py",
+        "scfc_lora/span_prompt.py",
+        "scfc_lora/generative_span.py",
+        "scfc_lora/span_metrics.py",
+        "scripts/run_promptfree_span.py"
+      ],
+      "tests": [
+        "PYTHONPATH=. python -m pytest -q"
+      ],
+      "test_exit_code": 0,
+      "dependencies": [],
+      "smoke": "artifacts/scfc_stage1_scierc_span_smoke"
+    },
+    {
+      "module_name": "span_metrics",
+      "module_version": "1.0.0",
+      "lock_stage": "1",
+      "status": "locked",
+      "source_files": [
+        "scfc_lora/span_data.py",
+        "scfc_lora/span_prompt.py",
+        "scfc_lora/generative_span.py",
+        "scfc_lora/span_metrics.py",
+        "scripts/run_promptfree_span.py"
+      ],
+      "tests": [
+        "PYTHONPATH=. python -m pytest -q"
+      ],
+      "test_exit_code": 0,
+      "dependencies": [],
+      "smoke": "artifacts/scfc_stage1_scierc_span_smoke"
+    },
+    {
+      "module_name": "training_runner",
+      "module_version": "1.0.0",
+      "lock_stage": "1",
+      "status": "locked",
+      "source_files": [
+        "scfc_lora/span_data.py",
+        "scfc_lora/span_prompt.py",
+        "scfc_lora/generative_span.py",
+        "scfc_lora/span_metrics.py",
+        "scripts/run_promptfree_span.py"
+      ],
+      "tests": [
+        "PYTHONPATH=. python -m pytest -q"
+      ],
+      "test_exit_code": 0,
+      "dependencies": [],
+      "smoke": "artifacts/scfc_stage1_scierc_span_smoke"
+    },
+    {
+      "module_name": "evaluation_audit",
+      "module_version": "1.0.0",
+      "lock_stage": "1",
+      "status": "locked",
+      "source_files": [
+        "scfc_lora/span_data.py",
+        "scfc_lora/span_prompt.py",
+        "scfc_lora/generative_span.py",
+        "scfc_lora/span_metrics.py",
+        "scripts/run_promptfree_span.py"
+      ],
+      "tests": [
+        "PYTHONPATH=. python -m pytest -q"
+      ],
+      "test_exit_code": 0,
+      "dependencies": [],
+      "smoke": "artifacts/scfc_stage1_scierc_span_smoke"
+    },
+    {
+      "module_name": "independent_lora",
+      "module_version": "1.0.0",
+      "lock_stage": "2",
+      "status": "locked",
+      "source_files": [
+        "scfc_lora/independent_lora.py",
+        "scripts/run_independent_official.py"
+      ],
+      "tests": [
+        "CUDA_VISIBLE_DEVICES=3 PYTHONPATH=. python -m pytest -q -> 29 passed in 61.26s"
+      ],
+      "test_exit_code": 0,
+      "dependencies": {
+        "span_data": "1.0.0",
+        "prompt": "1.0.0",
+        "generative_core": "1.0.0",
+        "span_metrics": "1.0.0",
+        "evaluation_audit": "1.0.0"
+      },
+      "locked_at": "2026-11-04T18:30:43",
+      "lock_basis": "trainable-parameter, base/lm_head freeze, adapter isolation, save/reload deterministic generation, seed-only config difference, end-to-end smoke"
+    },
+    {
+      "module_name": "shared_baseline",
+      "module_version": "1.0.1",
+      "lock_stage": "3",
+      "status": "locked",
+      "source_files": [
+        "scfc_lora/shared_baseline.py"
+      ],
+      "tests": [
+        "CUDA_VISIBLE_DEVICES=\"\" PYTHONPATH=. python -m pytest -q -> 53 passed, 6 skipped (GPU-only tests skipped)"
+      ],
+      "test_exit_code": 0,
+      "dependencies": {
+        "lora_composition": "1.0.0",
+        "parameter_ops": "1.0.0"
+      },
+      "locked_at": "2026-11-04T20:22:10",
+      "lock_basis": "D002/D003/Sequential/K-Merge/Share construction and determinism tests",
+      "version_history": [
+        {
+          "from": "1.0.0",
+          "to": "1.0.1",
+          "reason": "pre-first-formal-use fix; no official run depended on the module yet",
+          "at": "2026-11-04T20:22:10"
+        }
+      ]
+    },
+    {
+      "module_name": "scene_router",
+      "module_version": "1.0.0",
+      "lock_stage": "3",
+      "status": "locked",
+      "source_files": [
+        "scfc_lora/scene_router.py"
+      ],
+      "tests": [
+        "CUDA_VISIBLE_DEVICES=\"\" PYTHONPATH=. python -m pytest -q -> 53 passed, 6 skipped (GPU-only tests skipped)"
+      ],
+      "test_exit_code": 0,
+      "dependencies": {
+        "lora_composition": "1.0.0"
+      },
+      "locked_at": "2026-11-04T18:57:29",
+      "lock_basis": "mean-then-normalize prototype, cosine routing, top-k, save/replay tests"
+    },
+    {
+      "module_name": "function_signature",
+      "module_version": "1.0.1",
+      "lock_stage": "4",
+      "status": "locked",
+      "source_files": [
+        "scfc_lora/function_signature.py"
+      ],
+      "tests": [
+        "PYTHONPATH=. python -m pytest tests/test_signature_projection.py -q"
+      ],
+      "test_exit_code": 0,
+      "dependencies": {
+        "lora_composition": "1.0.0",
+        "shared_baseline": "1.0.0"
+      },
+      "locked_at": "2026-11-04T20:22:10",
+      "lock_basis": "position formula, exact 1/16 sparse projection, linearity <1e-5, 65536 signature shape, reproducibility",
+      "version_history": [
+        {
+          "from": "1.0.0",
+          "to": "1.0.1",
+          "reason": "pre-first-formal-use fix; no official run depended on the module yet",
+          "at": "2026-11-04T20:22:10"
+        }
+      ]
+    },
+    {
+      "module_name": "scfc_projection",
+      "module_version": "1.0.1",
+      "lock_stage": "4",
+      "status": "locked",
+      "source_files": [
+        "scfc_lora/scfc_projection.py"
+      ],
+      "tests": [
+        "PYTHONPATH=. python -m pytest tests/test_signature_projection.py tests/test_scfc_modules.py -q"
+      ],
+      "test_exit_code": 0,
+      "dependencies": {},
+      "locked_at": "2026-11-04T21:17:00",
+      "lock_basis": "FISTA coefficient-relative stopping, eta grid, signed coefficients, coverage and parameter least squares",
+      "version_history": [
+        {
+          "from": "1.0.0",
+          "to": "1.0.1",
+          "reason": "Gram-matrix FISTA equivalent solver for performance; same objective and stopping rule; no official dependent run yet",
+          "at": "2026-11-04T21:17:00"
+        }
+      ]
+    },
+    {
+      "module_name": "scfc_residual",
+      "module_version": "1.0.1",
+      "lock_stage": "5",
+      "status": "locked",
+      "source_files": [
+        "scfc_lora/scfc_residual.py"
+      ],
+      "tests": [
+        "PYTHONPATH=. python -m pytest tests/test_scfc_modules.py -q"
+      ],
+      "test_exit_code": 0,
+      "dependencies": {},
+      "locked_at": "2026-11-05T00:49:28",
+      "lock_basis": "residual SVD rank candidates, global ordering, acceptance rules and full fallback",
+      "version_history": [
+        {
+          "from": "1.0.0",
+          "to": "1.0.1",
+          "reason": "cap full-residual atoms at temporary LoRA rank and drop numerical-noise directions; no official dependent run yet",
+          "at": "2026-11-05T00:49:28"
+        }
+      ]
+    },
+    {
+      "module_name": "dictionary_consolidation",
+      "module_version": "1.0.0",
+      "lock_stage": "6",
+      "status": "locked",
+      "source_files": [
+        "scfc_lora/dictionary_consolidation.py"
+      ],
+      "tests": [
+        "PYTHONPATH=. python -m pytest tests/test_scfc_modules.py -q"
+      ],
+      "test_exit_code": 0,
+      "dependencies": {},
+      "locked_at": "2026-11-04T18:57:29",
+      "lock_basis": "cosine trigger, sign alignment, joint rank-1 fit, hard constraints, utility and rollback"
+    },
+    {
+      "module_name": "router_confidence_topk",
+      "module_version": "1.0.0",
+      "lock_stage": "9",
+      "status": "locked",
+      "source_files": [
+        "scfc_lora/router_confidence_topk.py"
+      ],
+      "tests": [
+        "PYTHONPATH=. python -m pytest tests/test_scfc_modules.py -q"
+      ],
+      "test_exit_code": 0,
+      "dependencies": {},
+      "locked_at": "2026-11-04T18:57:29",
+      "lock_basis": "dev-pooled z-score freeze, zero-std rule, grid selection and single-candidate choice"
+    },
+    {
+      "module_name": "history_protocol",
+      "module_version": "1.0.0",
+      "lock_stage": "10",
+      "status": "locked",
+      "source_files": [
+        "scfc_lora/history_protocol.py"
+      ],
+      "tests": [
+        "PYTHONPATH=. python -m pytest tests/test_scfc_modules.py -q"
+      ],
+      "test_exit_code": 0,
+      "dependencies": {},
+      "locked_at": "2026-11-04T18:57:29",
+      "lock_basis": "stratified 256/204/52 sampling, teacher consistency and constraint tests"
+    },
+    {
+      "module_name": "parameter_ops",
+      "module_version": "1.0.0",
+      "lock_stage": "3",
+      "status": "locked",
+      "source_files": [
+        "scfc_lora/parameter_ops.py"
+      ],
+      "tests": [
+        "CUDA_VISIBLE_DEVICES=\"\" PYTHONPATH=. python -m pytest -q -> 53 passed, 6 skipped (GPU-only tests skipped)"
+      ],
+      "test_exit_code": 0,
+      "dependencies": {},
+      "locked_at": "2026-11-04T18:57:29",
+      "lock_basis": "adapter load/merge/SVD/write helpers tested through composition tests"
+    },
+    {
+      "module_name": "lora_composition",
+      "module_version": "1.0.1",
+      "lock_stage": "3",
+      "status": "locked",
+      "source_files": [
+        "scfc_lora/lora_composition.py"
+      ],
+      "tests": [
+        "CUDA_VISIBLE_DEVICES=\"\" PYTHONPATH=. python -m pytest tests/test_composition.py -q -> 17 passed"
+      ],
+      "test_exit_code": 0,
+      "dependencies": {},
+      "locked_at": "2026-11-04T20:22:10",
+      "lock_basis": "slot composition, gating, state clone/restore, PEFT round-trip, generation/scoring",
+      "version_history": [
+        {
+          "from": "1.0.0",
+          "to": "1.0.1",
+          "reason": "pre-first-formal-use fix; no official run depended on the module yet",
+          "at": "2026-11-04T20:22:10"
+        }
+      ]
+    },
+    {
+      "module_name": "composed_training",
+      "module_version": "1.0.1",
+      "lock_stage": "3",
+      "status": "locked",
+      "source_files": [
+        "scfc_lora/composed_training.py"
+      ],
+      "tests": [
+        "CUDA_VISIBLE_DEVICES=\"\" PYTHONPATH=. python -m pytest -q -> 53 passed, 6 skipped (GPU-only tests skipped)"
+      ],
+      "test_exit_code": 0,
+      "dependencies": {
+        "lora_composition": "1.0.0"
+      },
+      "locked_at": "2026-11-04T20:22:10",
+      "lock_basis": "early stopping, gated joint training, per-epoch checkpoint tests",
+      "version_history": [
+        {
+          "from": "1.0.0",
+          "to": "1.0.1",
+          "reason": "pre-first-formal-use fix; no official run depended on the module yet",
+          "at": "2026-11-04T20:22:10"
+        }
+      ]
+    },
+    {
+      "module_name": "evaluation_engine",
+      "module_version": "1.0.1",
+      "lock_stage": "3",
+      "status": "locked",
+      "source_files": [
+        "scfc_lora/evaluation_engine.py"
+      ],
+      "tests": [
+        "CUDA_VISIBLE_DEVICES=\"\" PYTHONPATH=. python -m pytest -q -> 53 passed, 6 skipped (GPU-only tests skipped)"
+      ],
+      "test_exit_code": 0,
+      "dependencies": {
+        "span_data": "1.0.0",
+        "prompt": "1.0.0",
+        "span_metrics": "1.0.0",
+        "generative_core": "1.0.0",
+        "lora_composition": "1.0.0",
+        "scene_router": "1.0.0"
+      },
+      "locked_at": "2026-11-04T20:22:10",
+      "lock_basis": "oracle/routed evaluation, aggregation and strict parsing tests",
+      "version_history": [
+        {
+          "from": "1.0.0",
+          "to": "1.0.1",
+          "reason": "pre-first-formal-use fix; no official run depended on the module yet",
+          "at": "2026-11-04T20:22:10"
+        }
+      ]
+    }
+  ],
+  "last_updated": "2026-11-05T00:49:28"
+}

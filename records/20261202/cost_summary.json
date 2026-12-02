@@ -1,0 +1,183 @@
+{
+  "status": "counts_complete",
+  "recorded_at_utc": "2026-12-02T14:03:43.649532+00:00",
+  "protocol_sha256": "4dbf51dc9b15d7567376211ab81e2e5af05de9ee319d6593a56d3ff4e7995872",
+  "expected_formal_rows": {
+    "crossner_rank_test": 22554,
+    "fewnerd_rank_test": 55000,
+    "dare_dev": 152712,
+    "dare_test": 22554,
+    "counterfactual_gap_test": 3500
+  },
+  "count_checks": {
+    "crossner_rank_test": true,
+    "fewnerd_rank_test": true,
+    "dare_dev": true,
+    "dare_test": true,
+    "counterfactual_gap_test": true,
+    "models": true,
+    "steps": true,
+    "dense_svd": true,
+    "all_wrapper_receipts_terminal": true
+  },
+  "worker_costs_by_stage": {
+    "rank-test": {
+      "attempts": 20,
+      "worker_wall_seconds": 6995.519523143768,
+      "failed_worker_wall_seconds": 45.54565620422363
+    },
+    "rank-train": {
+      "attempts": 26,
+      "worker_wall_seconds": 7634.275924444199,
+      "failed_worker_wall_seconds": 1336.140614748001
+    },
+    "dare-build": {
+      "attempts": 6,
+      "worker_wall_seconds": 459.6136281490326,
+      "failed_worker_wall_seconds": 34.83164596557617
+    },
+    "dare-dev": {
+      "attempts": 3,
+      "worker_wall_seconds": 8871.897380113602,
+      "failed_worker_wall_seconds": 0.0
+    },
+    "dare-test": {
+      "attempts": 3,
+      "worker_wall_seconds": 3077.4171781539917,
+      "failed_worker_wall_seconds": 0.0
+    },
+    "engineering-expandable-eval": {
+      "attempts": 1,
+      "worker_wall_seconds": 56.66207695007324,
+      "failed_worker_wall_seconds": 0.0
+    },
+    "gap-test": {
+      "attempts": 7,
+      "worker_wall_seconds": 853.3285348415375,
+      "failed_worker_wall_seconds": 89.53401803970337
+    },
+    "preflight": {
+      "attempts": 1,
+      "worker_wall_seconds": 23.497244119644165,
+      "failed_worker_wall_seconds": 0.0
+    },
+    "engineering-allocator-witness": {
+      "attempts": 1,
+      "worker_wall_seconds": 83.15395212173462,
+      "failed_worker_wall_seconds": 0.0
+    }
+  },
+  "worker_costs_by_purpose": {
+    "formal_campaign_attempts": {
+      "attempts": 65,
+      "finished_worker_wall_seconds": 27892.05216884613
+    },
+    "engineering_preflight": {
+      "attempts": 3,
+      "finished_worker_wall_seconds": 163.31327319145203
+    }
+  },
+  "receipt_status_counts": {
+    "completed": 55,
+    "failed": 13
+  },
+  "per_gpu_worker_presence_seconds": {
+    "3": 7782.609862089157,
+    "2": 6143.248212099075,
+    "0": 1799.821415901184,
+    "1": 5506.329874515533
+  },
+  "any_gpu_worker_presence_seconds": 9043.103932857513,
+  "first_to_last_worker_wall_seconds": 10363.546885967255,
+  "limits": [
+    "GPU workers share cards with unrelated processes; no exclusive GPU hours or rental cost is inferred.",
+    "Worker time includes model loading, internal waits and failed retries; train/generation/SVD timers overlap it.",
+    "Time sums/unions include finished receipts only. Running or stale receipts have unknown actual duration, not a guaranteed lower bound.",
+    "Scheduler wait before wrapper creation is not in admission-wait totals; dispatcher state/timestamps retain that history.",
+    "Only persisted partial generation is counted for failures; unflushed generation and failed backward work are unknown.",
+    "Formal work counts exclude engineering and archived failed attempts; prior campaign cache reuse is not new generation.",
+    "Training loop timers do not include all data preparation, serialization or base-model loading costs.",
+    "CPU bootstrap/reporting time is not reconstructed from GPU wrapper receipts.",
+    "Running snapshots are not atomic across files. Only a final snapshot after all writers finish can certify the complete counts.",
+    "Count completion alone is not scientific integrity approval; final reporting and independent audit remain required.",
+    "Both allocator witnesses have wrapper receipts and are included as engineering. Standalone preflight SVD and any work outside recorded wrappers are not covered by worker-presence sums; coverage is not an exclusive GPU-time measurement."
+  ],
+  "formal_training": {
+    "models": 155,
+    "steps": 42000,
+    "train_loop_seconds": 5973.037433111342
+  },
+  "failed_training": {
+    "known_completed_updates": 75
+  },
+  "generation_counts": {
+    "crossner_rank_test": {
+      "completed_units": 45,
+      "completed_rows": 22554,
+      "partial_rows": 0
+    },
+    "fewnerd_rank_test": {
+      "completed_units": 110,
+      "completed_rows": 55000,
+      "partial_rows": 0
+    },
+    "dare_dev": {
+      "completed_units": 360,
+      "completed_rows": 152712,
+      "partial_rows": 0
+    },
+    "dare_test": {
+      "completed_units": 45,
+      "completed_rows": 22554,
+      "partial_rows": 0
+    },
+    "counterfactual_gap_test": {
+      "completed_units": 7,
+      "completed_rows": 3500,
+      "partial_rows": 0
+    },
+    "engineering_m0": {
+      "completed_units": 1,
+      "completed_rows": 350,
+      "partial_rows": 0
+    },
+    "engineering_allocator_witness": {
+      "completed_units": 2,
+      "completed_rows": 850,
+      "partial_rows": 0
+    },
+    "engineering_expandable_witness": {
+      "completed_units": 1,
+      "completed_rows": 500,
+      "partial_rows": 0
+    },
+    "archived_failed_attempts": {
+      "completed_units": 0,
+      "completed_rows": 0,
+      "partial_rows": 768
+    }
+  },
+  "formal_svd_calls": 384,
+  "engineering_svd": {
+    "calls": 2,
+    "svd_seconds": 0.7712087368126959
+  },
+  "engineering_train_steps": 2,
+  "classification_correction": {
+    "recorded_at_utc": "2026-12-02T14:08:29.512100+00:00",
+    "reason": "R203C 850-row allocator witness was labeled unknown/formal; it is engineering.",
+    "changed_fields": [
+      "worker_receipts stage for this one receipt",
+      "worker_costs_by_stage",
+      "worker_costs_by_purpose",
+      "limits"
+    ],
+    "scientific_counts_and_predictions_unchanged": true
+  },
+  "_record_export": {
+    "source": "artifacts/review_supplement_20261202_v1/cost_ledger_corrected.json",
+    "source_sha256": "c6e51e5ef8a9024a8106f0bf4406bfd07db206719e3a413fc0995c00da1eba4c",
+    "view": "selected aggregate/statistical fields; raw inputs and bulk hash/path inventories omitted",
+    "not_a_raw_reproducibility_archive": true
+  }
+}

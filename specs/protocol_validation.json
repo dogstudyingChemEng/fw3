@@ -1,0 +1,22 @@
+{
+  "status": "pass",
+  "checks": {
+    "data_validation": "pass",
+    "c_star": "pass",
+    "specs_frozen": "passed",
+    "training_started": "true",
+    "stage1_tests": "16 passed",
+    "stage1_smoke": "pass",
+    "c_star_amendment": "templated_v0_replaced_by_handwritten_v1_before_any_signature_use"
+  },
+  "notes": "Phase 0A was frozen before training; Stage 1 public modules are now locked at 1.0.0 after tests and smoke.",
+  "c_star": {
+    "file": "specs/calibration_c_star.jsonl",
+    "count": 256,
+    "min_words": 8,
+    "max_words": 16,
+    "dataset_overlap": "none",
+    "old_file_preserved": "specs/calibration_c_star.v0_templated.jsonl",
+    "frozen_at": "2026-11-04T18:27:15"
+  }
+}

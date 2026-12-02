@@ -1,0 +1,31 @@
+{
+  "status": "frozen",
+  "phase_order": [
+    "0A",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+  ],
+  "stage_0A": "freeze specs before training",
+  "stage_1": "public span data/prompt/generative/metrics/training/audit infrastructure and smoke",
+  "stage_2": "independent prompt-free LoRA baseline",
+  "stage_3": "static simplifed and offline merge baselines",
+  "stage_4": "function signature and compatibility signals",
+  "stage_5": "projection/residual ablations",
+  "stage_6": "dictionary consolidation",
+  "stage_7": "continual scene flow",
+  "stage_8": "multi-seed confirmation",
+  "stage_9": "top-k confidence routing",
+  "stage_10": "history sensitivity",
+  "stage_11": "independent audit and final tables",
+  "test_policy": "test is frozen final evaluation only",
+  "output_root": "artifacts/final_scfc_lora_experiments"
+}

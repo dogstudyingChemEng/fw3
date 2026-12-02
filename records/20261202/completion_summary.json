@@ -1,0 +1,40 @@
+{
+  "status": "complete",
+  "completed_at_utc": "2026-12-02T14:27:50.696107+00:00",
+  "plan_version": "20261202_184912",
+  "scope": "B1-B3 and R240/R241 research artifact delivery; not submission readiness",
+  "completed_registered_jobs": 55,
+  "formal_models": 155,
+  "formal_steps": 42000,
+  "formal_svd_calls": 384,
+  "formal_generated_rows": 256320,
+  "engineering_generated_rows": 1700,
+  "archived_failed_prediction_rows": 768,
+  "known_failed_completed_updates": 75,
+  "blocks": {
+    "B1": "complete",
+    "B2": "complete",
+    "B3": "complete",
+    "R240": "complete",
+    "R241": "complete"
+  },
+  "extensions": {
+    "X1": "not_run",
+    "X2": "not_run",
+    "X3": "not_run"
+  },
+  "author_deterministic_audit": "complete_no_errors_no_pending",
+  "semantic_audit": "WARN; same-family/provisional; see exact report",
+  "not_claimed": [
+    "universal sharing superiority",
+    "strict-span reliability",
+    "cross-family semantic acceptance",
+    "anonymous submission package"
+  ],
+  "_record_export": {
+    "source": "artifacts/review_supplement_20261202_v1/execution_completion.json",
+    "source_sha256": "4bc8bb0a5ec8796ba04f35b16130ab358b39665204828ba5dd5159eba9de5bb2",
+    "view": "selected aggregate/statistical fields; raw inputs and bulk hash/path inventories omitted",
+    "not_a_raw_reproducibility_archive": true
+  }
+}

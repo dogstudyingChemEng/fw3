@@ -1,0 +1,32 @@
+{
+  "python": "3.13.9",
+  "python_executable": "python",
+  "packages": {
+    "torch": "2.8.0",
+    "transformers": "4.57.3",
+    "peft": "0.18.0",
+    "accelerate": "1.12.0",
+    "safetensors": "0.7.0",
+    "numpy": "2.2.6"
+  },
+  "model_path": "<LOCAL_MODEL_DIR>/Llama-3.2-1B",
+  "allowed_gpus": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "prohibited_gpus": [],
+  "cpu_threads": 4,
+  "adapter_storage": "bfloat16",
+  "coefficients": "float32",
+  "compute": "float32",
+  "tf32": false,
+  "reuse_existing_environment": true,
+  "_record_export": {
+    "source": "artifacts/review_supplement_20261202_v1/environment_spec.json",
+    "source_sha256": "798b04ffe1d63b378aa057844e341996ece220fbfd8ee79e62924d1705681677",
+    "view": "selected aggregate/statistical fields; raw inputs and bulk hash/path inventories omitted",
+    "not_a_raw_reproducibility_archive": true
+  }
+}

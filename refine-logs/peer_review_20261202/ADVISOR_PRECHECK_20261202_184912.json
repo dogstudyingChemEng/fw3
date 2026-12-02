@@ -1,0 +1,2393 @@
+{
+  "plan_version": "20261202_184912",
+  "scope": "Read-only planning checks; not formal R200-R203 execution; no model inference or training",
+  "svd_gpu_profile": "pending_R202",
+  "ta_dev_checks": [
+    {
+      "seed": 13,
+      "rank": 8,
+      "selected": "ta_l1_r8",
+      "dev_macro_entity_f1": {
+        "ta_l0p5_r8": 0.18159044150942322,
+        "ta_l1_r8": 0.23361917747412053,
+        "ta_l2_r8": 0.004584851160077559,
+        "ta_l3_r8": 0.0,
+        "ta_l5_r8": 0.0
+      }
+    },
+    {
+      "seed": 13,
+      "rank": 16,
+      "selected": "ta_l1_r16",
+      "dev_macro_entity_f1": {
+        "ta_l0p5_r16": 0.1873443398492532,
+        "ta_l1_r16": 0.23927169833207976,
+        "ta_l2_r16": 0.0020374610275110494,
+        "ta_l3_r16": 0.0,
+        "ta_l5_r16": 0.0
+      }
+    },
+    {
+      "seed": 13,
+      "rank": 18,
+      "selected": "ta_l1_r18",
+      "dev_macro_entity_f1": {
+        "ta_l0p5_r18": 0.19002459306294187,
+        "ta_l1_r18": 0.24173215600376144,
+        "ta_l2_r18": 0.003572060128585178,
+        "ta_l3_r18": 0.0,
+        "ta_l5_r18": 0.0
+      }
+    },
+    {
+      "seed": 42,
+      "rank": 8,
+      "selected": "ta_l1_r8",
+      "dev_macro_entity_f1": {
+        "ta_l0p5_r8": 0.1886245703512121,
+        "ta_l1_r8": 0.24000184575750574,
+        "ta_l2_r8": 0.0003795066413662239,
+        "ta_l3_r8": 0.0,
+        "ta_l5_r8": 0.0
+      }
+    },
+    {
+      "seed": 42,
+      "rank": 16,
+      "selected": "ta_l1_r16",
+      "dev_macro_entity_f1": {
+        "ta_l0p5_r16": 0.19975643102081697,
+        "ta_l1_r16": 0.2480349948515814,
+        "ta_l2_r16": 0.00016090104585679806,
+        "ta_l3_r16": 0.0,
+        "ta_l5_r16": 0.0
+      }
+    },
+    {
+      "seed": 42,
+      "rank": 18,
+      "selected": "ta_l1_r18",
+      "dev_macro_entity_f1": {
+        "ta_l0p5_r18": 0.2042963802994808,
+        "ta_l1_r18": 0.2498660095953178,
+        "ta_l2_r18": 0.0009188356739951211,
+        "ta_l3_r18": 0.0,
+        "ta_l5_r18": 0.0
+      }
+    },
+    {
+      "seed": 123,
+      "rank": 8,
+      "selected": "ta_l1_r8",
+      "dev_macro_entity_f1": {
+        "ta_l0p5_r8": 0.18728793669406957,
+        "ta_l1_r8": 0.2479502287188162,
+        "ta_l2_r8": 0.003908429906670724,
+        "ta_l3_r8": 0.0,
+        "ta_l5_r8": 0.0
+      }
+    },
+    {
+      "seed": 123,
+      "rank": 16,
+      "selected": "ta_l1_r16",
+      "dev_macro_entity_f1": {
+        "ta_l0p5_r16": 0.1988984905224917,
+        "ta_l1_r16": 0.2542035282852188,
+        "ta_l2_r16": 0.0009487666034155596,
+        "ta_l3_r16": 0.0,
+        "ta_l5_r16": 0.0
+      }
+    },
+    {
+      "seed": 123,
+      "rank": 18,
+      "selected": "ta_l1_r18",
+      "dev_macro_entity_f1": {
+        "ta_l0p5_r18": 0.2027305976869263,
+        "ta_l1_r18": 0.2542624362605149,
+        "ta_l2_r18": 0.0013263855992420655,
+        "ta_l3_r18": 0.0,
+        "ta_l5_r18": 0.0
+      }
+    }
+  ],
+  "cache_coverage": {
+    "crossner": {
+      "per_seed": {
+        "13": {
+          "source_recovery": {
+            "entity_set": 1.0029379360998898,
+            "span_multiset": 1.0110759493670884
+          },
+          "rules": {
+            "delta_0": {
+              "source_gate_passed": true,
+              "deployment_reason": "shared_targets",
+              "choices": {
+                "ai": "r0",
+                "literature": "r4",
+                "music": "r2",
+                "politics": "r2",
+                "science": "r4"
+              },
+              "missing_test_units": []
+            },
+            "delta_0.01": {
+              "source_gate_passed": true,
+              "deployment_reason": "shared_targets",
+              "choices": {
+                "ai": "r0",
+                "literature": "r4",
+                "music": "r2",
+                "politics": "r2",
+                "science": "i8"
+              },
+              "missing_test_units": []
+            },
+            "delta_0.02": {
+              "source_gate_passed": true,
+              "deployment_reason": "shared_targets",
+              "choices": {
+                "ai": "r0",
+                "literature": "i8",
+                "music": "r2",
+                "politics": "r2",
+                "science": "i8"
+              },
+              "missing_test_units": []
+            },
+            "delta_0.03": {
+              "source_gate_passed": true,
+              "deployment_reason": "shared_targets",
+              "choices": {
+                "ai": "r0",
+                "literature": "i8",
+                "music": "r2",
+                "politics": "r2",
+                "science": "i8"
+              },
+              "missing_test_units": []
+            },
+            "delta_0.05": {
+              "source_gate_passed": true,
+              "deployment_reason": "shared_targets",
+              "choices": {
+                "ai": "r0",
+                "literature": "i8",
+                "music": "r2",
+                "politics": "r2",
+                "science": "i8"
+              },
+              "missing_test_units": []
+            },
+            "J": {
+              "source_gate_passed": true,
+              "deployment_reason": "shared_targets",
+              "choices": {
+                "ai": "r0",
+                "literature": "i8",
+                "music": "r2",
+                "politics": "r2",
+                "science": "i8"
+              },
+              "missing_test_units": []
+            }
+          }
+        },
+        "42": {
+          "source_recovery": {
+            "entity_set": 0.9971947582254996,
+            "span_multiset": 1.233991950237834
+          },
+          "rules": {
+            "delta_0": {
+              "source_gate_passed": true,
+              "deployment_reason": "shared_targets",
+              "choices": {
+                "ai": "r0",
+                "literature": "r2",
+                "music": "r2",
+                "politics": "r4",
+                "science": "r2"
+              },
+              "missing_test_units": []
+            },
+            "delta_0.01": {
+              "source_gate_passed": true,
+              "deployment_reason": "shared_targets",
+              "choices": {
+                "ai": "r0",
+                "literature": "r2",
+                "music": "r2",
+                "politics": "r4",
+                "science": "r2"
+              },
+              "missing_test_units": []
+            },
+            "delta_0.02": {
+              "source_gate_passed": true,
+              "deployment_reason": "shared_targets",
+              "choices": {
+                "ai": "r0",
+                "literature": "r2",
+                "music": "r2",
+                "politics": "r4",
+                "science": "r2"
+              },
+              "missing_test_units": []
+            },
+            "delta_0.03": {
+              "source_gate_passed": true,
+              "deployment_reason": "shared_targets",
+              "choices": {
+                "ai": "r0",
+                "literature": "r2",
+                "music": "r2",
+                "politics": "i8",
+                "science": "r2"
+              },
+              "missing_test_units": []
+            },
+            "delta_0.05": {
+              "source_gate_passed": true,
+              "deployment_reason": "shared_targets",
+              "choices": {
+                "ai": "r0",
+                "literature": "r2",
+                "music": "r2",
+                "politics": "i8",
+                "science": "r2"
+              },
+              "missing_test_units": []
+            },
+            "J": {
+              "source_gate_passed": true,
+              "deployment_reason": "shared_targets",
+              "choices": {
+                "ai": "r0",
+                "literature": "r2",
+                "music": "i8",
+                "politics": "r4",
+                "science": "i8"
+              },
+              "missing_test_units": []
+            }
+          }
+        },
+        "123": {
+          "source_recovery": {
+            "entity_set": 0.993637724550898,
+            "span_multiset": 1.114602405245045
+          },
+          "rules": {
+            "delta_0": {
+              "source_gate_passed": true,
+              "deployment_reason": "shared_targets",
+              "choices": {
+                "ai": "r0",
+                "literature": "r2",
+                "music": "r4",
+                "politics": "r2",
+                "science": "r2"
+              },
+              "missing_test_units": []
+            },
+            "delta_0.01": {
+              "source_gate_passed": true,
+              "deployment_reason": "shared_targets",
+              "choices": {
+                "ai": "r0",
+                "literature": "r2",
+                "music": "i8",
+                "politics": "r2",
+                "science": "r2"
+              },
+              "missing_test_units": []
+            },
+            "delta_0.02": {
+              "source_gate_passed": true,
+              "deployment_reason": "shared_targets",
+              "choices": {
+                "ai": "r0",
+                "literature": "r2",
+                "music": "i8",
+                "politics": "r2",
+                "science": "r2"
+              },
+              "missing_test_units": []
+            },
+            "delta_0.03": {
+              "source_gate_passed": true,
+              "deployment_reason": "shared_targets",
+              "choices": {
+                "ai": "r0",
+                "literature": "r2",
+                "music": "i8",
+                "politics": "r2",
+                "science": "r2"
+              },
+              "missing_test_units": []
+            },
+            "delta_0.05": {
+              "source_gate_passed": true,
+              "deployment_reason": "shared_targets",
+              "choices": {
+                "ai": "r0",
+                "literature": "r2",
+                "music": "i8",
+                "politics": "r2",
+                "science": "r2"
+              },
+              "missing_test_units": []
+            },
+            "J": {
+              "source_gate_passed": true,
+              "deployment_reason": "shared_targets",
+              "choices": {
+                "ai": "r0",
+                "literature": "r2",
+                "music": "i8",
+                "politics": "i8",
+                "science": "r2"
+              },
+              "missing_test_units": []
+            }
+          }
+        }
+      },
+      "required_test_units": [
+        {
+          "seed": 13,
+          "scene": "ai",
+          "candidate": "i8",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/crossner/seed_13/ai/i8"
+        },
+        {
+          "seed": 13,
+          "scene": "ai",
+          "candidate": "r0",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": false,
+          "unit_path": "artifacts/supplement_20261201_v1/crossner/seed_13/ai/r0"
+        },
+        {
+          "seed": 13,
+          "scene": "literature",
+          "candidate": "i8",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/crossner/seed_13/literature/i8"
+        },
+        {
+          "seed": 13,
+          "scene": "literature",
+          "candidate": "r4",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/crossner/seed_13/literature/r4"
+        },
+        {
+          "seed": 13,
+          "scene": "music",
+          "candidate": "i8",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/crossner/seed_13/music/i8"
+        },
+        {
+          "seed": 13,
+          "scene": "music",
+          "candidate": "r2",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/crossner/seed_13/music/r2"
+        },
+        {
+          "seed": 13,
+          "scene": "politics",
+          "candidate": "i8",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/crossner/seed_13/politics/i8"
+        },
+        {
+          "seed": 13,
+          "scene": "politics",
+          "candidate": "r2",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/crossner/seed_13/politics/r2"
+        },
+        {
+          "seed": 13,
+          "scene": "science",
+          "candidate": "i8",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/crossner/seed_13/science/i8"
+        },
+        {
+          "seed": 13,
+          "scene": "science",
+          "candidate": "r4",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/crossner/seed_13/science/r4"
+        },
+        {
+          "seed": 42,
+          "scene": "ai",
+          "candidate": "i8",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/crossner/seed_42/ai/i8"
+        },
+        {
+          "seed": 42,
+          "scene": "ai",
+          "candidate": "r0",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": false,
+          "unit_path": "artifacts/supplement_20261201_v1/crossner/seed_42/ai/r0"
+        },
+        {
+          "seed": 42,
+          "scene": "literature",
+          "candidate": "i8",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/crossner/seed_42/literature/i8"
+        },
+        {
+          "seed": 42,
+          "scene": "literature",
+          "candidate": "r2",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/crossner/seed_42/literature/r2"
+        },
+        {
+          "seed": 42,
+          "scene": "music",
+          "candidate": "i8",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/crossner/seed_42/music/i8"
+        },
+        {
+          "seed": 42,
+          "scene": "music",
+          "candidate": "r2",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/crossner/seed_42/music/r2"
+        },
+        {
+          "seed": 42,
+          "scene": "politics",
+          "candidate": "i8",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/crossner/seed_42/politics/i8"
+        },
+        {
+          "seed": 42,
+          "scene": "politics",
+          "candidate": "r4",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/crossner/seed_42/politics/r4"
+        },
+        {
+          "seed": 42,
+          "scene": "science",
+          "candidate": "i8",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/crossner/seed_42/science/i8"
+        },
+        {
+          "seed": 42,
+          "scene": "science",
+          "candidate": "r2",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/crossner/seed_42/science/r2"
+        },
+        {
+          "seed": 123,
+          "scene": "ai",
+          "candidate": "i8",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/crossner/seed_123/ai/i8"
+        },
+        {
+          "seed": 123,
+          "scene": "ai",
+          "candidate": "r0",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": false,
+          "unit_path": "artifacts/supplement_20261201_v1/crossner/seed_123/ai/r0"
+        },
+        {
+          "seed": 123,
+          "scene": "literature",
+          "candidate": "i8",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/crossner/seed_123/literature/i8"
+        },
+        {
+          "seed": 123,
+          "scene": "literature",
+          "candidate": "r2",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/crossner/seed_123/literature/r2"
+        },
+        {
+          "seed": 123,
+          "scene": "music",
+          "candidate": "i8",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/crossner/seed_123/music/i8"
+        },
+        {
+          "seed": 123,
+          "scene": "music",
+          "candidate": "r4",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/crossner/seed_123/music/r4"
+        },
+        {
+          "seed": 123,
+          "scene": "politics",
+          "candidate": "i8",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/crossner/seed_123/politics/i8"
+        },
+        {
+          "seed": 123,
+          "scene": "politics",
+          "candidate": "r2",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/crossner/seed_123/politics/r2"
+        },
+        {
+          "seed": 123,
+          "scene": "science",
+          "candidate": "i8",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/crossner/seed_123/science/i8"
+        },
+        {
+          "seed": 123,
+          "scene": "science",
+          "candidate": "r2",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/crossner/seed_123/science/r2"
+        }
+      ],
+      "missing_test_units": [],
+      "required_unit_count": 30,
+      "missing_unit_count": 0
+    },
+    "fewnerd": {
+      "per_seed": {
+        "13": {
+          "source_recovery": {
+            "entity_set": 1.0038066638618823,
+            "span_multiset": 1.0524590163934426
+          },
+          "rules": {
+            "delta_0": {
+              "source_gate_passed": true,
+              "deployment_reason": "shared_targets",
+              "choices": {
+                "H1": "r2",
+                "H2": "r2",
+                "H3": "i8",
+                "L1": "i8",
+                "L2": "i8",
+                "L3": "r2",
+                "M1": "i8",
+                "M2": "i8",
+                "M3": "i8",
+                "M4": "i8",
+                "source": "r0"
+              },
+              "missing_test_units": []
+            },
+            "delta_0.01": {
+              "source_gate_passed": true,
+              "deployment_reason": "shared_targets",
+              "choices": {
+                "H1": "r2",
+                "H2": "r2",
+                "H3": "i8",
+                "L1": "i8",
+                "L2": "i8",
+                "L3": "r2",
+                "M1": "i8",
+                "M2": "i8",
+                "M3": "i8",
+                "M4": "i8",
+                "source": "r0"
+              },
+              "missing_test_units": []
+            },
+            "delta_0.02": {
+              "source_gate_passed": true,
+              "deployment_reason": "shared_targets",
+              "choices": {
+                "H1": "r2",
+                "H2": "r4",
+                "H3": "i8",
+                "L1": "i8",
+                "L2": "i8",
+                "L3": "r2",
+                "M1": "i8",
+                "M2": "i8",
+                "M3": "i8",
+                "M4": "i8",
+                "source": "r0"
+              },
+              "missing_test_units": []
+            },
+            "delta_0.03": {
+              "source_gate_passed": true,
+              "deployment_reason": "shared_targets",
+              "choices": {
+                "H1": "r2",
+                "H2": "i8",
+                "H3": "i8",
+                "L1": "i8",
+                "L2": "i8",
+                "L3": "r2",
+                "M1": "i8",
+                "M2": "i8",
+                "M3": "i8",
+                "M4": "i8",
+                "source": "r0"
+              },
+              "missing_test_units": []
+            },
+            "delta_0.05": {
+              "source_gate_passed": true,
+              "deployment_reason": "shared_targets",
+              "choices": {
+                "H1": "r2",
+                "H2": "i8",
+                "H3": "i8",
+                "L1": "i8",
+                "L2": "i8",
+                "L3": "r2",
+                "M1": "i8",
+                "M2": "i8",
+                "M3": "i8",
+                "M4": "i8",
+                "source": "r0"
+              },
+              "missing_test_units": []
+            },
+            "J": {
+              "source_gate_passed": true,
+              "deployment_reason": "shared_targets",
+              "choices": {
+                "H1": "r4",
+                "H2": "i8",
+                "H3": "i8",
+                "L1": "i8",
+                "L2": "i8",
+                "L3": "i8",
+                "M1": "i8",
+                "M2": "i8",
+                "M3": "i8",
+                "M4": "i8",
+                "source": "r0"
+              },
+              "missing_test_units": [
+                "13/H1/r4"
+              ]
+            }
+          }
+        },
+        "42": {
+          "source_recovery": {
+            "entity_set": 0.994662267678434,
+            "span_multiset": 1.0201625419029094
+          },
+          "rules": {
+            "delta_0": {
+              "source_gate_passed": true,
+              "deployment_reason": "shared_targets",
+              "choices": {
+                "H1": "r2",
+                "H2": "r4",
+                "H3": "i8",
+                "L1": "i8",
+                "L2": "i8",
+                "L3": "r2",
+                "M1": "i8",
+                "M2": "i8",
+                "M3": "i8",
+                "M4": "i8",
+                "source": "r0"
+              },
+              "missing_test_units": []
+            },
+            "delta_0.01": {
+              "source_gate_passed": true,
+              "deployment_reason": "shared_targets",
+              "choices": {
+                "H1": "r2",
+                "H2": "r4",
+                "H3": "i8",
+                "L1": "i8",
+                "L2": "i8",
+                "L3": "r4",
+                "M1": "i8",
+                "M2": "i8",
+                "M3": "i8",
+                "M4": "i8",
+                "source": "r0"
+              },
+              "missing_test_units": []
+            },
+            "delta_0.02": {
+              "source_gate_passed": true,
+              "deployment_reason": "shared_targets",
+              "choices": {
+                "H1": "r2",
+                "H2": "r4",
+                "H3": "i8",
+                "L1": "i8",
+                "L2": "i8",
+                "L3": "r4",
+                "M1": "i8",
+                "M2": "i8",
+                "M3": "i8",
+                "M4": "i8",
+                "source": "r0"
+              },
+              "missing_test_units": []
+            },
+            "delta_0.03": {
+              "source_gate_passed": true,
+              "deployment_reason": "shared_targets",
+              "choices": {
+                "H1": "r2",
+                "H2": "i8",
+                "H3": "i8",
+                "L1": "i8",
+                "L2": "i8",
+                "L3": "i8",
+                "M1": "i8",
+                "M2": "i8",
+                "M3": "i8",
+                "M4": "i8",
+                "source": "r0"
+              },
+              "missing_test_units": []
+            },
+            "delta_0.05": {
+              "source_gate_passed": true,
+              "deployment_reason": "no_target_admitted",
+              "choices": {
+                "H1": "i8",
+                "H2": "i8",
+                "H3": "i8",
+                "L1": "i8",
+                "L2": "i8",
+                "L3": "i8",
+                "M1": "i8",
+                "M2": "i8",
+                "M3": "i8",
+                "M4": "i8",
+                "source": "i8"
+              },
+              "missing_test_units": []
+            },
+            "J": {
+              "source_gate_passed": true,
+              "deployment_reason": "shared_targets",
+              "choices": {
+                "H1": "r4",
+                "H2": "i8",
+                "H3": "i8",
+                "L1": "i8",
+                "L2": "i8",
+                "L3": "i8",
+                "M1": "i8",
+                "M2": "i8",
+                "M3": "i8",
+                "M4": "i8",
+                "source": "r0"
+              },
+              "missing_test_units": [
+                "42/H1/r4"
+              ]
+            }
+          }
+        },
+        "123": {
+          "source_recovery": {
+            "entity_set": 0.9969850762129542,
+            "span_multiset": 0.9956601249004523
+          },
+          "rules": {
+            "delta_0": {
+              "source_gate_passed": true,
+              "deployment_reason": "shared_targets",
+              "choices": {
+                "H1": "r2",
+                "H2": "i8",
+                "H3": "i8",
+                "L1": "i8",
+                "L2": "i8",
+                "L3": "r2",
+                "M1": "i8",
+                "M2": "i8",
+                "M3": "i8",
+                "M4": "i8",
+                "source": "r0"
+              },
+              "missing_test_units": []
+            },
+            "delta_0.01": {
+              "source_gate_passed": true,
+              "deployment_reason": "shared_targets",
+              "choices": {
+                "H1": "r2",
+                "H2": "i8",
+                "H3": "i8",
+                "L1": "i8",
+                "L2": "i8",
+                "L3": "r2",
+                "M1": "i8",
+                "M2": "i8",
+                "M3": "i8",
+                "M4": "i8",
+                "source": "r0"
+              },
+              "missing_test_units": []
+            },
+            "delta_0.02": {
+              "source_gate_passed": true,
+              "deployment_reason": "shared_targets",
+              "choices": {
+                "H1": "r2",
+                "H2": "i8",
+                "H3": "i8",
+                "L1": "i8",
+                "L2": "i8",
+                "L3": "r2",
+                "M1": "i8",
+                "M2": "i8",
+                "M3": "i8",
+                "M4": "i8",
+                "source": "r0"
+              },
+              "missing_test_units": []
+            },
+            "delta_0.03": {
+              "source_gate_passed": true,
+              "deployment_reason": "shared_targets",
+              "choices": {
+                "H1": "r2",
+                "H2": "i8",
+                "H3": "i8",
+                "L1": "i8",
+                "L2": "i8",
+                "L3": "r2",
+                "M1": "i8",
+                "M2": "i8",
+                "M3": "i8",
+                "M4": "i8",
+                "source": "r0"
+              },
+              "missing_test_units": []
+            },
+            "delta_0.05": {
+              "source_gate_passed": true,
+              "deployment_reason": "shared_targets",
+              "choices": {
+                "H1": "r4",
+                "H2": "i8",
+                "H3": "i8",
+                "L1": "i8",
+                "L2": "i8",
+                "L3": "r4",
+                "M1": "i8",
+                "M2": "i8",
+                "M3": "i8",
+                "M4": "i8",
+                "source": "r0"
+              },
+              "missing_test_units": [
+                "123/H1/r4",
+                "123/L3/r4"
+              ]
+            },
+            "J": {
+              "source_gate_passed": true,
+              "deployment_reason": "no_target_admitted",
+              "choices": {
+                "H1": "i8",
+                "H2": "i8",
+                "H3": "i8",
+                "L1": "i8",
+                "L2": "i8",
+                "L3": "i8",
+                "M1": "i8",
+                "M2": "i8",
+                "M3": "i8",
+                "M4": "i8",
+                "source": "i8"
+              },
+              "missing_test_units": []
+            }
+          }
+        },
+        "2026": {
+          "source_recovery": {
+            "entity_set": 1.0042716965305798,
+            "span_multiset": 1.0418651846281426
+          },
+          "rules": {
+            "delta_0": {
+              "source_gate_passed": true,
+              "deployment_reason": "shared_targets",
+              "choices": {
+                "H1": "r2",
+                "H2": "r2",
+                "H3": "i8",
+                "L1": "i8",
+                "L2": "i8",
+                "L3": "r2",
+                "M1": "i8",
+                "M2": "i8",
+                "M3": "i8",
+                "M4": "i8",
+                "source": "r0"
+              },
+              "missing_test_units": []
+            },
+            "delta_0.01": {
+              "source_gate_passed": true,
+              "deployment_reason": "shared_targets",
+              "choices": {
+                "H1": "r2",
+                "H2": "r2",
+                "H3": "i8",
+                "L1": "i8",
+                "L2": "i8",
+                "L3": "r2",
+                "M1": "i8",
+                "M2": "i8",
+                "M3": "i8",
+                "M4": "i8",
+                "source": "r0"
+              },
+              "missing_test_units": []
+            },
+            "delta_0.02": {
+              "source_gate_passed": true,
+              "deployment_reason": "shared_targets",
+              "choices": {
+                "H1": "r2",
+                "H2": "i8",
+                "H3": "i8",
+                "L1": "i8",
+                "L2": "i8",
+                "L3": "r2",
+                "M1": "i8",
+                "M2": "i8",
+                "M3": "i8",
+                "M4": "i8",
+                "source": "r0"
+              },
+              "missing_test_units": []
+            },
+            "delta_0.03": {
+              "source_gate_passed": true,
+              "deployment_reason": "shared_targets",
+              "choices": {
+                "H1": "r2",
+                "H2": "i8",
+                "H3": "i8",
+                "L1": "i8",
+                "L2": "i8",
+                "L3": "r4",
+                "M1": "i8",
+                "M2": "i8",
+                "M3": "i8",
+                "M4": "i8",
+                "source": "r0"
+              },
+              "missing_test_units": [
+                "2026/L3/r4"
+              ]
+            },
+            "delta_0.05": {
+              "source_gate_passed": true,
+              "deployment_reason": "no_target_admitted",
+              "choices": {
+                "H1": "i8",
+                "H2": "i8",
+                "H3": "i8",
+                "L1": "i8",
+                "L2": "i8",
+                "L3": "i8",
+                "M1": "i8",
+                "M2": "i8",
+                "M3": "i8",
+                "M4": "i8",
+                "source": "i8"
+              },
+              "missing_test_units": []
+            },
+            "J": {
+              "source_gate_passed": true,
+              "deployment_reason": "shared_targets",
+              "choices": {
+                "H1": "r2",
+                "H2": "i8",
+                "H3": "i8",
+                "L1": "i8",
+                "L2": "i8",
+                "L3": "i8",
+                "M1": "i8",
+                "M2": "i8",
+                "M3": "i8",
+                "M4": "i8",
+                "source": "r0"
+              },
+              "missing_test_units": []
+            }
+          }
+        },
+        "3407": {
+          "source_recovery": {
+            "entity_set": 0.9938381414166505,
+            "span_multiset": 0.9874914211073967
+          },
+          "rules": {
+            "delta_0": {
+              "source_gate_passed": true,
+              "deployment_reason": "shared_targets",
+              "choices": {
+                "H1": "r2",
+                "H2": "r2",
+                "H3": "i8",
+                "L1": "i8",
+                "L2": "i8",
+                "L3": "r2",
+                "M1": "i8",
+                "M2": "r4",
+                "M3": "i8",
+                "M4": "i8",
+                "source": "r0"
+              },
+              "missing_test_units": []
+            },
+            "delta_0.01": {
+              "source_gate_passed": true,
+              "deployment_reason": "shared_targets",
+              "choices": {
+                "H1": "r2",
+                "H2": "r2",
+                "H3": "i8",
+                "L1": "i8",
+                "L2": "i8",
+                "L3": "r2",
+                "M1": "i8",
+                "M2": "r4",
+                "M3": "i8",
+                "M4": "i8",
+                "source": "r0"
+              },
+              "missing_test_units": []
+            },
+            "delta_0.02": {
+              "source_gate_passed": true,
+              "deployment_reason": "shared_targets",
+              "choices": {
+                "H1": "r2",
+                "H2": "r2",
+                "H3": "i8",
+                "L1": "i8",
+                "L2": "i8",
+                "L3": "r2",
+                "M1": "i8",
+                "M2": "i8",
+                "M3": "i8",
+                "M4": "i8",
+                "source": "r0"
+              },
+              "missing_test_units": []
+            },
+            "delta_0.03": {
+              "source_gate_passed": true,
+              "deployment_reason": "shared_targets",
+              "choices": {
+                "H1": "r2",
+                "H2": "r2",
+                "H3": "i8",
+                "L1": "i8",
+                "L2": "i8",
+                "L3": "r4",
+                "M1": "i8",
+                "M2": "i8",
+                "M3": "i8",
+                "M4": "i8",
+                "source": "r0"
+              },
+              "missing_test_units": [
+                "3407/L3/r4"
+              ]
+            },
+            "delta_0.05": {
+              "source_gate_passed": true,
+              "deployment_reason": "shared_targets",
+              "choices": {
+                "H1": "r4",
+                "H2": "i8",
+                "H3": "i8",
+                "L1": "i8",
+                "L2": "i8",
+                "L3": "i8",
+                "M1": "i8",
+                "M2": "i8",
+                "M3": "i8",
+                "M4": "i8",
+                "source": "r0"
+              },
+              "missing_test_units": [
+                "3407/H1/r4"
+              ]
+            },
+            "J": {
+              "source_gate_passed": true,
+              "deployment_reason": "no_target_admitted",
+              "choices": {
+                "H1": "i8",
+                "H2": "i8",
+                "H3": "i8",
+                "L1": "i8",
+                "L2": "i8",
+                "L3": "i8",
+                "M1": "i8",
+                "M2": "i8",
+                "M3": "i8",
+                "M4": "i8",
+                "source": "i8"
+              },
+              "missing_test_units": []
+            }
+          }
+        }
+      },
+      "required_test_units": [
+        {
+          "seed": 13,
+          "scene": "H1",
+          "candidate": "i8",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/fewnerd/seed_13/H1/i8"
+        },
+        {
+          "seed": 13,
+          "scene": "H1",
+          "candidate": "r2",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/fewnerd/seed_13/H1/r2"
+        },
+        {
+          "seed": 13,
+          "scene": "H1",
+          "candidate": "r4",
+          "old_freeze_registered": false,
+          "metrics_exists": false,
+          "predictions_exists": false,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/fewnerd/seed_13/H1/r4"
+        },
+        {
+          "seed": 13,
+          "scene": "H2",
+          "candidate": "i8",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/fewnerd/seed_13/H2/i8"
+        },
+        {
+          "seed": 13,
+          "scene": "H2",
+          "candidate": "r2",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/fewnerd/seed_13/H2/r2"
+        },
+        {
+          "seed": 13,
+          "scene": "H2",
+          "candidate": "r4",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/fewnerd/seed_13/H2/r4"
+        },
+        {
+          "seed": 13,
+          "scene": "H3",
+          "candidate": "i8",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/fewnerd/seed_13/H3/i8"
+        },
+        {
+          "seed": 13,
+          "scene": "L1",
+          "candidate": "i8",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/fewnerd/seed_13/L1/i8"
+        },
+        {
+          "seed": 13,
+          "scene": "L2",
+          "candidate": "i8",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/fewnerd/seed_13/L2/i8"
+        },
+        {
+          "seed": 13,
+          "scene": "L3",
+          "candidate": "i8",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/fewnerd/seed_13/L3/i8"
+        },
+        {
+          "seed": 13,
+          "scene": "L3",
+          "candidate": "r2",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/fewnerd/seed_13/L3/r2"
+        },
+        {
+          "seed": 13,
+          "scene": "M1",
+          "candidate": "i8",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/fewnerd/seed_13/M1/i8"
+        },
+        {
+          "seed": 13,
+          "scene": "M2",
+          "candidate": "i8",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/fewnerd/seed_13/M2/i8"
+        },
+        {
+          "seed": 13,
+          "scene": "M3",
+          "candidate": "i8",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/fewnerd/seed_13/M3/i8"
+        },
+        {
+          "seed": 13,
+          "scene": "M4",
+          "candidate": "i8",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/fewnerd/seed_13/M4/i8"
+        },
+        {
+          "seed": 13,
+          "scene": "source",
+          "candidate": "i8",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/fewnerd/seed_13/source/i8"
+        },
+        {
+          "seed": 13,
+          "scene": "source",
+          "candidate": "r0",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": false,
+          "unit_path": "artifacts/supplement_20261201_v1/fewnerd/seed_13/source/r0"
+        },
+        {
+          "seed": 42,
+          "scene": "H1",
+          "candidate": "i8",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/fewnerd/seed_42/H1/i8"
+        },
+        {
+          "seed": 42,
+          "scene": "H1",
+          "candidate": "r2",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/fewnerd/seed_42/H1/r2"
+        },
+        {
+          "seed": 42,
+          "scene": "H1",
+          "candidate": "r4",
+          "old_freeze_registered": false,
+          "metrics_exists": false,
+          "predictions_exists": false,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/fewnerd/seed_42/H1/r4"
+        },
+        {
+          "seed": 42,
+          "scene": "H2",
+          "candidate": "i8",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/fewnerd/seed_42/H2/i8"
+        },
+        {
+          "seed": 42,
+          "scene": "H2",
+          "candidate": "r4",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/fewnerd/seed_42/H2/r4"
+        },
+        {
+          "seed": 42,
+          "scene": "H3",
+          "candidate": "i8",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/fewnerd/seed_42/H3/i8"
+        },
+        {
+          "seed": 42,
+          "scene": "L1",
+          "candidate": "i8",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/fewnerd/seed_42/L1/i8"
+        },
+        {
+          "seed": 42,
+          "scene": "L2",
+          "candidate": "i8",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/fewnerd/seed_42/L2/i8"
+        },
+        {
+          "seed": 42,
+          "scene": "L3",
+          "candidate": "i8",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/fewnerd/seed_42/L3/i8"
+        },
+        {
+          "seed": 42,
+          "scene": "L3",
+          "candidate": "r2",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/fewnerd/seed_42/L3/r2"
+        },
+        {
+          "seed": 42,
+          "scene": "L3",
+          "candidate": "r4",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/fewnerd/seed_42/L3/r4"
+        },
+        {
+          "seed": 42,
+          "scene": "M1",
+          "candidate": "i8",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/fewnerd/seed_42/M1/i8"
+        },
+        {
+          "seed": 42,
+          "scene": "M2",
+          "candidate": "i8",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/fewnerd/seed_42/M2/i8"
+        },
+        {
+          "seed": 42,
+          "scene": "M3",
+          "candidate": "i8",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/fewnerd/seed_42/M3/i8"
+        },
+        {
+          "seed": 42,
+          "scene": "M4",
+          "candidate": "i8",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/fewnerd/seed_42/M4/i8"
+        },
+        {
+          "seed": 42,
+          "scene": "source",
+          "candidate": "i8",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/fewnerd/seed_42/source/i8"
+        },
+        {
+          "seed": 42,
+          "scene": "source",
+          "candidate": "r0",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": false,
+          "unit_path": "artifacts/supplement_20261201_v1/fewnerd/seed_42/source/r0"
+        },
+        {
+          "seed": 123,
+          "scene": "H1",
+          "candidate": "i8",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/fewnerd/seed_123/H1/i8"
+        },
+        {
+          "seed": 123,
+          "scene": "H1",
+          "candidate": "r2",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/fewnerd/seed_123/H1/r2"
+        },
+        {
+          "seed": 123,
+          "scene": "H1",
+          "candidate": "r4",
+          "old_freeze_registered": false,
+          "metrics_exists": false,
+          "predictions_exists": false,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/fewnerd/seed_123/H1/r4"
+        },
+        {
+          "seed": 123,
+          "scene": "H2",
+          "candidate": "i8",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/fewnerd/seed_123/H2/i8"
+        },
+        {
+          "seed": 123,
+          "scene": "H3",
+          "candidate": "i8",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/fewnerd/seed_123/H3/i8"
+        },
+        {
+          "seed": 123,
+          "scene": "L1",
+          "candidate": "i8",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/fewnerd/seed_123/L1/i8"
+        },
+        {
+          "seed": 123,
+          "scene": "L2",
+          "candidate": "i8",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/fewnerd/seed_123/L2/i8"
+        },
+        {
+          "seed": 123,
+          "scene": "L3",
+          "candidate": "i8",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/fewnerd/seed_123/L3/i8"
+        },
+        {
+          "seed": 123,
+          "scene": "L3",
+          "candidate": "r2",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/fewnerd/seed_123/L3/r2"
+        },
+        {
+          "seed": 123,
+          "scene": "L3",
+          "candidate": "r4",
+          "old_freeze_registered": false,
+          "metrics_exists": false,
+          "predictions_exists": false,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/fewnerd/seed_123/L3/r4"
+        },
+        {
+          "seed": 123,
+          "scene": "M1",
+          "candidate": "i8",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/fewnerd/seed_123/M1/i8"
+        },
+        {
+          "seed": 123,
+          "scene": "M2",
+          "candidate": "i8",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/fewnerd/seed_123/M2/i8"
+        },
+        {
+          "seed": 123,
+          "scene": "M3",
+          "candidate": "i8",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/fewnerd/seed_123/M3/i8"
+        },
+        {
+          "seed": 123,
+          "scene": "M4",
+          "candidate": "i8",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/fewnerd/seed_123/M4/i8"
+        },
+        {
+          "seed": 123,
+          "scene": "source",
+          "candidate": "i8",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/fewnerd/seed_123/source/i8"
+        },
+        {
+          "seed": 123,
+          "scene": "source",
+          "candidate": "r0",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": false,
+          "unit_path": "artifacts/supplement_20261201_v1/fewnerd/seed_123/source/r0"
+        },
+        {
+          "seed": 2026,
+          "scene": "H1",
+          "candidate": "i8",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/fewnerd/seed_2026/H1/i8"
+        },
+        {
+          "seed": 2026,
+          "scene": "H1",
+          "candidate": "r2",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/fewnerd/seed_2026/H1/r2"
+        },
+        {
+          "seed": 2026,
+          "scene": "H2",
+          "candidate": "i8",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/fewnerd/seed_2026/H2/i8"
+        },
+        {
+          "seed": 2026,
+          "scene": "H2",
+          "candidate": "r2",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/fewnerd/seed_2026/H2/r2"
+        },
+        {
+          "seed": 2026,
+          "scene": "H3",
+          "candidate": "i8",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/fewnerd/seed_2026/H3/i8"
+        },
+        {
+          "seed": 2026,
+          "scene": "L1",
+          "candidate": "i8",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/fewnerd/seed_2026/L1/i8"
+        },
+        {
+          "seed": 2026,
+          "scene": "L2",
+          "candidate": "i8",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/fewnerd/seed_2026/L2/i8"
+        },
+        {
+          "seed": 2026,
+          "scene": "L3",
+          "candidate": "i8",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/fewnerd/seed_2026/L3/i8"
+        },
+        {
+          "seed": 2026,
+          "scene": "L3",
+          "candidate": "r2",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/fewnerd/seed_2026/L3/r2"
+        },
+        {
+          "seed": 2026,
+          "scene": "L3",
+          "candidate": "r4",
+          "old_freeze_registered": false,
+          "metrics_exists": false,
+          "predictions_exists": false,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/fewnerd/seed_2026/L3/r4"
+        },
+        {
+          "seed": 2026,
+          "scene": "M1",
+          "candidate": "i8",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/fewnerd/seed_2026/M1/i8"
+        },
+        {
+          "seed": 2026,
+          "scene": "M2",
+          "candidate": "i8",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/fewnerd/seed_2026/M2/i8"
+        },
+        {
+          "seed": 2026,
+          "scene": "M3",
+          "candidate": "i8",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/fewnerd/seed_2026/M3/i8"
+        },
+        {
+          "seed": 2026,
+          "scene": "M4",
+          "candidate": "i8",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/fewnerd/seed_2026/M4/i8"
+        },
+        {
+          "seed": 2026,
+          "scene": "source",
+          "candidate": "i8",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/fewnerd/seed_2026/source/i8"
+        },
+        {
+          "seed": 2026,
+          "scene": "source",
+          "candidate": "r0",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": false,
+          "unit_path": "artifacts/supplement_20261201_v1/fewnerd/seed_2026/source/r0"
+        },
+        {
+          "seed": 3407,
+          "scene": "H1",
+          "candidate": "i8",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/fewnerd/seed_3407/H1/i8"
+        },
+        {
+          "seed": 3407,
+          "scene": "H1",
+          "candidate": "r2",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/fewnerd/seed_3407/H1/r2"
+        },
+        {
+          "seed": 3407,
+          "scene": "H1",
+          "candidate": "r4",
+          "old_freeze_registered": false,
+          "metrics_exists": false,
+          "predictions_exists": false,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/fewnerd/seed_3407/H1/r4"
+        },
+        {
+          "seed": 3407,
+          "scene": "H2",
+          "candidate": "i8",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/fewnerd/seed_3407/H2/i8"
+        },
+        {
+          "seed": 3407,
+          "scene": "H2",
+          "candidate": "r2",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/fewnerd/seed_3407/H2/r2"
+        },
+        {
+          "seed": 3407,
+          "scene": "H3",
+          "candidate": "i8",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/fewnerd/seed_3407/H3/i8"
+        },
+        {
+          "seed": 3407,
+          "scene": "L1",
+          "candidate": "i8",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/fewnerd/seed_3407/L1/i8"
+        },
+        {
+          "seed": 3407,
+          "scene": "L2",
+          "candidate": "i8",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/fewnerd/seed_3407/L2/i8"
+        },
+        {
+          "seed": 3407,
+          "scene": "L3",
+          "candidate": "i8",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/fewnerd/seed_3407/L3/i8"
+        },
+        {
+          "seed": 3407,
+          "scene": "L3",
+          "candidate": "r2",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/fewnerd/seed_3407/L3/r2"
+        },
+        {
+          "seed": 3407,
+          "scene": "L3",
+          "candidate": "r4",
+          "old_freeze_registered": false,
+          "metrics_exists": false,
+          "predictions_exists": false,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/fewnerd/seed_3407/L3/r4"
+        },
+        {
+          "seed": 3407,
+          "scene": "M1",
+          "candidate": "i8",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/fewnerd/seed_3407/M1/i8"
+        },
+        {
+          "seed": 3407,
+          "scene": "M2",
+          "candidate": "i8",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/fewnerd/seed_3407/M2/i8"
+        },
+        {
+          "seed": 3407,
+          "scene": "M2",
+          "candidate": "r4",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/fewnerd/seed_3407/M2/r4"
+        },
+        {
+          "seed": 3407,
+          "scene": "M3",
+          "candidate": "i8",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/fewnerd/seed_3407/M3/i8"
+        },
+        {
+          "seed": 3407,
+          "scene": "M4",
+          "candidate": "i8",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/fewnerd/seed_3407/M4/i8"
+        },
+        {
+          "seed": 3407,
+          "scene": "source",
+          "candidate": "i8",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/fewnerd/seed_3407/source/i8"
+        },
+        {
+          "seed": 3407,
+          "scene": "source",
+          "candidate": "r0",
+          "old_freeze_registered": true,
+          "metrics_exists": true,
+          "predictions_exists": true,
+          "deploy_exists": false,
+          "unit_path": "artifacts/supplement_20261201_v1/fewnerd/seed_3407/source/r0"
+        }
+      ],
+      "missing_test_units": [
+        {
+          "seed": 13,
+          "scene": "H1",
+          "candidate": "r4",
+          "old_freeze_registered": false,
+          "metrics_exists": false,
+          "predictions_exists": false,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/fewnerd/seed_13/H1/r4"
+        },
+        {
+          "seed": 42,
+          "scene": "H1",
+          "candidate": "r4",
+          "old_freeze_registered": false,
+          "metrics_exists": false,
+          "predictions_exists": false,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/fewnerd/seed_42/H1/r4"
+        },
+        {
+          "seed": 123,
+          "scene": "H1",
+          "candidate": "r4",
+          "old_freeze_registered": false,
+          "metrics_exists": false,
+          "predictions_exists": false,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/fewnerd/seed_123/H1/r4"
+        },
+        {
+          "seed": 123,
+          "scene": "L3",
+          "candidate": "r4",
+          "old_freeze_registered": false,
+          "metrics_exists": false,
+          "predictions_exists": false,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/fewnerd/seed_123/L3/r4"
+        },
+        {
+          "seed": 2026,
+          "scene": "L3",
+          "candidate": "r4",
+          "old_freeze_registered": false,
+          "metrics_exists": false,
+          "predictions_exists": false,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/fewnerd/seed_2026/L3/r4"
+        },
+        {
+          "seed": 3407,
+          "scene": "H1",
+          "candidate": "r4",
+          "old_freeze_registered": false,
+          "metrics_exists": false,
+          "predictions_exists": false,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/fewnerd/seed_3407/H1/r4"
+        },
+        {
+          "seed": 3407,
+          "scene": "L3",
+          "candidate": "r4",
+          "old_freeze_registered": false,
+          "metrics_exists": false,
+          "predictions_exists": false,
+          "deploy_exists": true,
+          "unit_path": "artifacts/supplement_20261201_v1/fewnerd/seed_3407/L3/r4"
+        }
+      ],
+      "required_unit_count": 84,
+      "missing_unit_count": 7
+    }
+  },
+  "recommended_lambda_grid": [
+    0.5,
+    1,
+    2
+  ],
+  "source_sha256": {
+    "artifacts/supplement_20261201_v1/crossner/test_freeze.json": "0c2ba0c033ce379eb447f021f890e5e34c40f42047b3a8ecffdb6e978506b319",
+    "artifacts/supplement_20261201_v1/crossner/seed_13/merges/merge_dev_results.json": "51ec1b619bb63d6b37547eaf6d37aeba1cb76288b6e8c38d00fe3db944dcc7fa",
+    "artifacts/supplement_20261201_v1/crossner/seed_42/merges/merge_dev_results.json": "88814253e1d98840bf904a1d12bd3748d5f1c521cc2409eaa32a5f64746f97f9",
+    "artifacts/supplement_20261201_v1/crossner/seed_123/merges/merge_dev_results.json": "b2a0cf9bf58df1ff722b0472fd7f24793259740bf9694029ea1046e3da1ca15b",
+    "artifacts/supplement_20261201_v1/crossner/seed_13/ai/i8/val/metrics.json": "74219dce715c1ab1d6a44868d20c91e2ae6110588c03fb73a68c06ed5fec13a8",
+    "artifacts/supplement_20261201_v1/crossner/seed_13/ai/r0/val/metrics.json": "1112a43e180973a47efcb39c232eececce9134e63d794d1594699cbe72dce7e6",
+    "artifacts/supplement_20261201_v1/crossner/seed_13/literature/i8/val/metrics.json": "390b3f89468e3d707fb9d673d7ebdc76ae4bff64020c1d476aa35bd1698dd3e0",
+    "artifacts/supplement_20261201_v1/crossner/seed_13/literature/r2/val/metrics.json": "29da5aeb158b53bdeac179955dd0d6febf737e7a4c1b9b1154f71dd82db8df13",
+    "artifacts/supplement_20261201_v1/crossner/seed_13/literature/r4/val/metrics.json": "8b1a16792440ee1fbb8550db6c432983cf2a37ba02baebe18fe0181e8c72f221",
+    "artifacts/supplement_20261201_v1/crossner/seed_13/music/i8/val/metrics.json": "9b4ddc9cf0517265fff7875b7d79c8ce60d0d167b6d3d89b6d3de8c9d3b49283",
+    "artifacts/supplement_20261201_v1/crossner/seed_13/music/r2/val/metrics.json": "d03dc477f4aefcc311771ce8f839bc2932f7385b0e7bf6e150a2ccb59b5f4636",
+    "artifacts/supplement_20261201_v1/crossner/seed_13/music/r4/val/metrics.json": "bee2eb7d5afaca960f669fc7cef4f712d5c456ae9eca81128018196499ab582d",
+    "artifacts/supplement_20261201_v1/crossner/seed_13/politics/i8/val/metrics.json": "66da7b844e6261f3d0bf278cc6e71d8ff8015c912a0f40a4026ce63d4e7e11b6",
+    "artifacts/supplement_20261201_v1/crossner/seed_13/politics/r2/val/metrics.json": "b28cad397c08696812aa1ae38c282c5c7f0926bc1edb7330b402591aa50b197f",
+    "artifacts/supplement_20261201_v1/crossner/seed_13/politics/r4/val/metrics.json": "9fbb6254fd901c37d1edf48ba3c958a2b31fd770d1d4d193211587600288353e",
+    "artifacts/supplement_20261201_v1/crossner/seed_13/science/i8/val/metrics.json": "2c7f90b35619df269837b6907f9f1a770f8e7b16b933f6311e3c7ac21ff6e5c7",
+    "artifacts/supplement_20261201_v1/crossner/seed_13/science/r2/val/metrics.json": "c4d4354d2e8dcde1ba5c115903b308085436caf82f8775160f0896399c8d1920",
+    "artifacts/supplement_20261201_v1/crossner/seed_13/science/r4/val/metrics.json": "24e54dff905fa4c363d678c880e1e137195c6c12cd3341b2ef445207cfdf2031",
+    "artifacts/supplement_20261201_v1/crossner/seed_42/ai/i8/val/metrics.json": "90d056b68be2b787e2f1f2a2de54f4ac08f4a5393ba614f84170d92aeb094639",
+    "artifacts/supplement_20261201_v1/crossner/seed_42/ai/r0/val/metrics.json": "ac5cf3f04cec533fe7d6187cce7ef3bea903254bb4a1de7a7c6f983d5f2fa1ec",
+    "artifacts/supplement_20261201_v1/crossner/seed_42/literature/i8/val/metrics.json": "b4c29ac8d5b782ac182b3a0f309b7b69980519d561c1e9e13f2b8c24f0fea9d0",
+    "artifacts/supplement_20261201_v1/crossner/seed_42/literature/r2/val/metrics.json": "86117f973defc1a2bc3170ed2832ced3d7d3219ca49d9ec65457af68b3790694",
+    "artifacts/supplement_20261201_v1/crossner/seed_42/literature/r4/val/metrics.json": "afece66f6aa4fcd94758795a199e8547620081e2772f35ec78ff1c6c0c2e41eb",
+    "artifacts/supplement_20261201_v1/crossner/seed_42/music/i8/val/metrics.json": "d46ddfe9f34e52ded2a1ee79c8c8909541697ea14deb7001777ea4e7c26922b4",
+    "artifacts/supplement_20261201_v1/crossner/seed_42/music/r2/val/metrics.json": "e8a162fc6e38d84a5a8914af4eea492bff01457e794565ffebbf2c41dedd1096",
+    "artifacts/supplement_20261201_v1/crossner/seed_42/music/r4/val/metrics.json": "925f15e6a097cc04d12adad6719ad4d3ff197cfcf13525e93cc53fcbd139a67d",
+    "artifacts/supplement_20261201_v1/crossner/seed_42/politics/i8/val/metrics.json": "c0c70f09541da8609848265fe34c40eb581a82dbe0f4f7eb865991f72e61f539",
+    "artifacts/supplement_20261201_v1/crossner/seed_42/politics/r2/val/metrics.json": "08d94572b5a80c39435dcceb9a9cdd0c40dd70be3c0c10810db203a8e62826ba",
+    "artifacts/supplement_20261201_v1/crossner/seed_42/politics/r4/val/metrics.json": "36c09447005511ba286bca6fab58e77bbf6a69d9c44056aae41160c305bd1497",
+    "artifacts/supplement_20261201_v1/crossner/seed_42/science/i8/val/metrics.json": "0a0593c2ba4b7a4a52c875dad6ff5dd33f24ba7de1ec4adc1b80634a1da0dcb3",
+    "artifacts/supplement_20261201_v1/crossner/seed_42/science/r2/val/metrics.json": "6eb40b517711880292cecd35eb05bd0a8aa7b92a2491f446d0c6fa53a166c6a9",
+    "artifacts/supplement_20261201_v1/crossner/seed_42/science/r4/val/metrics.json": "023c0fdd4f35a4978a1c236f35a2eb63329650ef7673cf96a6eab80f6ad0ada6",
+    "artifacts/supplement_20261201_v1/crossner/seed_123/ai/i8/val/metrics.json": "0a6b73ad7f289bad58a3c69e99610fa6bffbbb4ccc74f130234b48d84d6825be",
+    "artifacts/supplement_20261201_v1/crossner/seed_123/ai/r0/val/metrics.json": "bc3a59a203d835fb436b1740746ca449cb8f42d84ac50ea36acd4307211615e2",
+    "artifacts/supplement_20261201_v1/crossner/seed_123/literature/i8/val/metrics.json": "c49800d13d34c03b3cae9eb08a31e52c678c2ca7e8d9e1bc2a135b5131afd2b4",
+    "artifacts/supplement_20261201_v1/crossner/seed_123/literature/r2/val/metrics.json": "5c348e8ab2e6ce5e1a6b6d65df33e296d66f81912812dc98c828ff519b471e7a",
+    "artifacts/supplement_20261201_v1/crossner/seed_123/literature/r4/val/metrics.json": "fc3ce6eedf8a685420fa7f3bce91a317940aad9edbd3184e50c80bec3c24dc05",
+    "artifacts/supplement_20261201_v1/crossner/seed_123/music/i8/val/metrics.json": "a7291d3edcf14bea43a8549453eca89bbe2c31863fe7f5d32f09c0bfc483111b",
+    "artifacts/supplement_20261201_v1/crossner/seed_123/music/r2/val/metrics.json": "32df3035527b5435dfab7f74201811ceb6a6ac260ad5993800e92a846d0e455b",
+    "artifacts/supplement_20261201_v1/crossner/seed_123/music/r4/val/metrics.json": "fffe09390287a8f46964134db30c2b1ad77713c27e5696730d9f048826899f3d",
+    "artifacts/supplement_20261201_v1/crossner/seed_123/politics/i8/val/metrics.json": "29d929bf8deef5a744c655f86e43374b260777fdc63b019d6a1f29ef795cd66b",
+    "artifacts/supplement_20261201_v1/crossner/seed_123/politics/r2/val/metrics.json": "28898b56cc1a89df3b55343681601e87afc5f739e1a3d27575ed93058bb3f7ee",
+    "artifacts/supplement_20261201_v1/crossner/seed_123/politics/r4/val/metrics.json": "c65aca387644afeaa483f91b731621221fefc50aa0722df7472cb3b5049df727",
+    "artifacts/supplement_20261201_v1/crossner/seed_123/science/i8/val/metrics.json": "f88b487ede54d72002376aafd330d0b6eb653159fd117d64607a7a6fb93533a6",
+    "artifacts/supplement_20261201_v1/crossner/seed_123/science/r2/val/metrics.json": "9a936226f04fa33daba307ea6c99732821050d2fe399981457cb4d4ce9fa825b",
+    "artifacts/supplement_20261201_v1/crossner/seed_123/science/r4/val/metrics.json": "698ee17184fee9155ce9a549dff0def6473c9c5308b0d7f3f1a6da2a45bec84f",
+    "artifacts/supplement_20261201_v1/fewnerd/test_freeze.json": "04d7c7b44665f5b9191cbd9fd01e2e6e87480d2b473cc501e85fd73f95c7c90b",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_13/H1/i8/val/metrics.json": "83d53bfa0982e9c9a017890fa5430795e4f7eeba2be0a613d409aebfcb134cc2",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_13/H1/r2/val/metrics.json": "4dfe68c41d3d07a5363fff555869d4366a4be2a7248a73ee5190880951124fc7",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_13/H1/r4/val/metrics.json": "009bd5778f2507d9458a26c2ee209e8f78d25780f16ff68260aaae17fe67de72",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_13/H2/i8/val/metrics.json": "9f8f5a9d2e9747cb93da4c1793e6643d27afb6632e2e7b22c4ecb80c0b4be545",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_13/H2/r2/val/metrics.json": "5e37a090e4b974a1681f8ac3dd2e06a012c856773279a147e6be42c1cfc2d406",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_13/H2/r4/val/metrics.json": "64c2dbac099d5383fd2d3c643978181655baf0e87d4f61c29338e193825b4540",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_13/H3/i8/val/metrics.json": "729c1d53832846ab3daa84baf5eba716e1ba70994ec61f85584cdee29b672cf5",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_13/H3/r2/val/metrics.json": "9dec89f8aabd481ba6a20384371a28cee0dea16b1153f6670fede21e1ad4c95d",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_13/H3/r4/val/metrics.json": "3e29a9425ed0af57d841adfd06c0b81f4e35385bef58c04c3022d74cf60161e3",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_13/L1/i8/val/metrics.json": "fc59d9b932eaedd3a7f162b887c297753fa7ddcc74410b910845b7a0a25d2958",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_13/L1/r2/val/metrics.json": "b6930bd37963bbe1216a81c54105ca87fcb48d5abb613ecbfdc994a9e4fb9f6e",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_13/L1/r4/val/metrics.json": "bc00aaf280a1dd7e1dd6d7f48a3362c4f179fe6e782064e0a49a5cc746a4adc4",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_13/L2/i8/val/metrics.json": "db244f2b642924a534eb7019029d2b1b686f1488233b792e11be6cb536c563c0",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_13/L2/r2/val/metrics.json": "403192676e1f54c7aa451ea7efbf086c1265a4a614c3177864bc86ce493f1c13",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_13/L2/r4/val/metrics.json": "5b1c6224d0e85ae16244ce0d2bc279b3ccc56a53bb1f2e401b21052031af6f36",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_13/L3/i8/val/metrics.json": "90e07b3cbedf591a3ebc45998082bbb1e14e4ee00e37bd5960ad1194eedaa029",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_13/L3/r2/val/metrics.json": "4b3b33b4b3fe4cb2b450dd3527069f969595d74c054c1afc97e972eec36ccb97",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_13/L3/r4/val/metrics.json": "7401370b32f7a403a403a2738a91602ff047245a5c6b1d6f41aa65d29d14f2e6",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_13/M1/i8/val/metrics.json": "b4d814f676d30fde85eb96c8d8da0ed19bda4db50d8e731e8556d9386ef293a1",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_13/M1/r2/val/metrics.json": "39f88df0c294ec6dea6543cc58b6f402552ed3ca76ea6ab198479226088cbe7a",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_13/M1/r4/val/metrics.json": "17f7d9b420e71b1df5afd3d5be05aeeefb2465bbc825381c9ad1d672dcb1f9b7",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_13/M2/i8/val/metrics.json": "dbeab7568c6769da424b9159317aabeea12eb12844aa0e77659424623b2746a6",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_13/M2/r2/val/metrics.json": "c5aa6ed99fed670c91a9d5e8f4d8d06afe15dc1aa02102d3d60c7f0d27945dd3",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_13/M2/r4/val/metrics.json": "992654c878e3fcf806169d0e7f8f19b8cb5b2909803b33dbfb632fd78eee00c0",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_13/M3/i8/val/metrics.json": "e72a0457c14ea1a7ea4f0b8caf43073ea31523c6e9c140a54ba9a3d3b89bfcb1",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_13/M3/r2/val/metrics.json": "f7249b731748a721d16e709f9eeca49f61e3aa161d51cf4fb0daa668788833f5",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_13/M3/r4/val/metrics.json": "e6b81e6fbf05bb688c7494d9fb006d15b52fe09ebfc1f9d1f3bfda550ef83acd",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_13/M4/i8/val/metrics.json": "3024bfead411dbca556d877cf6a48ab380e56ed35dd1a0ab70f766a4362cc11e",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_13/M4/r2/val/metrics.json": "0403cfd8e0ef39b7c96c0db5297b0c6788bd5e6c8acc3d5b7d2b98afb96b48d3",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_13/M4/r4/val/metrics.json": "9282fefa5160158505a7887322ebbc243cfba8956fad8abdbf360b9826675e35",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_13/source/i8/val/metrics.json": "053dcfdd58eb19c0eb480fe87d6b42dd34bfdfd219121e89b28366fa1436096b",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_13/source/r0/val/metrics.json": "055a6f81669efbd18d9bf799d6a084de174826d70ce162605f4e94b1f3130ce4",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_42/H1/i8/val/metrics.json": "4ea602bf89b04ee87f465267966e7ea0caf9d6c86e458ecc2c5422ad6046b633",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_42/H1/r2/val/metrics.json": "7171ba261532f63a14dd32d8e3dbf33adf8fd0d26ce16c8297a724f4c9b7b7c4",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_42/H1/r4/val/metrics.json": "4d70ac3d8b39b0d21fb21508329c1254a004c739e76aba58482237e264bf5cf8",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_42/H2/i8/val/metrics.json": "37d13022b0e81640e8f5fc07f5deb3ba8c3be4fe2daa5f18ba918a0ec7fd6a6d",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_42/H2/r2/val/metrics.json": "3e9be766a2caf3a50f312098b6d902bdc97fbf7e2cdf9dfe43f977a87daf434f",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_42/H2/r4/val/metrics.json": "2d48dbf9312bedc2d510cfc2c686e36630451d763de8b70aa0d0e867f7dc593e",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_42/H3/i8/val/metrics.json": "306c198eca1157ccbe7eea3f6f371011ba8a587d4725cc444b354376faeafcb1",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_42/H3/r2/val/metrics.json": "914b372d487bfa14a4b2a6dc53439fd1a2a4c303028c25e91d7df8af73c72121",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_42/H3/r4/val/metrics.json": "bbfd92cd87861d652f1bf3d1059527ae95ff614f2c9ad5a169140f8cc497fbcc",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_42/L1/i8/val/metrics.json": "d9a3b0bbd5958d3c03cc071ccf644ff9cab24bb3cba9b31e5388cb49b0a0a58e",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_42/L1/r2/val/metrics.json": "ab67e51956a01bcbe9e45498f847232b6d50e2bb1515cadd8f25ebdc8833388c",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_42/L1/r4/val/metrics.json": "52ac680e42141b4e7f3655ff0432a715d344fd4c6bc04693800218238c10952d",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_42/L2/i8/val/metrics.json": "f740aa9cfa84dd80af7341cef0b11d7985ca655acafa9c99a1af49f357c9cadb",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_42/L2/r2/val/metrics.json": "ef208a3a8bb3235525f9ef925390169b5bed5246cc1a5c942559ec92bc9ebb64",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_42/L2/r4/val/metrics.json": "c863e80bcb7e6b747f05dd2d6963582421eaae48db5e1e414cea3aa5d8f22685",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_42/L3/i8/val/metrics.json": "00199364f669d88bd6353f085cf012f1348328136a4989957615d1a29a9371f9",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_42/L3/r2/val/metrics.json": "af9c3000f1ec6fcdf5a5f2e16b9c2c60d91960b4c26a7443596f81f92cb6703f",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_42/L3/r4/val/metrics.json": "23a79bdb4f377134a213303476ec8d1fbd5b009c790ca37d39703d38b001bbf1",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_42/M1/i8/val/metrics.json": "86a1514eaa9e79313ae1dea04e5f7900feb991fd289a05f4f366730d530c1a68",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_42/M1/r2/val/metrics.json": "8a61ff69cfa70804beffd3aa40d0b8beaff0d9c4e593be8b321bc0574d9a0258",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_42/M1/r4/val/metrics.json": "094e5c7e7bea14dcc2972c4591ce0fe5e88819b573f7ae64144ce84a43e0e60d",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_42/M2/i8/val/metrics.json": "2949966350339ce121cf86c68aa1acb0305ec620144bafb12a979dc3a640842c",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_42/M2/r2/val/metrics.json": "e0b5fcda8a22bbb5a2ed25090bb664254b70097c06da70f73fb84535ed78950c",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_42/M2/r4/val/metrics.json": "057c060baf3fad96d16fd6fdbf91fe0c9e7303e093f613680e5b66143ff96504",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_42/M3/i8/val/metrics.json": "9d0edd0c9e217f355587ea6694cd20996b2e239a4257b2765deb91c221fc4be5",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_42/M3/r2/val/metrics.json": "603d5921ccadf61de784ca11327823baca3a11fc9c2637ac76789f73483ac736",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_42/M3/r4/val/metrics.json": "ef322fafd89eb012e20a2c8c99b12ddfcccfb0214ac1086e549e5f81ce85cae0",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_42/M4/i8/val/metrics.json": "d89616478ec4e3c26f59bcfad811fd05d32eaaba61065d819cdd99a909097a80",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_42/M4/r2/val/metrics.json": "641f4b4cae352670823bd4cf387cf4541661eb9ee4ef06891240a56982a391b9",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_42/M4/r4/val/metrics.json": "f33d8fc33ca0acd30021037cc44bf0f2aa8bd362bc6fb3a8bff64f677bcab622",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_42/source/i8/val/metrics.json": "68bcade33d3db1a4ef271966a2f010ef1497b5dec249c702bffac6be5292c12f",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_42/source/r0/val/metrics.json": "7e9c5af51414f143bb0f6fd0caf700a790a04c2192880d52d52e3ef9abb8c79d",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_123/H1/i8/val/metrics.json": "011dd4a635b291bef753f2ae33ae14d76747b8b523206b9f434576702c8a1441",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_123/H1/r2/val/metrics.json": "141c837b345e01fe8c7dbdc023f447c101766c9c8aafda51432bbfadb74de975",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_123/H1/r4/val/metrics.json": "ecd0ff42aaa5a9d6a93a2acc3d69a986aac89b9377ad60e6614e153d0a923419",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_123/H2/i8/val/metrics.json": "64ab6e73d13a01b0768816201ffa7a09275d350d9a2e57ca32883d25de983755",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_123/H2/r2/val/metrics.json": "2d0e7fe527f40172c7c7a319d688392f80b230026833fd438f6005ab8388393d",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_123/H2/r4/val/metrics.json": "9322f73c3e7962a61cfad715b57501817a682b5bbb61cdb5d57fa201321e465b",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_123/H3/i8/val/metrics.json": "f16050de652abcee13eb79ede39cb875ffcd75ddd952db709502e96dddc7319b",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_123/H3/r2/val/metrics.json": "47b3ec2eb3d0fffd986b7c22f2687bca19c55723692c067b10e5e890e12acc80",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_123/H3/r4/val/metrics.json": "a6a15d5712a08433c48e0e02e470a15375fcbf534abd913f6bef41244bdad885",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_123/L1/i8/val/metrics.json": "c6e7eb10a64fb48cf3ab47b0ae1cec61f545b4ff2b345535e12954553383ef64",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_123/L1/r2/val/metrics.json": "1d618fce3877ad6a1197cd10019e76ed4d7839e15a04f90f4f26c131700980fb",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_123/L1/r4/val/metrics.json": "aa555dae405cf74594416dfe55be662ea99a4a9f007702d6be5bf72e1c7a7bb6",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_123/L2/i8/val/metrics.json": "9f9ff0f83ef74e0dc15439fe5dd0a0555d84487d582d4a129fb955751113241b",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_123/L2/r2/val/metrics.json": "d2075aa8755cc04ce9394db493a122920c3e22f0f18725b1ab6939a6e67592cb",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_123/L2/r4/val/metrics.json": "1218ea59f8b08ec261cc6cbbfa15df8159cab48dd082ac0e1882f22d8af60632",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_123/L3/i8/val/metrics.json": "9af52a566cb5ac2b26d283dcc5a02f399af46390a044f62b158be2b4f0564a67",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_123/L3/r2/val/metrics.json": "52a1ee725810db30a10fddcb91fb8ec7bbbf04304e7f1389e5f9d843ae94f47e",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_123/L3/r4/val/metrics.json": "aaf9175390d7e43134f4116a2b789cf914416a675a5eedd1025f30cfaa2ae82a",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_123/M1/i8/val/metrics.json": "982ea9db688d4b8c032a35d685961eaad5b250a6d030b8716707731f6e402af8",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_123/M1/r2/val/metrics.json": "01c0cddc396a541ae8d0bb2b1147ab502436120f17206c837401d57f72363cbb",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_123/M1/r4/val/metrics.json": "4c009215cdd7e600542387be368ceb341a44061d8946aa3c34738d6ddf0adff8",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_123/M2/i8/val/metrics.json": "7ec2a8a82fd52bdc5c25ace63ef039e5e9f67d467c749ed26b945f82b54f2181",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_123/M2/r2/val/metrics.json": "a9a33af37fb9b072a8a5665239fe4eac63a79fe9763b1ac74bdc0f89616c38ed",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_123/M2/r4/val/metrics.json": "0adf7c2fe0e2ec3c838e7619ee50462dfa864cd37c2170542c18da2ade208c20",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_123/M3/i8/val/metrics.json": "609ffe8201d0342ae9ddf993d62182849740d4ebcbebb1a7fb8bebc5662df145",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_123/M3/r2/val/metrics.json": "813832fe55382fe6579f42954979be41d3b78d19c14af78d14f8232c9486b413",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_123/M3/r4/val/metrics.json": "62005cb95045092053b461105cc2dd4e73a3300cf8e01de39a66719be7141b2e",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_123/M4/i8/val/metrics.json": "21760f123d2ab7962208dbb0ba83db764a3bd14548ab875fb0e0d465c232d317",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_123/M4/r2/val/metrics.json": "db2b0994717d32ecd823c4cb7d9f174c95682f4f7ba535ee08ec63e8c052fadc",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_123/M4/r4/val/metrics.json": "153e577afbeae981ade0a9fe4e58bb0b2e5fd43931406c958d58b2dabdbface3",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_123/source/i8/val/metrics.json": "8b8675b99a449674b2ba6f43ed879dda639cd5ee1a7f94af53cd13b1fa7c5773",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_123/source/r0/val/metrics.json": "9f7f574df07d106fe98177211cf7cb8f79ec6361b4eadc28110a0b7cc12296be",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_2026/H1/i8/val/metrics.json": "df0fef0a977c2467e303712761f011c402db08d700b6c4f949d197cab9a1a8a7",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_2026/H1/r2/val/metrics.json": "818da13ff41ad632aee4d406e8fcd493043cb1d46c0e3ec9d40194fd4290b1ae",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_2026/H1/r4/val/metrics.json": "23b804096b0ba4be009a0d64c0b02ed071529bf506d2f95a659edf8d37b32b80",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_2026/H2/i8/val/metrics.json": "c38d27a5a17e5cf6fd82ebe2283bfd586543c4ce9ecb318e179d23c3450b822f",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_2026/H2/r2/val/metrics.json": "401edd235540ee0eefbc2a2cb30ea810e14025961fa799d0e50aef80e874bde7",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_2026/H2/r4/val/metrics.json": "7e1633d67d6cb0015c05d6bbed5a1ba29d0beb32995f15b783b76c3d6c680ced",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_2026/H3/i8/val/metrics.json": "1d8cad4abd49cc69234f2ced0fa61b7e8b4a7aee14e2c2e3b7b1dd7696cb0b97",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_2026/H3/r2/val/metrics.json": "3cf4541e854bc83b1cb5c6d47ee206581dccfd0d10726ed510739ba0741fa3e4",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_2026/H3/r4/val/metrics.json": "2265932ae26f3fd1e9536785bd99b45f179dea9fb71941bf9eb555b5e45c474a",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_2026/L1/i8/val/metrics.json": "16b35f53a00f8a68995ac214486029274bd109f099ac1b796180962ce630e94d",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_2026/L1/r2/val/metrics.json": "89ec4c72431780c9327e6051e7c4a8080748406eee37c7f8300272a584d085e7",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_2026/L1/r4/val/metrics.json": "687664ee36c6e0934b407c80c7c86ebb593b13d4dcc2f48048045a9fc24d9fa5",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_2026/L2/i8/val/metrics.json": "44406f71225ebb814a4b7c57e546884ba554067c5257274d153d679d0e9a52f8",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_2026/L2/r2/val/metrics.json": "898b0d43a4ffd076986aa13b9191a3891703d5ed2bd9c3eeb8e36c7b6728a624",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_2026/L2/r4/val/metrics.json": "5774d67a687a249f71b86ecfa8ec3ea62c93019e29e1cf5ed576616c872aa6e3",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_2026/L3/i8/val/metrics.json": "6c79bb21c598e23035b4c4664890cabaa5c0b582c54cc1513364c62345fa099b",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_2026/L3/r2/val/metrics.json": "f0f98ca4cd9ccbb01ffd348520b0face85e89754f8b766c073ae6650994afa6b",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_2026/L3/r4/val/metrics.json": "48192ffefa54b245a7be637fef4aa3ce03f3aa55624525702053b814e5102524",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_2026/M1/i8/val/metrics.json": "00a5b49ba2bd95f273d25ba99e9014873e9e7d38e2abf6b6003ed5391c5d6bed",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_2026/M1/r2/val/metrics.json": "5086bd5ffad5f6b1ffe3ed8d62e25b38c13906311c8377c0a0bb228f51dd11c3",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_2026/M1/r4/val/metrics.json": "eb56a6eac4b82624ba76b376ebbf274bfe02c91f741578a4bdcc98e4be773daf",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_2026/M2/i8/val/metrics.json": "d08cf79812624c9139d66ef50376417e897f7d2db617ea29b0afb4cac3c66d79",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_2026/M2/r2/val/metrics.json": "34b521431951ff2de78220114e5670232c2ab6d98cbe5e9e9df74fcbf32d75d3",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_2026/M2/r4/val/metrics.json": "7e69c03d22dd44f5c31d435fbeadf81763062a0a07062a2395b0353c38eb4fed",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_2026/M3/i8/val/metrics.json": "3788b65ad75e5a68f60adb3c67e70efc38b800e546032d260c2c0fc29dbcac14",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_2026/M3/r2/val/metrics.json": "5ad8eb0f6c161eb5fbbfb83fd5361ec4de0f835c02de70f6dcfa8c3370391ab1",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_2026/M3/r4/val/metrics.json": "1e6a88092c4f54d7ac95ca533e3d1c39c6a21e39720a92e21bab4795cd5d4046",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_2026/M4/i8/val/metrics.json": "57ad4e1bc4050f04ca49aeef94ebae388bc7cb30cfe6b6416b91226304376e71",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_2026/M4/r2/val/metrics.json": "0bd551447872c39ccb240bf8e1fd907c5788aa9109ac08b0b96767bfacd4b37c",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_2026/M4/r4/val/metrics.json": "79af1b996dfcc81ae3cb51e4f919798381b4c66d9f97c1fd010bec35c7346b55",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_2026/source/i8/val/metrics.json": "1f7172a70c78e9285da0380a77d7acb4c57581fbc218765c589623ad6cd4854d",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_2026/source/r0/val/metrics.json": "349892de37630636ae5087e2712395f2d307d108a8f31dfecd93849f272bb5d9",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_3407/H1/i8/val/metrics.json": "696ad806ce7c4a55fb6168ddc8f52578a020b6e6416ff2dfa310f17bb2466910",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_3407/H1/r2/val/metrics.json": "eb2fa3d1211d747a7d03eec4c23d861709783f0868431e2e9b0611dd9b635df1",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_3407/H1/r4/val/metrics.json": "bdc8f7560f4a46a2bec14426141ed52738f417aa1fcd43cfac77976ce472dfec",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_3407/H2/i8/val/metrics.json": "ceba879b6afb407c48c83d01334c7454abd8edb0edf53b4a4a5f6798676a89f6",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_3407/H2/r2/val/metrics.json": "c3ffa93ac9e85340e4d0643e4a41939866a1492f0192627f3e8b4a3bc519121b",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_3407/H2/r4/val/metrics.json": "c62a1287fe7c6648f1fb16abbd1f9bd67f2a1335f5e5eaba58d8f3abb8fa70d0",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_3407/H3/i8/val/metrics.json": "1ba64a6d3504efc483a5f74e1182846014e3dea08114541e979fb5cf5336f6d2",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_3407/H3/r2/val/metrics.json": "0abfa9a3369e6afb441ebdec3bd1b2ed9937f5d1b05310580230a501b60888c0",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_3407/H3/r4/val/metrics.json": "85d02eeb29917c93152e4a98142031bcc30fbbf828b965ef8f31e3772603c290",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_3407/L1/i8/val/metrics.json": "168d7e0e94bbc8e88f8c9dd9222fb1e5a5c6c025284635930af5515308f89308",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_3407/L1/r2/val/metrics.json": "06c41d3c645b31f7f2e2b8013cea77d5aa999fb9a4477b6da6d14b2774c3b79b",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_3407/L1/r4/val/metrics.json": "f463bfd73ce99cdc0bc314b2fcbda3fda9b3eacfb75dbf86f7f0bbf70bf366ff",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_3407/L2/i8/val/metrics.json": "f608c8b6df008712443e53cf512edad0bc845d9e929a32b5654831e508b35d04",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_3407/L2/r2/val/metrics.json": "1d3a716cfa41d2c228397b3e4e415ab94840fa66a9a9f14dfa2bfb6a573dcea5",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_3407/L2/r4/val/metrics.json": "bf7986255bf5ae87a000e9defc92de181b3ae56dad89e492e4da6c028f437d13",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_3407/L3/i8/val/metrics.json": "ed95bf29ba2b5a0e9364c59ec74238b5f63d2ef06ff109ab4d98d8063c739f1a",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_3407/L3/r2/val/metrics.json": "37cc08ff8dfdb125fc5b9f896373e7ee4bcb34d9cc7fb283df564788c22f6280",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_3407/L3/r4/val/metrics.json": "e304d838da0169e0acdd918eacadb5093f2aaa6a4ecdf6ee1c34896d6b3b3506",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_3407/M1/i8/val/metrics.json": "677a3a714a0f170f2d4f6480175d83d1492efa06f299773e6b91561ecfb5d0f5",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_3407/M1/r2/val/metrics.json": "20981eb6693a0f85d4092bdb298dd576bdd50c8e51ddc431142befd85f3e58a4",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_3407/M1/r4/val/metrics.json": "0b32260d557c4b0e87ea179bf551094fe5c8fced223d2a16d3ddf19f99672e7a",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_3407/M2/i8/val/metrics.json": "0c2c9db9f3b42fe93e6830d8ac7edd905116d0be82e1a334b07b9f37f329302a",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_3407/M2/r2/val/metrics.json": "22a198b0568caa3be81924b15718d1d68ac09598b7beff1f43f5ac6cfabe1e1f",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_3407/M2/r4/val/metrics.json": "1ade3a92b781138db7b2f5f3d4ac7add4f9e6975cc397e46efa0b8eac81d889a",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_3407/M3/i8/val/metrics.json": "4b7e29f2c57104541bbc9af4eff5be4640e1eed5059000fcb5c21aaf2784451e",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_3407/M3/r2/val/metrics.json": "d1e990f5bc714c14657197dbef39a2cf1450aa2e1fe26d2fbea25accf242a209",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_3407/M3/r4/val/metrics.json": "5484dc2b6551110ddd72593509dce4ddd5b1d039f07996d4167dda67a067ff4d",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_3407/M4/i8/val/metrics.json": "008a8a992e83cb5ddebcb94b18a1c2e08f79c6ac02f9452f25156b6dcd6fe6e6",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_3407/M4/r2/val/metrics.json": "b30197398b56b3d2c9940141e4a4a736496a5ba073fa65332d77016f17452a3e",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_3407/M4/r4/val/metrics.json": "d0c1c81aefe021ef2b429bbceeb0887691cc43a332a54464cccb274abbf14204",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_3407/source/i8/val/metrics.json": "1a1699e11fb9ad80eeb19ab37c6d78d90bbdd7f869868bdfa2ae56426cb15b81",
+    "artifacts/supplement_20261201_v1/fewnerd/seed_3407/source/r0/val/metrics.json": "3be7b0b92829ff28ed0466b58c2e8c172fda1dc8157b0d4a9056ebb91a64cba5"
+  }
+}

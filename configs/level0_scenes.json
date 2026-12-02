@@ -1,0 +1,15 @@
+{
+  "model_name": "huawei-noah/TinyBERT_General_4L_312D",
+  "backend": "hf",
+  "local_files_only": true,
+  "device": null,
+  "max_length": 128,
+  "lora_r": 8,
+  "schema_registry": "configs/schemas/level0_registry.json",
+  "scenes": [
+    {"scene_id": "conll2003", "train_path": "data/conll2003/train.jsonl", "test_path": "data/conll2003/test.jsonl", "epochs": 1},
+    {"scene_id": "scierc", "train_path": "data/scierc/train.jsonl", "test_path": "data/scierc/test.jsonl", "epochs": 1},
+    {"scene_id": "wnut17", "train_path": "data/wnut17/train.jsonl", "test_path": "data/wnut17/test.jsonl", "epochs": 1},
+    {"scene_id": "fewnerd", "train_path": "data/fewnerd/train.jsonl", "test_path": "data/fewnerd/test.jsonl", "epochs": 1}
+  ]
+}

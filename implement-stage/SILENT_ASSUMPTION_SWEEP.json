@@ -1,0 +1,19 @@
+{
+  "review_route": "codex-agent",
+  "review_status": "REVIEW_UNAVAILABLE",
+  "review_independence": "not-run",
+  "acceptance_status": "provisional",
+  "reason": "The selected reviewer model was at capacity. Deterministic rung checks were run locally.",
+  "deterministic_checks": [
+    "python -m py_compile scfc_lora/*.py",
+    "python -m scfc_lora.smoke_test --train --infer",
+    "python -m scfc_lora.validate_data --config configs/level0_scenes.json",
+    "python -m scfc_lora.validate_hf --model-name huawei-noah/TinyBERT_General_4L_312D --local-files-only",
+    "local TinyBERT + PEFT four-scene train/save/reload/infer"
+  ],
+  "undeclared": [],
+  "stale_rows": [],
+  "notes": [
+    "The implementation explicitly records backend, local checkpoint mode, schema registry, prototype routing, and per-scene head choices in implement-stage/ASSUMPTIONS.md."
+  ]
+}

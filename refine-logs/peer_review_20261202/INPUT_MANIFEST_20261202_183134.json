@@ -1,0 +1,171 @@
+{
+  "schema_version": 1,
+  "created_at_local": "2026-12-02T18:41:50+08:00",
+  "plan_version": "20261202_183134",
+  "purpose": "Planning inputs only; no new experiment execution or claim of preregistration",
+  "original_inputs": [
+    {
+      "path": "/home/kanghouyu/.codex/attachments/294b2629-07b5-4930-a5e5-134df384a9ff/peer_review_report.md",
+      "sha256": "d82ec299c7bf6ec28fed3785583a3138b3032b7e775f1fd8975d9170ebc792f8",
+      "bytes": 45502
+    },
+    {
+      "path": "/home/kanghouyu/.codex/attachments/106181ce-deee-4801-856f-c97bd381e3d3/codex-clipboard-2bcf7061-773b-4fa2-90f6-2ea634025274.png",
+      "sha256": "4b7be53eb711ad560c05fa2daf108780864416cf4057a3dd39483fb44d8dcd9f",
+      "bytes": 406813
+    },
+    {
+      "path": "/home/kanghouyu/.codex/attachments/1371175c-0f98-433a-bb86-ee84de0e8eaf/codex-clipboard-1063ba50-d79f-4419-b8cd-5e0296c87458.png",
+      "sha256": "ea5f8d2a00eaa71c7285b72f2c8bef450820b7c19bca8225f5c363b06ab75b86",
+      "bytes": 110525
+    },
+    {
+      "path": "/home/kanghouyu/.codex/attachments/f5ca123e-d3f1-46db-932e-106752658f98/codex-clipboard-c4183959-3bfe-4fc0-97b8-9c2cec3eeb7c.png",
+      "sha256": "2d5b2e244660a955e29f8ebfd652f901a9d9402645f44c0c4cd4b155a07b232c",
+      "bytes": 222816
+    },
+    {
+      "path": "/home/kanghouyu/.codex/attachments/e1de92fa-496d-4231-9610-38044cb4bda7/codex-clipboard-b3ca746c-761f-4165-97f3-f561c963a12b.png",
+      "sha256": "cd9e77152e8dde91c59d6399f34e7854b649130a2f641e3ba9b2e56a01015cb4",
+      "bytes": 301117
+    },
+    {
+      "path": "/home/kanghouyu/.codex/attachments/a52c77c5-ea8c-4fa3-8825-51a7ae5ada37/codex-clipboard-f11e7faa-ab97-458d-8e16-1aaf2383d520.png",
+      "sha256": "2361342efbcb739f937efe8cb7ad8bd06f11ac1d88d34697a10ecb9f9564bb41",
+      "bytes": 318381
+    },
+    {
+      "path": "/home/kanghouyu/.codex/attachments/eb96e9b4-d005-448f-a0d8-7d8bedec898b/codex-clipboard-e1b22515-66eb-4bb3-8ade-caf2797c0b8d.png",
+      "sha256": "71109815474876a4afc89a2ef9f4a74d65f99314b9dc956fc5ae045b9321d135",
+      "bytes": 366856
+    },
+    {
+      "path": "/home/kanghouyu/.codex/attachments/8c89cea9-8a7d-47a6-9d6c-5e5ca89e3f66/codex-clipboard-87075712-75fb-4f31-8ff3-5bbce1754bd9.png",
+      "sha256": "827af5ee202659227aa3a5b51660d58947d8e9bb134e21d24427f84d4b0937c5",
+      "bytes": 382436
+    },
+    {
+      "path": "/home/kanghouyu/.codex/attachments/928d1dc2-c178-423d-887a-85b2af92e6ac/codex-clipboard-b659e7ff-d69f-44d4-997c-3fafbb68bb9b.png",
+      "sha256": "688f99815f2d1ee43afa713e3f2dff17f4949030e5d95ad046ac8f09547cf60f",
+      "bytes": 299074
+    },
+    {
+      "path": "/home/kanghouyu/.codex/attachments/35f780f5-3fcc-4e2a-9fc7-0132fc9478c7/codex-clipboard-3228c9e6-18ab-49f3-952b-b0cf19b6e440.png",
+      "sha256": "bc0b26107a9d58c18ba4e7fb4ae91ae54c3830cd3e36fb1c3ac1d3092a6704ca",
+      "bytes": 458315
+    },
+    {
+      "path": "/home/kanghouyu/.codex/attachments/147e454f-92c5-4b36-a5b4-8a41424a367a/codex-clipboard-b98ecaf3-c13f-4d41-af15-d77c51ac33a5.png",
+      "sha256": "28a9e1e87dfac5463bf1e7f96c2298eb27bd2665e18220503061dff27d0e7c03",
+      "bytes": 437166
+    },
+    {
+      "path": "/home/kanghouyu/work/first_work_v3/artifacts/supplement_20261201_v1/protocol.json",
+      "sha256": "31da9ba74ddd1d308f68c5774853fd0ee1dedf136b5779b8c1ce838ff4b4ecb4",
+      "bytes": 1578
+    },
+    {
+      "path": "/home/kanghouyu/work/first_work_v3/artifacts/supplement_20261201_v1/m0_frozen.json",
+      "sha256": "5e79f82cd332eef76b0013ea6bab6469537544ea41679fb482da16eecfd65658",
+      "bytes": 6049
+    },
+    {
+      "path": "/home/kanghouyu/work/first_work_v3/artifacts/supplement_20261201_v1/m0_data/crossner_manifest.json",
+      "sha256": "b66ff4fd09f8370c5845720b6e5947776a138049e4f48e54d62acc356c46e82f",
+      "bytes": 6579634
+    },
+    {
+      "path": "/home/kanghouyu/work/first_work_v3/artifacts/supplement_20261201_v1/m0_data/fewnerd_manifest.json",
+      "sha256": "1f24a23ef5354fc65094ed59e40fac4e8a4048aeae0b4ef69923527bc31587a4",
+      "bytes": 18386598
+    },
+    {
+      "path": "/home/kanghouyu/work/first_work_v3/artifacts/supplement_20261201_v1/crossner/test_freeze.json",
+      "sha256": "0c2ba0c033ce379eb447f021f890e5e34c40f42047b3a8ecffdb6e978506b319",
+      "bytes": 73234
+    },
+    {
+      "path": "/home/kanghouyu/work/first_work_v3/artifacts/supplement_20261201_v1/fewnerd/test_freeze.json",
+      "sha256": "04d7c7b44665f5b9191cbd9fd01e2e6e87480d2b473cc501e85fd73f95c7c90b",
+      "bytes": 109372
+    },
+    {
+      "path": "/home/kanghouyu/work/first_work_v3/artifacts/supplement_20261201_v1/crossner/summary.json",
+      "sha256": "8656d5ab77cafbe8d2f2602cc2193383e108859f58509daa2e1d331ed20c692f",
+      "bytes": 1508942
+    },
+    {
+      "path": "/home/kanghouyu/work/first_work_v3/artifacts/supplement_20261201_v1/fewnerd/summary.json",
+      "sha256": "0830f990685a949fce942350e2dacbc0ae9442606583e5b9f122b4412d6d3f5a",
+      "bytes": 976373
+    },
+    {
+      "path": "/home/kanghouyu/work/first_work_v3/artifacts/supplement_20261201_v1/cost_ledger.json",
+      "sha256": "e4d0e78d9d1931ab1f3247438eadb76714e732e7dd1c5b3755d2c11b2eedde0a",
+      "bytes": 3047114
+    },
+    {
+      "path": "/home/kanghouyu/work/first_work_v3/artifacts/supplement_20261201_v1/FINAL_EXPERIMENT_REPORT.md",
+      "sha256": "33c0ab0593929853b8144c3798098c5f6adbe6632a57a13f193be11511625225",
+      "bytes": 5943
+    },
+    {
+      "path": "/home/kanghouyu/work/first_work_v3/artifacts/supplement_20261201_v1/FINAL_AUDIT_STATUS.json",
+      "sha256": "8b2e3e983bee1154081396fa4baad4d7c772e76c54f6a15b6f352ac6093db400",
+      "bytes": 2221
+    },
+    {
+      "path": "/home/kanghouyu/work/first_work_v3/refine-logs/EXPERIMENT_PLAN_20261201_182352.md",
+      "sha256": "622f397628f84a728a73e51b108f6b4a5f516f90872744c48fee14d67a46daec",
+      "bytes": 24807
+    },
+    {
+      "path": "/home/kanghouyu/work/first_work_v3/refine-logs/EXPERIMENT_PLAN_20261201_224259.md",
+      "sha256": "234db6505d348d5f393525cb687597b9427eadd47f977d82aa69bbe31d9498e7",
+      "bytes": 49141
+    },
+    {
+      "path": "/home/kanghouyu/work/first_work_v3/refine-logs/EXPERIMENT_PLAN.md",
+      "sha256": "234db6505d348d5f393525cb687597b9427eadd47f977d82aa69bbe31d9498e7",
+      "bytes": 49141
+    },
+    {
+      "path": "/home/kanghouyu/work/first_work_v3/refine-logs/EXPERIMENT_TRACKER.md",
+      "sha256": "08713461094b3a89f79e7713c4edb74ac35a0bec435144c3d8a2a373e5d031f2",
+      "bytes": 22529
+    },
+    {
+      "path": "/home/kanghouyu/work/first_work_v3/scfc_lora/supplement/decisions.py",
+      "sha256": "7522236a3e90e9d50bc033e2e8cf4183858204944dfc9782bc8a0ab70543efb7",
+      "bytes": 17894
+    },
+    {
+      "path": "/home/kanghouyu/work/first_work_v3/scfc_lora/supplement/merges.py",
+      "sha256": "b4c6009e7c3c9eb6ff58151707bfc42bc8db65a18db6605e1bbdacc5994cc8ec",
+      "bytes": 15113
+    },
+    {
+      "path": "/home/kanghouyu/work/first_work_v3/scfc_lora/span_metrics.py",
+      "sha256": "f293d566b235e87307c70dda2d77f54340a4c535c287385c9dabbcf7cec7f1a8",
+      "bytes": 4902
+    },
+    {
+      "path": "/home/kanghouyu/work/first_work_v3/论文初稿_模式重叠感知的增量实体抽取参数管理.md",
+      "sha256": "aa5e534e116962ec60b07ec2908f06d4382db634c0e0b9fa991544cd2af52669",
+      "bytes": 95387
+    },
+    {
+      "path": "/home/kanghouyu/work/first_work_v3/实验总结报告_给导师_20261201.md",
+      "sha256": "eb7761a6d712f4a40e8f3d760c7a03b86fb69cdab84a715bfcd80d90acd41708",
+      "bytes": 37319
+    }
+  ],
+  "review_copy": {
+    "path": "/home/kanghouyu/work/first_work_v3/refine-logs/peer_review_20261202/inputs/peer_review_report.md",
+    "sha256": "d82ec299c7bf6ec28fed3785583a3138b3032b7e775f1fd8975d9170ebc792f8",
+    "bytes": 45502
+  },
+  "old_campaign_read_only": true,
+  "new_campaign_proposed": "artifacts/review_supplement_20261202_v1",
+  "new_experiments_started": false
+}

@@ -1,0 +1,4688 @@
+{
+  "schema_version": 1,
+  "threshold": 0.95,
+  "sampling_unit": "seed",
+  "population": "all registered services, including source",
+  "rank": {
+    "crossner": {
+      "seeds": [
+        "13",
+        "42",
+        "123"
+      ],
+      "scenes": [
+        "ai",
+        "literature",
+        "music",
+        "politics",
+        "science"
+      ],
+      "ranks": [
+        2,
+        3,
+        4,
+        5,
+        8
+      ],
+      "rows": [
+        {
+          "seed": "13",
+          "rank": 2,
+          "cost": {
+            "payload_bytes": 2129920,
+            "reference_payload_bytes": 8519680,
+            "payload_savings": 0.75,
+            "package_bytes": 2227169,
+            "reference_package_bytes": 8616874,
+            "package_savings": 0.7415339948106472,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/rank_sweep/crossner/deployments/seed_13/I2/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.837103612632668,
+              "macro_f1": 0.47607260198146595,
+              "violations": 1,
+              "denominator": 5,
+              "violation_rate": 0.2
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.7405820339212488,
+              "macro_f1": 0.0605031623489484,
+              "violations": 3,
+              "denominator": 5,
+              "violation_rate": 0.6
+            }
+          }
+        },
+        {
+          "seed": "13",
+          "rank": 3,
+          "cost": {
+            "payload_bytes": 3194880,
+            "reference_payload_bytes": 8519680,
+            "payload_savings": 0.625,
+            "package_bytes": 3292074,
+            "reference_package_bytes": 8616874,
+            "package_savings": 0.6179503146964898,
+            "manifest_path": "artifacts/supplement_20261201_v1/crossner/deployments/seed_13/I3/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.9275014356579929,
+              "macro_f1": 0.47154577298036265,
+              "violations": 1,
+              "denominator": 5,
+              "violation_rate": 0.2
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.7125093751233569,
+              "macro_f1": 0.06198975409737833,
+              "violations": 3,
+              "denominator": 5,
+              "violation_rate": 0.6
+            }
+          }
+        },
+        {
+          "seed": "13",
+          "rank": 4,
+          "cost": {
+            "payload_bytes": 4259840,
+            "reference_payload_bytes": 8519680,
+            "payload_savings": 0.5,
+            "package_bytes": 4357089,
+            "reference_package_bytes": 8616874,
+            "package_savings": 0.49435386893205124,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/rank_sweep/crossner/deployments/seed_13/I4/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.8960268724085446,
+              "macro_f1": 0.4722138698208643,
+              "violations": 1,
+              "denominator": 5,
+              "violation_rate": 0.2
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.868331508135169,
+              "macro_f1": 0.07497648365599037,
+              "violations": 1,
+              "denominator": 5,
+              "violation_rate": 0.2
+            }
+          }
+        },
+        {
+          "seed": "13",
+          "rank": 5,
+          "cost": {
+            "payload_bytes": 5324800,
+            "reference_payload_bytes": 8519680,
+            "payload_savings": 0.375,
+            "package_bytes": 5422049,
+            "reference_package_bytes": 8616874,
+            "package_savings": 0.37076380599275327,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/rank_sweep/crossner/deployments/seed_13/I5/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.9496959489205549,
+              "macro_f1": 0.4770743873660529,
+              "violations": 1,
+              "denominator": 5,
+              "violation_rate": 0.2
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.7483685786496851,
+              "macro_f1": 0.058653892891787164,
+              "violations": 3,
+              "denominator": 5,
+              "violation_rate": 0.6
+            }
+          }
+        },
+        {
+          "seed": "13",
+          "rank": 8,
+          "cost": {
+            "payload_bytes": 8519680,
+            "reference_payload_bytes": 8519680,
+            "payload_savings": 0.0,
+            "package_bytes": 8616874,
+            "reference_package_bytes": 8616874,
+            "package_savings": 0.0,
+            "manifest_path": "artifacts/supplement_20261201_v1/crossner/deployments/seed_13/I8/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 1.0,
+              "macro_f1": 0.47648440561543837,
+              "violations": 0,
+              "denominator": 5,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 1.0,
+              "macro_f1": 0.06369429080009216,
+              "violations": 0,
+              "denominator": 5,
+              "violation_rate": 0.0
+            }
+          }
+        },
+        {
+          "seed": "42",
+          "rank": 2,
+          "cost": {
+            "payload_bytes": 2129920,
+            "reference_payload_bytes": 8519680,
+            "payload_savings": 0.75,
+            "package_bytes": 2227169,
+            "reference_package_bytes": 8616874,
+            "package_savings": 0.7415339948106472,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/rank_sweep/crossner/deployments/seed_42/I2/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 1.0253982646057584,
+              "macro_f1": 0.48384081149915076,
+              "violations": 0,
+              "denominator": 5,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.8957956822759966,
+              "macro_f1": 0.0723690465204428,
+              "violations": 1,
+              "denominator": 5,
+              "violation_rate": 0.2
+            }
+          }
+        },
+        {
+          "seed": "42",
+          "rank": 3,
+          "cost": {
+            "payload_bytes": 3194880,
+            "reference_payload_bytes": 8519680,
+            "payload_savings": 0.625,
+            "package_bytes": 3292074,
+            "reference_package_bytes": 8616874,
+            "package_savings": 0.6179503146964898,
+            "manifest_path": "artifacts/supplement_20261201_v1/crossner/deployments/seed_42/I3/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.9764776323322435,
+              "macro_f1": 0.4786644638133068,
+              "violations": 0,
+              "denominator": 5,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.8006449185228545,
+              "macro_f1": 0.055271504862081974,
+              "violations": 3,
+              "denominator": 5,
+              "violation_rate": 0.6
+            }
+          }
+        },
+        {
+          "seed": "42",
+          "rank": 4,
+          "cost": {
+            "payload_bytes": 4259840,
+            "reference_payload_bytes": 8519680,
+            "payload_savings": 0.5,
+            "package_bytes": 4357089,
+            "reference_package_bytes": 8616874,
+            "package_savings": 0.49435386893205124,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/rank_sweep/crossner/deployments/seed_42/I4/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.9953596887863937,
+              "macro_f1": 0.48760680713606686,
+              "violations": 0,
+              "denominator": 5,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.9715520723176108,
+              "macro_f1": 0.07031321630539154,
+              "violations": 0,
+              "denominator": 5,
+              "violation_rate": 0.0
+            }
+          }
+        },
+        {
+          "seed": "42",
+          "rank": 5,
+          "cost": {
+            "payload_bytes": 5324800,
+            "reference_payload_bytes": 8519680,
+            "payload_savings": 0.375,
+            "package_bytes": 5422049,
+            "reference_package_bytes": 8616874,
+            "package_savings": 0.37076380599275327,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/rank_sweep/crossner/deployments/seed_42/I5/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.9681818181818181,
+              "macro_f1": 0.4765008832428657,
+              "violations": 0,
+              "denominator": 5,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.8219079743988928,
+              "macro_f1": 0.0661402927482941,
+              "violations": 2,
+              "denominator": 5,
+              "violation_rate": 0.4
+            }
+          }
+        },
+        {
+          "seed": "42",
+          "rank": 8,
+          "cost": {
+            "payload_bytes": 8519680,
+            "reference_payload_bytes": 8519680,
+            "payload_savings": 0.0,
+            "package_bytes": 8616874,
+            "reference_package_bytes": 8616874,
+            "package_savings": 0.0,
+            "manifest_path": "artifacts/supplement_20261201_v1/crossner/deployments/seed_42/I8/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 1.0,
+              "macro_f1": 0.46868262052262816,
+              "violations": 0,
+              "denominator": 5,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 1.0,
+              "macro_f1": 0.06050611379307498,
+              "violations": 0,
+              "denominator": 5,
+              "violation_rate": 0.0
+            }
+          }
+        },
+        {
+          "seed": "123",
+          "rank": 2,
+          "cost": {
+            "payload_bytes": 2129920,
+            "reference_payload_bytes": 8519680,
+            "payload_savings": 0.75,
+            "package_bytes": 2227174,
+            "reference_package_bytes": 8616879,
+            "package_savings": 0.7415335645307308,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/rank_sweep/crossner/deployments/seed_123/I2/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.943405963009061,
+              "macro_f1": 0.4733721952099489,
+              "violations": 1,
+              "denominator": 5,
+              "violation_rate": 0.2
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.8197452229299366,
+              "macro_f1": 0.062331316741247804,
+              "violations": 2,
+              "denominator": 5,
+              "violation_rate": 0.4
+            }
+          }
+        },
+        {
+          "seed": "123",
+          "rank": 3,
+          "cost": {
+            "payload_bytes": 3194880,
+            "reference_payload_bytes": 8519680,
+            "payload_savings": 0.625,
+            "package_bytes": 3292079,
+            "reference_package_bytes": 8616879,
+            "package_savings": 0.6179499561268065,
+            "manifest_path": "artifacts/supplement_20261201_v1/crossner/deployments/seed_123/I3/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.9642707350319808,
+              "macro_f1": 0.477790175200685,
+              "violations": 0,
+              "denominator": 5,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.9129894344313239,
+              "macro_f1": 0.06784455581177583,
+              "violations": 1,
+              "denominator": 5,
+              "violation_rate": 0.2
+            }
+          }
+        },
+        {
+          "seed": "123",
+          "rank": 4,
+          "cost": {
+            "payload_bytes": 4259840,
+            "reference_payload_bytes": 8519680,
+            "payload_savings": 0.5,
+            "package_bytes": 4357094,
+            "reference_package_bytes": 8616879,
+            "package_savings": 0.49435358208000835,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/rank_sweep/crossner/deployments/seed_123/I4/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.8270457079837675,
+              "macro_f1": 0.4504399081228994,
+              "violations": 1,
+              "denominator": 5,
+              "violation_rate": 0.2
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.894308943089431,
+              "macro_f1": 0.06263932922221385,
+              "violations": 1,
+              "denominator": 5,
+              "violation_rate": 0.2
+            }
+          }
+        },
+        {
+          "seed": "123",
+          "rank": 5,
+          "cost": {
+            "payload_bytes": 5324800,
+            "reference_payload_bytes": 8519680,
+            "payload_savings": 0.375,
+            "package_bytes": 5422054,
+            "reference_package_bytes": 8616879,
+            "package_savings": 0.37076359085464705,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/rank_sweep/crossner/deployments/seed_123/I5/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.9747563905505934,
+              "macro_f1": 0.47710851974090074,
+              "violations": 0,
+              "denominator": 5,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.8948837209302326,
+              "macro_f1": 0.0695969517384643,
+              "violations": 1,
+              "denominator": 5,
+              "violation_rate": 0.2
+            }
+          }
+        },
+        {
+          "seed": "123",
+          "rank": 8,
+          "cost": {
+            "payload_bytes": 8519680,
+            "reference_payload_bytes": 8519680,
+            "payload_savings": 0.0,
+            "package_bytes": 8616879,
+            "reference_package_bytes": 8616879,
+            "package_savings": 0.0,
+            "manifest_path": "artifacts/supplement_20261201_v1/crossner/deployments/seed_123/I8/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 1.0,
+              "macro_f1": 0.4715578577951131,
+              "violations": 0,
+              "denominator": 5,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 1.0,
+              "macro_f1": 0.06390753944026807,
+              "violations": 0,
+              "denominator": 5,
+              "violation_rate": 0.0
+            }
+          }
+        }
+      ]
+    },
+    "fewnerd": {
+      "seeds": [
+        "13",
+        "42",
+        "123",
+        "2026",
+        "3407"
+      ],
+      "scenes": [
+        "H1",
+        "H2",
+        "H3",
+        "L1",
+        "L2",
+        "L3",
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "source"
+      ],
+      "ranks": [
+        2,
+        3,
+        4,
+        8
+      ],
+      "rows": [
+        {
+          "seed": "13",
+          "rank": 2,
+          "cost": {
+            "payload_bytes": 4685824,
+            "reference_payload_bytes": 18743296,
+            "payload_savings": 0.75,
+            "package_bytes": 4899606,
+            "reference_package_bytes": 18956957,
+            "package_savings": 0.7415404803629613,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/rank_sweep/fewnerd/deployments/seed_13/I2/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.9740902361100288,
+              "macro_f1": 0.5993366238555392,
+              "violations": 0,
+              "denominator": 11,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.6763581623550402,
+              "macro_f1": 0.14617984016354782,
+              "violations": 9,
+              "denominator": 11,
+              "violation_rate": 0.8181818181818182
+            }
+          }
+        },
+        {
+          "seed": "13",
+          "rank": 3,
+          "cost": {
+            "payload_bytes": 7028736,
+            "reference_payload_bytes": 18743296,
+            "payload_savings": 0.625,
+            "package_bytes": 7242397,
+            "reference_package_bytes": 18956957,
+            "package_savings": 0.617955719369939,
+            "manifest_path": "artifacts/supplement_20261201_v1/fewnerd/deployments/seed_13/I3/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.9648845590064086,
+              "macro_f1": 0.5965965688987049,
+              "violations": 0,
+              "denominator": 11,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.7308553423674974,
+              "macro_f1": 0.1553513869795879,
+              "violations": 5,
+              "denominator": 11,
+              "violation_rate": 0.45454545454545453
+            }
+          }
+        },
+        {
+          "seed": "13",
+          "rank": 4,
+          "cost": {
+            "payload_bytes": 9371648,
+            "reference_payload_bytes": 18743296,
+            "payload_savings": 0.5,
+            "package_bytes": 9585430,
+            "reference_package_bytes": 18956957,
+            "package_savings": 0.4943581926149856,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/rank_sweep/fewnerd/deployments/seed_13/I4/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.9816832326923655,
+              "macro_f1": 0.6005242530503109,
+              "violations": 0,
+              "denominator": 11,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.6891164232683364,
+              "macro_f1": 0.15381115058510117,
+              "violations": 5,
+              "denominator": 11,
+              "violation_rate": 0.45454545454545453
+            }
+          }
+        },
+        {
+          "seed": "13",
+          "rank": 8,
+          "cost": {
+            "payload_bytes": 18743296,
+            "reference_payload_bytes": 18743296,
+            "payload_savings": 0.0,
+            "package_bytes": 18956957,
+            "reference_package_bytes": 18956957,
+            "package_savings": 0.0,
+            "manifest_path": "artifacts/supplement_20261201_v1/fewnerd/deployments/seed_13/I8/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 1.0,
+              "macro_f1": 0.5960088610037108,
+              "violations": 0,
+              "denominator": 11,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 1.0,
+              "macro_f1": 0.16770012838337103,
+              "violations": 0,
+              "denominator": 11,
+              "violation_rate": 0.0
+            }
+          }
+        },
+        {
+          "seed": "42",
+          "rank": 2,
+          "cost": {
+            "payload_bytes": 4685824,
+            "reference_payload_bytes": 18743296,
+            "payload_savings": 0.75,
+            "package_bytes": 4899606,
+            "reference_package_bytes": 18956957,
+            "package_savings": 0.7415404803629613,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/rank_sweep/fewnerd/deployments/seed_42/I2/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.9755998105673107,
+              "macro_f1": 0.5974320082952178,
+              "violations": 0,
+              "denominator": 11,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.8436657681940701,
+              "macro_f1": 0.15517013468950597,
+              "violations": 5,
+              "denominator": 11,
+              "violation_rate": 0.45454545454545453
+            }
+          }
+        },
+        {
+          "seed": "42",
+          "rank": 3,
+          "cost": {
+            "payload_bytes": 7028736,
+            "reference_payload_bytes": 18743296,
+            "payload_savings": 0.625,
+            "package_bytes": 7242397,
+            "reference_package_bytes": 18956957,
+            "package_savings": 0.617955719369939,
+            "manifest_path": "artifacts/supplement_20261201_v1/fewnerd/deployments/seed_42/I3/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.9870279566744732,
+              "macro_f1": 0.5994265301219405,
+              "violations": 0,
+              "denominator": 11,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.6953610085584829,
+              "macro_f1": 0.14844862259085337,
+              "violations": 7,
+              "denominator": 11,
+              "violation_rate": 0.6363636363636364
+            }
+          }
+        },
+        {
+          "seed": "42",
+          "rank": 4,
+          "cost": {
+            "payload_bytes": 9371648,
+            "reference_payload_bytes": 18743296,
+            "payload_savings": 0.5,
+            "package_bytes": 9585430,
+            "reference_package_bytes": 18956957,
+            "package_savings": 0.4943581926149856,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/rank_sweep/fewnerd/deployments/seed_42/I4/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.9778228033064028,
+              "macro_f1": 0.6015095559137034,
+              "violations": 0,
+              "denominator": 11,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.8367762950509614,
+              "macro_f1": 0.15329681416179183,
+              "violations": 6,
+              "denominator": 11,
+              "violation_rate": 0.5454545454545454
+            }
+          }
+        },
+        {
+          "seed": "42",
+          "rank": 8,
+          "cost": {
+            "payload_bytes": 18743296,
+            "reference_payload_bytes": 18743296,
+            "payload_savings": 0.0,
+            "package_bytes": 18956957,
+            "reference_package_bytes": 18956957,
+            "package_savings": 0.0,
+            "manifest_path": "artifacts/supplement_20261201_v1/fewnerd/deployments/seed_42/I8/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 1.0,
+              "macro_f1": 0.5973581983832994,
+              "violations": 0,
+              "denominator": 11,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 1.0,
+              "macro_f1": 0.16328031710876986,
+              "violations": 0,
+              "denominator": 11,
+              "violation_rate": 0.0
+            }
+          }
+        },
+        {
+          "seed": "123",
+          "rank": 2,
+          "cost": {
+            "payload_bytes": 4685824,
+            "reference_payload_bytes": 18743296,
+            "payload_savings": 0.75,
+            "package_bytes": 4899617,
+            "reference_package_bytes": 18956968,
+            "package_savings": 0.7415400500755185,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/rank_sweep/fewnerd/deployments/seed_123/I2/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.9733213515373893,
+              "macro_f1": 0.6003785423591043,
+              "violations": 0,
+              "denominator": 11,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.6200139123521813,
+              "macro_f1": 0.15981224026812355,
+              "violations": 1,
+              "denominator": 11,
+              "violation_rate": 0.09090909090909091
+            }
+          }
+        },
+        {
+          "seed": "123",
+          "rank": 3,
+          "cost": {
+            "payload_bytes": 7028736,
+            "reference_payload_bytes": 18743296,
+            "payload_savings": 0.625,
+            "package_bytes": 7242408,
+            "reference_package_bytes": 18956968,
+            "package_savings": 0.6179553607939835,
+            "manifest_path": "artifacts/supplement_20261201_v1/fewnerd/deployments/seed_123/I3/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.9598723079855156,
+              "macro_f1": 0.5942010140329949,
+              "violations": 0,
+              "denominator": 11,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.6787469935440313,
+              "macro_f1": 0.15678031181343738,
+              "violations": 2,
+              "denominator": 11,
+              "violation_rate": 0.18181818181818182
+            }
+          }
+        },
+        {
+          "seed": "123",
+          "rank": 4,
+          "cost": {
+            "payload_bytes": 9371648,
+            "reference_payload_bytes": 18743296,
+            "payload_savings": 0.5,
+            "package_bytes": 9585441,
+            "reference_package_bytes": 18956968,
+            "package_savings": 0.49435790575792504,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/rank_sweep/fewnerd/deployments/seed_123/I4/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.9736899427862411,
+              "macro_f1": 0.5957689879778392,
+              "violations": 0,
+              "denominator": 11,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.7771480956746395,
+              "macro_f1": 0.16187521636083765,
+              "violations": 3,
+              "denominator": 11,
+              "violation_rate": 0.2727272727272727
+            }
+          }
+        },
+        {
+          "seed": "123",
+          "rank": 8,
+          "cost": {
+            "payload_bytes": 18743296,
+            "reference_payload_bytes": 18743296,
+            "payload_savings": 0.0,
+            "package_bytes": 18956968,
+            "reference_package_bytes": 18956968,
+            "package_savings": 0.0,
+            "manifest_path": "artifacts/supplement_20261201_v1/fewnerd/deployments/seed_123/I8/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 1.0,
+              "macro_f1": 0.6017611439345688,
+              "violations": 0,
+              "denominator": 11,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 1.0,
+              "macro_f1": 0.1552233560782075,
+              "violations": 0,
+              "denominator": 11,
+              "violation_rate": 0.0
+            }
+          }
+        },
+        {
+          "seed": "2026",
+          "rank": 2,
+          "cost": {
+            "payload_bytes": 4685824,
+            "reference_payload_bytes": 18743296,
+            "payload_savings": 0.75,
+            "package_bytes": 4899628,
+            "reference_package_bytes": 18956979,
+            "package_savings": 0.741539619788575,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/rank_sweep/fewnerd/deployments/seed_2026/I2/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.9834031168281513,
+              "macro_f1": 0.5989181097633884,
+              "violations": 0,
+              "denominator": 11,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.6252929337487249,
+              "macro_f1": 0.14901922815420143,
+              "violations": 5,
+              "denominator": 11,
+              "violation_rate": 0.45454545454545453
+            }
+          }
+        },
+        {
+          "seed": "2026",
+          "rank": 3,
+          "cost": {
+            "payload_bytes": 7028736,
+            "reference_payload_bytes": 18743296,
+            "payload_savings": 0.625,
+            "package_bytes": 7242419,
+            "reference_package_bytes": 18956979,
+            "package_savings": 0.6179550022184441,
+            "manifest_path": "artifacts/supplement_20261201_v1/fewnerd/deployments/seed_2026/I3/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.9952230157660692,
+              "macro_f1": 0.6003489822468241,
+              "violations": 0,
+              "denominator": 11,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.7859792565674919,
+              "macro_f1": 0.16006228451311136,
+              "violations": 3,
+              "denominator": 11,
+              "violation_rate": 0.2727272727272727
+            }
+          }
+        },
+        {
+          "seed": "2026",
+          "rank": 4,
+          "cost": {
+            "payload_bytes": 9371648,
+            "reference_payload_bytes": 18743296,
+            "payload_savings": 0.5,
+            "package_bytes": 9585452,
+            "reference_package_bytes": 18956979,
+            "package_savings": 0.49435761890119734,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/rank_sweep/fewnerd/deployments/seed_2026/I4/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.9760060054127732,
+              "macro_f1": 0.5983083349447319,
+              "violations": 0,
+              "denominator": 11,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.7201228354516762,
+              "macro_f1": 0.15820674832769602,
+              "violations": 2,
+              "denominator": 11,
+              "violation_rate": 0.18181818181818182
+            }
+          }
+        },
+        {
+          "seed": "2026",
+          "rank": 8,
+          "cost": {
+            "payload_bytes": 18743296,
+            "reference_payload_bytes": 18743296,
+            "payload_savings": 0.0,
+            "package_bytes": 18956979,
+            "reference_package_bytes": 18956979,
+            "package_savings": 0.0,
+            "manifest_path": "artifacts/supplement_20261201_v1/fewnerd/deployments/seed_2026/I8/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 1.0,
+              "macro_f1": 0.5964336702678775,
+              "violations": 0,
+              "denominator": 11,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 1.0,
+              "macro_f1": 0.15269438219077913,
+              "violations": 0,
+              "denominator": 11,
+              "violation_rate": 0.0
+            }
+          }
+        },
+        {
+          "seed": "3407",
+          "rank": 2,
+          "cost": {
+            "payload_bytes": 4685824,
+            "reference_payload_bytes": 18743296,
+            "payload_savings": 0.75,
+            "package_bytes": 4899628,
+            "reference_package_bytes": 18956979,
+            "package_savings": 0.741539619788575,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/rank_sweep/fewnerd/deployments/seed_3407/I2/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.9695823069526893,
+              "macro_f1": 0.5997466034844421,
+              "violations": 0,
+              "denominator": 11,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.589835421108742,
+              "macro_f1": 0.1540715327907512,
+              "violations": 5,
+              "denominator": 11,
+              "violation_rate": 0.45454545454545453
+            }
+          }
+        },
+        {
+          "seed": "3407",
+          "rank": 3,
+          "cost": {
+            "payload_bytes": 7028736,
+            "reference_payload_bytes": 18743296,
+            "payload_savings": 0.625,
+            "package_bytes": 7242419,
+            "reference_package_bytes": 18956979,
+            "package_savings": 0.6179550022184441,
+            "manifest_path": "artifacts/supplement_20261201_v1/fewnerd/deployments/seed_3407/I3/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.979624390537531,
+              "macro_f1": 0.5944287182288576,
+              "violations": 0,
+              "denominator": 11,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.5258241758241757,
+              "macro_f1": 0.15495002822848514,
+              "violations": 4,
+              "denominator": 11,
+              "violation_rate": 0.36363636363636365
+            }
+          }
+        },
+        {
+          "seed": "3407",
+          "rank": 4,
+          "cost": {
+            "payload_bytes": 9371648,
+            "reference_payload_bytes": 18743296,
+            "payload_savings": 0.5,
+            "package_bytes": 9585452,
+            "reference_package_bytes": 18956979,
+            "package_savings": 0.49435761890119734,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/rank_sweep/fewnerd/deployments/seed_3407/I4/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.9752913928593169,
+              "macro_f1": 0.6001690713152534,
+              "violations": 0,
+              "denominator": 11,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.8453687585890975,
+              "macro_f1": 0.16329702034647334,
+              "violations": 3,
+              "denominator": 11,
+              "violation_rate": 0.2727272727272727
+            }
+          }
+        },
+        {
+          "seed": "3407",
+          "rank": 8,
+          "cost": {
+            "payload_bytes": 18743296,
+            "reference_payload_bytes": 18743296,
+            "payload_savings": 0.0,
+            "package_bytes": 18956979,
+            "reference_package_bytes": 18956979,
+            "package_savings": 0.0,
+            "manifest_path": "artifacts/supplement_20261201_v1/fewnerd/deployments/seed_3407/I8/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 1.0,
+              "macro_f1": 0.5995509666944617,
+              "violations": 0,
+              "denominator": 11,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 1.0,
+              "macro_f1": 0.15944428783094616,
+              "violations": 0,
+              "denominator": 11,
+              "violation_rate": 0.0
+            }
+          }
+        }
+      ]
+    }
+  },
+  "risk": {
+    "crossner": {
+      "seeds": [
+        "13",
+        "42",
+        "123"
+      ],
+      "scenes": [
+        "ai",
+        "literature",
+        "music",
+        "politics",
+        "science"
+      ],
+      "policies": [
+        "tau_0.10",
+        "tau_0.15",
+        "tau_0.20",
+        "tau_0.25",
+        "tau_0.30",
+        "tau_0.40",
+        "delta_0.00",
+        "delta_0.01",
+        "delta_0.02",
+        "delta_0.03",
+        "delta_0.05",
+        "J"
+      ],
+      "rows": [
+        {
+          "seed": "13",
+          "policy": "tau_0.10",
+          "family": "tau",
+          "parameter": 0.1,
+          "cost": {
+            "payload_bytes": 5966848,
+            "reference_payload_bytes": 8519680,
+            "payload_savings": 0.29963942307692304,
+            "package_bytes": 6092859,
+            "reference_package_bytes": 8616874,
+            "package_savings": 0.2929153890378343,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/crossner/seed_13/tau_0.10/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 1.0,
+              "macro_f1": 0.49065911587604755,
+              "violations": 0,
+              "denominator": 5,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.6375126141781918,
+              "macro_f1": 0.061575480045836295,
+              "violations": 1,
+              "denominator": 5,
+              "violation_rate": 0.2
+            }
+          }
+        },
+        {
+          "seed": "13",
+          "policy": "tau_0.15",
+          "family": "tau",
+          "parameter": 0.15,
+          "cost": {
+            "payload_bytes": 5966848,
+            "reference_payload_bytes": 8519680,
+            "payload_savings": 0.29963942307692304,
+            "package_bytes": 6092859,
+            "reference_package_bytes": 8616874,
+            "package_savings": 0.2929153890378343,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/crossner/seed_13/tau_0.15/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 1.0,
+              "macro_f1": 0.49065911587604755,
+              "violations": 0,
+              "denominator": 5,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.6375126141781918,
+              "macro_f1": 0.061575480045836295,
+              "violations": 1,
+              "denominator": 5,
+              "violation_rate": 0.2
+            }
+          }
+        },
+        {
+          "seed": "13",
+          "policy": "tau_0.20",
+          "family": "tau",
+          "parameter": 0.2,
+          "cost": {
+            "payload_bytes": 5966848,
+            "reference_payload_bytes": 8519680,
+            "payload_savings": 0.29963942307692304,
+            "package_bytes": 6092859,
+            "reference_package_bytes": 8616874,
+            "package_savings": 0.2929153890378343,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/crossner/seed_13/tau_0.20/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 1.0,
+              "macro_f1": 0.49065911587604755,
+              "violations": 0,
+              "denominator": 5,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.6375126141781918,
+              "macro_f1": 0.061575480045836295,
+              "violations": 1,
+              "denominator": 5,
+              "violation_rate": 0.2
+            }
+          }
+        },
+        {
+          "seed": "13",
+          "policy": "tau_0.25",
+          "family": "tau",
+          "parameter": 0.25,
+          "cost": {
+            "payload_bytes": 7243776,
+            "reference_payload_bytes": 8519680,
+            "payload_savings": 0.14975961538461535,
+            "package_bytes": 7360074,
+            "reference_package_bytes": 8616874,
+            "package_savings": 0.145853357029475,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/crossner/seed_13/tau_0.25/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 1.0,
+              "macro_f1": 0.48586530092553304,
+              "violations": 0,
+              "denominator": 5,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.997543751918944,
+              "macro_f1": 0.06587117867189068,
+              "violations": 0,
+              "denominator": 5,
+              "violation_rate": 0.0
+            }
+          }
+        },
+        {
+          "seed": "13",
+          "policy": "tau_0.30",
+          "family": "tau",
+          "parameter": 0.3,
+          "cost": {
+            "payload_bytes": 8519680,
+            "reference_payload_bytes": 8519680,
+            "payload_savings": 0.0,
+            "package_bytes": 8616874,
+            "reference_package_bytes": 8616874,
+            "package_savings": 0.0,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/crossner/seed_13/tau_0.30/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 1.0,
+              "macro_f1": 0.47648440561543837,
+              "violations": 0,
+              "denominator": 5,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 1.0,
+              "macro_f1": 0.06369429080009216,
+              "violations": 0,
+              "denominator": 5,
+              "violation_rate": 0.0
+            }
+          }
+        },
+        {
+          "seed": "13",
+          "policy": "tau_0.40",
+          "family": "tau",
+          "parameter": 0.4,
+          "cost": {
+            "payload_bytes": 8519680,
+            "reference_payload_bytes": 8519680,
+            "payload_savings": 0.0,
+            "package_bytes": 8616874,
+            "reference_package_bytes": 8616874,
+            "package_savings": 0.0,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/crossner/seed_13/tau_0.40/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 1.0,
+              "macro_f1": 0.47648440561543837,
+              "violations": 0,
+              "denominator": 5,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 1.0,
+              "macro_f1": 0.06369429080009216,
+              "violations": 0,
+              "denominator": 5,
+              "violation_rate": 0.0
+            }
+          }
+        },
+        {
+          "seed": "13",
+          "policy": "delta_0.00",
+          "family": "delta",
+          "parameter": 0.0,
+          "cost": {
+            "payload_bytes": 4264960,
+            "reference_payload_bytes": 8519680,
+            "payload_savings": 0.49939903846153844,
+            "package_bytes": 4410404,
+            "reference_package_bytes": 8616874,
+            "package_savings": 0.4881665903435515,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/crossner/seed_13/delta_0.00/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.9692226125509709,
+              "macro_f1": 0.4869969519457995,
+              "violations": 0,
+              "denominator": 5,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.6375126141781918,
+              "macro_f1": 0.06561053161056027,
+              "violations": 1,
+              "denominator": 5,
+              "violation_rate": 0.2
+            }
+          }
+        },
+        {
+          "seed": "13",
+          "policy": "delta_0.01",
+          "family": "delta",
+          "parameter": 0.01,
+          "cost": {
+            "payload_bytes": 5115904,
+            "reference_payload_bytes": 8519680,
+            "payload_savings": 0.3995192307692308,
+            "package_bytes": 5251633,
+            "reference_package_bytes": 8616874,
+            "package_savings": 0.3905408156136436,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/crossner/seed_13/delta_0.01/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.9692226125509709,
+              "macro_f1": 0.4877486363125918,
+              "violations": 0,
+              "denominator": 5,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.6375126141781918,
+              "macro_f1": 0.06387710017918347,
+              "violations": 1,
+              "denominator": 5,
+              "violation_rate": 0.2
+            }
+          }
+        },
+        {
+          "seed": "13",
+          "policy": "delta_0.02",
+          "family": "delta",
+          "parameter": 0.02,
+          "cost": {
+            "payload_bytes": 5966848,
+            "reference_payload_bytes": 8519680,
+            "payload_savings": 0.29963942307692304,
+            "package_bytes": 6092859,
+            "reference_package_bytes": 8616874,
+            "package_savings": 0.2929153890378343,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/crossner/seed_13/delta_0.02/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 1.0,
+              "macro_f1": 0.49065911587604755,
+              "violations": 0,
+              "denominator": 5,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.6375126141781918,
+              "macro_f1": 0.061575480045836295,
+              "violations": 1,
+              "denominator": 5,
+              "violation_rate": 0.2
+            }
+          }
+        },
+        {
+          "seed": "13",
+          "policy": "delta_0.03",
+          "family": "delta",
+          "parameter": 0.03,
+          "cost": {
+            "payload_bytes": 5966848,
+            "reference_payload_bytes": 8519680,
+            "payload_savings": 0.29963942307692304,
+            "package_bytes": 6092859,
+            "reference_package_bytes": 8616874,
+            "package_savings": 0.2929153890378343,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/crossner/seed_13/delta_0.03/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 1.0,
+              "macro_f1": 0.49065911587604755,
+              "violations": 0,
+              "denominator": 5,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.6375126141781918,
+              "macro_f1": 0.061575480045836295,
+              "violations": 1,
+              "denominator": 5,
+              "violation_rate": 0.2
+            }
+          }
+        },
+        {
+          "seed": "13",
+          "policy": "delta_0.05",
+          "family": "delta",
+          "parameter": 0.05,
+          "cost": {
+            "payload_bytes": 5966848,
+            "reference_payload_bytes": 8519680,
+            "payload_savings": 0.29963942307692304,
+            "package_bytes": 6092859,
+            "reference_package_bytes": 8616874,
+            "package_savings": 0.2929153890378343,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/crossner/seed_13/delta_0.05/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 1.0,
+              "macro_f1": 0.49065911587604755,
+              "violations": 0,
+              "denominator": 5,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.6375126141781918,
+              "macro_f1": 0.061575480045836295,
+              "violations": 1,
+              "denominator": 5,
+              "violation_rate": 0.2
+            }
+          }
+        },
+        {
+          "seed": "13",
+          "policy": "J",
+          "family": "J",
+          "parameter": null,
+          "cost": {
+            "payload_bytes": 5966848,
+            "reference_payload_bytes": 8519680,
+            "payload_savings": 0.29963942307692304,
+            "package_bytes": 6092859,
+            "reference_package_bytes": 8616874,
+            "package_savings": 0.2929153890378343,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/crossner/seed_13/J/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 1.0,
+              "macro_f1": 0.49065911587604755,
+              "violations": 0,
+              "denominator": 5,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.6375126141781918,
+              "macro_f1": 0.061575480045836295,
+              "violations": 1,
+              "denominator": 5,
+              "violation_rate": 0.2
+            }
+          }
+        },
+        {
+          "seed": "42",
+          "policy": "tau_0.10",
+          "family": "tau",
+          "parameter": 0.1,
+          "cost": {
+            "payload_bytes": 3838976,
+            "reference_payload_bytes": 8519680,
+            "payload_savings": 0.5493990384615385,
+            "package_bytes": 3984420,
+            "reference_package_bytes": 8616874,
+            "package_savings": 0.5376026155192707,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/crossner/seed_42/tau_0.10/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.9931318681318679,
+              "macro_f1": 0.48525729403482837,
+              "violations": 0,
+              "denominator": 5,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.6829914955275547,
+              "macro_f1": 0.053194069751711814,
+              "violations": 3,
+              "denominator": 5,
+              "violation_rate": 0.6
+            }
+          }
+        },
+        {
+          "seed": "42",
+          "policy": "tau_0.15",
+          "family": "tau",
+          "parameter": 0.15,
+          "cost": {
+            "payload_bytes": 3838976,
+            "reference_payload_bytes": 8519680,
+            "payload_savings": 0.5493990384615385,
+            "package_bytes": 3984420,
+            "reference_package_bytes": 8616874,
+            "package_savings": 0.5376026155192707,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/crossner/seed_42/tau_0.15/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.9931318681318679,
+              "macro_f1": 0.48525729403482837,
+              "violations": 0,
+              "denominator": 5,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.6829914955275547,
+              "macro_f1": 0.053194069751711814,
+              "violations": 3,
+              "denominator": 5,
+              "violation_rate": 0.6
+            }
+          }
+        },
+        {
+          "seed": "42",
+          "policy": "tau_0.20",
+          "family": "tau",
+          "parameter": 0.2,
+          "cost": {
+            "payload_bytes": 3838976,
+            "reference_payload_bytes": 8519680,
+            "payload_savings": 0.5493990384615385,
+            "package_bytes": 3984420,
+            "reference_package_bytes": 8616874,
+            "package_savings": 0.5376026155192707,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/crossner/seed_42/tau_0.20/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.9931318681318679,
+              "macro_f1": 0.48525729403482837,
+              "violations": 0,
+              "denominator": 5,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.6829914955275547,
+              "macro_f1": 0.053194069751711814,
+              "violations": 3,
+              "denominator": 5,
+              "violation_rate": 0.6
+            }
+          }
+        },
+        {
+          "seed": "42",
+          "policy": "tau_0.25",
+          "family": "tau",
+          "parameter": 0.25,
+          "cost": {
+            "payload_bytes": 7669760,
+            "reference_payload_bytes": 8519680,
+            "payload_savings": 0.09975961538461542,
+            "package_bytes": 7786058,
+            "reference_package_bytes": 8616874,
+            "package_savings": 0.09641733185375578,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/crossner/seed_42/tau_0.25/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.9931318681318679,
+              "macro_f1": 0.47064170496998403,
+              "violations": 0,
+              "denominator": 5,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.9013510849149604,
+              "macro_f1": 0.05930412233268668,
+              "violations": 1,
+              "denominator": 5,
+              "violation_rate": 0.2
+            }
+          }
+        },
+        {
+          "seed": "42",
+          "policy": "tau_0.30",
+          "family": "tau",
+          "parameter": 0.3,
+          "cost": {
+            "payload_bytes": 8519680,
+            "reference_payload_bytes": 8519680,
+            "payload_savings": 0.0,
+            "package_bytes": 8616874,
+            "reference_package_bytes": 8616874,
+            "package_savings": 0.0,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/crossner/seed_42/tau_0.30/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 1.0,
+              "macro_f1": 0.46868262052262816,
+              "violations": 0,
+              "denominator": 5,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 1.0,
+              "macro_f1": 0.06050611379307498,
+              "violations": 0,
+              "denominator": 5,
+              "violation_rate": 0.0
+            }
+          }
+        },
+        {
+          "seed": "42",
+          "policy": "tau_0.40",
+          "family": "tau",
+          "parameter": 0.4,
+          "cost": {
+            "payload_bytes": 8519680,
+            "reference_payload_bytes": 8519680,
+            "payload_savings": 0.0,
+            "package_bytes": 8616874,
+            "reference_package_bytes": 8616874,
+            "package_savings": 0.0,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/crossner/seed_42/tau_0.40/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 1.0,
+              "macro_f1": 0.46868262052262816,
+              "violations": 0,
+              "denominator": 5,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 1.0,
+              "macro_f1": 0.06050611379307498,
+              "violations": 0,
+              "denominator": 5,
+              "violation_rate": 0.0
+            }
+          }
+        },
+        {
+          "seed": "42",
+          "policy": "delta_0.00",
+          "family": "delta",
+          "parameter": 0.0,
+          "cost": {
+            "payload_bytes": 3838976,
+            "reference_payload_bytes": 8519680,
+            "payload_savings": 0.5493990384615385,
+            "package_bytes": 3984420,
+            "reference_package_bytes": 8616874,
+            "package_savings": 0.5376026155192707,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/crossner/seed_42/delta_0.00/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.9931318681318679,
+              "macro_f1": 0.48525729403482837,
+              "violations": 0,
+              "denominator": 5,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.6829914955275547,
+              "macro_f1": 0.053194069751711814,
+              "violations": 3,
+              "denominator": 5,
+              "violation_rate": 0.6
+            }
+          }
+        },
+        {
+          "seed": "42",
+          "policy": "delta_0.01",
+          "family": "delta",
+          "parameter": 0.01,
+          "cost": {
+            "payload_bytes": 3838976,
+            "reference_payload_bytes": 8519680,
+            "payload_savings": 0.5493990384615385,
+            "package_bytes": 3984420,
+            "reference_package_bytes": 8616874,
+            "package_savings": 0.5376026155192707,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/crossner/seed_42/delta_0.01/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.9931318681318679,
+              "macro_f1": 0.48525729403482837,
+              "violations": 0,
+              "denominator": 5,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.6829914955275547,
+              "macro_f1": 0.053194069751711814,
+              "violations": 3,
+              "denominator": 5,
+              "violation_rate": 0.6
+            }
+          }
+        },
+        {
+          "seed": "42",
+          "policy": "delta_0.02",
+          "family": "delta",
+          "parameter": 0.02,
+          "cost": {
+            "payload_bytes": 3838976,
+            "reference_payload_bytes": 8519680,
+            "payload_savings": 0.5493990384615385,
+            "package_bytes": 3984420,
+            "reference_package_bytes": 8616874,
+            "package_savings": 0.5376026155192707,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/crossner/seed_42/delta_0.02/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.9931318681318679,
+              "macro_f1": 0.48525729403482837,
+              "violations": 0,
+              "denominator": 5,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.6829914955275547,
+              "macro_f1": 0.053194069751711814,
+              "violations": 3,
+              "denominator": 5,
+              "violation_rate": 0.6
+            }
+          }
+        },
+        {
+          "seed": "42",
+          "policy": "delta_0.03",
+          "family": "delta",
+          "parameter": 0.03,
+          "cost": {
+            "payload_bytes": 4689920,
+            "reference_payload_bytes": 8519680,
+            "payload_savings": 0.4495192307692307,
+            "package_bytes": 4825648,
+            "reference_package_bytes": 8616874,
+            "package_savings": 0.439976956840729,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/crossner/seed_42/delta_0.03/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.9931318681318679,
+              "macro_f1": 0.4826658984904127,
+              "violations": 0,
+              "denominator": 5,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.6829914955275547,
+              "macro_f1": 0.054755225843098526,
+              "violations": 2,
+              "denominator": 5,
+              "violation_rate": 0.4
+            }
+          }
+        },
+        {
+          "seed": "42",
+          "policy": "delta_0.05",
+          "family": "delta",
+          "parameter": 0.05,
+          "cost": {
+            "payload_bytes": 4689920,
+            "reference_payload_bytes": 8519680,
+            "payload_savings": 0.4495192307692307,
+            "package_bytes": 4825648,
+            "reference_package_bytes": 8616874,
+            "package_savings": 0.439976956840729,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/crossner/seed_42/delta_0.05/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.9931318681318679,
+              "macro_f1": 0.4826658984904127,
+              "violations": 0,
+              "denominator": 5,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.6829914955275547,
+              "macro_f1": 0.054755225843098526,
+              "violations": 2,
+              "denominator": 5,
+              "violation_rate": 0.4
+            }
+          }
+        },
+        {
+          "seed": "42",
+          "policy": "J",
+          "family": "J",
+          "parameter": null,
+          "cost": {
+            "payload_bytes": 6392832,
+            "reference_payload_bytes": 8519680,
+            "payload_savings": 0.2496394230769231,
+            "package_bytes": 6518848,
+            "reference_package_bytes": 8616874,
+            "package_savings": 0.2434787836052842,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/crossner/seed_42/J/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.9931318681318679,
+              "macro_f1": 0.47534350743080556,
+              "violations": 0,
+              "denominator": 5,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.9013510849149604,
+              "macro_f1": 0.06089976526534839,
+              "violations": 1,
+              "denominator": 5,
+              "violation_rate": 0.2
+            }
+          }
+        },
+        {
+          "seed": "123",
+          "policy": "tau_0.10",
+          "family": "tau",
+          "parameter": 0.1,
+          "cost": {
+            "payload_bytes": 4689920,
+            "reference_payload_bytes": 8519680,
+            "payload_savings": 0.4495192307692307,
+            "package_bytes": 4825660,
+            "reference_package_bytes": 8616879,
+            "package_savings": 0.43997588918215047,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/crossner/seed_123/tau_0.10/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.9904266187557247,
+              "macro_f1": 0.4874589178510578,
+              "violations": 0,
+              "denominator": 5,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.907403456880083,
+              "macro_f1": 0.06658080345374624,
+              "violations": 1,
+              "denominator": 5,
+              "violation_rate": 0.2
+            }
+          }
+        },
+        {
+          "seed": "123",
+          "policy": "tau_0.15",
+          "family": "tau",
+          "parameter": 0.15,
+          "cost": {
+            "payload_bytes": 4689920,
+            "reference_payload_bytes": 8519680,
+            "payload_savings": 0.4495192307692307,
+            "package_bytes": 4825660,
+            "reference_package_bytes": 8616879,
+            "package_savings": 0.43997588918215047,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/crossner/seed_123/tau_0.15/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.9904266187557247,
+              "macro_f1": 0.4874589178510578,
+              "violations": 0,
+              "denominator": 5,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.907403456880083,
+              "macro_f1": 0.06658080345374624,
+              "violations": 1,
+              "denominator": 5,
+              "violation_rate": 0.2
+            }
+          }
+        },
+        {
+          "seed": "123",
+          "policy": "tau_0.20",
+          "family": "tau",
+          "parameter": 0.2,
+          "cost": {
+            "payload_bytes": 4689920,
+            "reference_payload_bytes": 8519680,
+            "payload_savings": 0.4495192307692307,
+            "package_bytes": 4825660,
+            "reference_package_bytes": 8616879,
+            "package_savings": 0.43997588918215047,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/crossner/seed_123/tau_0.20/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.9904266187557247,
+              "macro_f1": 0.4874589178510578,
+              "violations": 0,
+              "denominator": 5,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.907403456880083,
+              "macro_f1": 0.06658080345374624,
+              "violations": 1,
+              "denominator": 5,
+              "violation_rate": 0.2
+            }
+          }
+        },
+        {
+          "seed": "123",
+          "policy": "tau_0.25",
+          "family": "tau",
+          "parameter": 0.25,
+          "cost": {
+            "payload_bytes": 7243776,
+            "reference_payload_bytes": 8519680,
+            "payload_savings": 0.14975961538461535,
+            "package_bytes": 7360081,
+            "reference_package_bytes": 8616879,
+            "package_savings": 0.14585304029451962,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/crossner/seed_123/tau_0.25/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.9904266187557247,
+              "macro_f1": 0.47171029613940785,
+              "violations": 0,
+              "denominator": 5,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.907403456880083,
+              "macro_f1": 0.0619436602196456,
+              "violations": 1,
+              "denominator": 5,
+              "violation_rate": 0.2
+            }
+          }
+        },
+        {
+          "seed": "123",
+          "policy": "tau_0.30",
+          "family": "tau",
+          "parameter": 0.3,
+          "cost": {
+            "payload_bytes": 8519680,
+            "reference_payload_bytes": 8519680,
+            "payload_savings": 0.0,
+            "package_bytes": 8616879,
+            "reference_package_bytes": 8616879,
+            "package_savings": 0.0,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/crossner/seed_123/tau_0.30/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 1.0,
+              "macro_f1": 0.4715578577951131,
+              "violations": 0,
+              "denominator": 5,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 1.0,
+              "macro_f1": 0.06390753944026807,
+              "violations": 0,
+              "denominator": 5,
+              "violation_rate": 0.0
+            }
+          }
+        },
+        {
+          "seed": "123",
+          "policy": "tau_0.40",
+          "family": "tau",
+          "parameter": 0.4,
+          "cost": {
+            "payload_bytes": 8519680,
+            "reference_payload_bytes": 8519680,
+            "payload_savings": 0.0,
+            "package_bytes": 8616879,
+            "reference_package_bytes": 8616879,
+            "package_savings": 0.0,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/crossner/seed_123/tau_0.40/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 1.0,
+              "macro_f1": 0.4715578577951131,
+              "violations": 0,
+              "denominator": 5,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 1.0,
+              "macro_f1": 0.06390753944026807,
+              "violations": 0,
+              "denominator": 5,
+              "violation_rate": 0.0
+            }
+          }
+        },
+        {
+          "seed": "123",
+          "policy": "delta_0.00",
+          "family": "delta",
+          "parameter": 0.0,
+          "cost": {
+            "payload_bytes": 3838976,
+            "reference_payload_bytes": 8519680,
+            "payload_savings": 0.5493990384615385,
+            "package_bytes": 3984430,
+            "reference_package_bytes": 8616879,
+            "package_savings": 0.5376017233153674,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/crossner/seed_123/delta_0.00/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.9904266187557247,
+              "macro_f1": 0.4874583034395083,
+              "violations": 0,
+              "denominator": 5,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.8635771326698464,
+              "macro_f1": 0.0653078237668505,
+              "violations": 2,
+              "denominator": 5,
+              "violation_rate": 0.4
+            }
+          }
+        },
+        {
+          "seed": "123",
+          "policy": "delta_0.01",
+          "family": "delta",
+          "parameter": 0.01,
+          "cost": {
+            "payload_bytes": 4689920,
+            "reference_payload_bytes": 8519680,
+            "payload_savings": 0.4495192307692307,
+            "package_bytes": 4825660,
+            "reference_package_bytes": 8616879,
+            "package_savings": 0.43997588918215047,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/crossner/seed_123/delta_0.01/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.9904266187557247,
+              "macro_f1": 0.4874589178510578,
+              "violations": 0,
+              "denominator": 5,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.907403456880083,
+              "macro_f1": 0.06658080345374624,
+              "violations": 1,
+              "denominator": 5,
+              "violation_rate": 0.2
+            }
+          }
+        },
+        {
+          "seed": "123",
+          "policy": "delta_0.02",
+          "family": "delta",
+          "parameter": 0.02,
+          "cost": {
+            "payload_bytes": 4689920,
+            "reference_payload_bytes": 8519680,
+            "payload_savings": 0.4495192307692307,
+            "package_bytes": 4825660,
+            "reference_package_bytes": 8616879,
+            "package_savings": 0.43997588918215047,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/crossner/seed_123/delta_0.02/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.9904266187557247,
+              "macro_f1": 0.4874589178510578,
+              "violations": 0,
+              "denominator": 5,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.907403456880083,
+              "macro_f1": 0.06658080345374624,
+              "violations": 1,
+              "denominator": 5,
+              "violation_rate": 0.2
+            }
+          }
+        },
+        {
+          "seed": "123",
+          "policy": "delta_0.03",
+          "family": "delta",
+          "parameter": 0.03,
+          "cost": {
+            "payload_bytes": 4689920,
+            "reference_payload_bytes": 8519680,
+            "payload_savings": 0.4495192307692307,
+            "package_bytes": 4825660,
+            "reference_package_bytes": 8616879,
+            "package_savings": 0.43997588918215047,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/crossner/seed_123/delta_0.03/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.9904266187557247,
+              "macro_f1": 0.4874589178510578,
+              "violations": 0,
+              "denominator": 5,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.907403456880083,
+              "macro_f1": 0.06658080345374624,
+              "violations": 1,
+              "denominator": 5,
+              "violation_rate": 0.2
+            }
+          }
+        },
+        {
+          "seed": "123",
+          "policy": "delta_0.05",
+          "family": "delta",
+          "parameter": 0.05,
+          "cost": {
+            "payload_bytes": 4689920,
+            "reference_payload_bytes": 8519680,
+            "payload_savings": 0.4495192307692307,
+            "package_bytes": 4825660,
+            "reference_package_bytes": 8616879,
+            "package_savings": 0.43997588918215047,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/crossner/seed_123/delta_0.05/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.9904266187557247,
+              "macro_f1": 0.4874589178510578,
+              "violations": 0,
+              "denominator": 5,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.907403456880083,
+              "macro_f1": 0.06658080345374624,
+              "violations": 1,
+              "denominator": 5,
+              "violation_rate": 0.2
+            }
+          }
+        },
+        {
+          "seed": "123",
+          "policy": "J",
+          "family": "J",
+          "parameter": null,
+          "cost": {
+            "payload_bytes": 5966848,
+            "reference_payload_bytes": 8519680,
+            "payload_savings": 0.29963942307692304,
+            "package_bytes": 6092871,
+            "reference_package_bytes": 8616879,
+            "package_savings": 0.29291440671268565,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/crossner/seed_123/J/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.9904266187557247,
+              "macro_f1": 0.4863883093550762,
+              "violations": 0,
+              "denominator": 5,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.9656679151061175,
+              "macro_f1": 0.06801649675292437,
+              "violations": 0,
+              "denominator": 5,
+              "violation_rate": 0.0
+            }
+          }
+        }
+      ]
+    },
+    "fewnerd": {
+      "seeds": [
+        "13",
+        "42",
+        "123",
+        "2026",
+        "3407"
+      ],
+      "scenes": [
+        "H1",
+        "H2",
+        "H3",
+        "L1",
+        "L2",
+        "L3",
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "source"
+      ],
+      "policies": [
+        "tau_0.10",
+        "tau_0.15",
+        "tau_0.20",
+        "tau_0.25",
+        "tau_0.30",
+        "tau_0.40",
+        "delta_0.00",
+        "delta_0.01",
+        "delta_0.02",
+        "delta_0.03",
+        "delta_0.05",
+        "J"
+      ],
+      "rows": [
+        {
+          "seed": "13",
+          "policy": "tau_0.10",
+          "family": "tau",
+          "parameter": 0.1,
+          "cost": {
+            "payload_bytes": 15339520,
+            "reference_payload_bytes": 18743296,
+            "payload_savings": 0.1815996503496503,
+            "package_bytes": 15591695,
+            "reference_package_bytes": 18956957,
+            "package_savings": 0.17752121292462708,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/fewnerd/seed_13/tau_0.10/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.9207134817641754,
+              "macro_f1": 0.5908075863251754,
+              "violations": 1,
+              "denominator": 11,
+              "violation_rate": 0.09090909090909091
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.7720897286993297,
+              "macro_f1": 0.16007119449014848,
+              "violations": 3,
+              "denominator": 11,
+              "violation_rate": 0.2727272727272727
+            }
+          }
+        },
+        {
+          "seed": "13",
+          "policy": "tau_0.15",
+          "family": "tau",
+          "parameter": 0.15,
+          "cost": {
+            "payload_bytes": 16616448,
+            "reference_payload_bytes": 18743296,
+            "payload_savings": 0.113472465034965,
+            "package_bytes": 16858914,
+            "reference_package_bytes": 18956957,
+            "package_savings": 0.11067403908760254,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/fewnerd/seed_13/tau_0.15/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.9759095456137638,
+              "macro_f1": 0.5948536198942833,
+              "violations": 0,
+              "denominator": 11,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.8360882142523872,
+              "macro_f1": 0.1626968289604767,
+              "violations": 2,
+              "denominator": 11,
+              "violation_rate": 0.18181818181818182
+            }
+          }
+        },
+        {
+          "seed": "13",
+          "policy": "tau_0.20",
+          "family": "tau",
+          "parameter": 0.2,
+          "cost": {
+            "payload_bytes": 16616448,
+            "reference_payload_bytes": 18743296,
+            "payload_savings": 0.113472465034965,
+            "package_bytes": 16858914,
+            "reference_package_bytes": 18956957,
+            "package_savings": 0.11067403908760254,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/fewnerd/seed_13/tau_0.20/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.9759095456137638,
+              "macro_f1": 0.5948536198942833,
+              "violations": 0,
+              "denominator": 11,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.8360882142523872,
+              "macro_f1": 0.1626968289604767,
+              "violations": 2,
+              "denominator": 11,
+              "violation_rate": 0.18181818181818182
+            }
+          }
+        },
+        {
+          "seed": "13",
+          "policy": "tau_0.25",
+          "family": "tau",
+          "parameter": 0.25,
+          "cost": {
+            "payload_bytes": 16616448,
+            "reference_payload_bytes": 18743296,
+            "payload_savings": 0.113472465034965,
+            "package_bytes": 16858914,
+            "reference_package_bytes": 18956957,
+            "package_savings": 0.11067403908760254,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/fewnerd/seed_13/tau_0.25/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.9759095456137638,
+              "macro_f1": 0.5948536198942833,
+              "violations": 0,
+              "denominator": 11,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.8360882142523872,
+              "macro_f1": 0.1626968289604767,
+              "violations": 2,
+              "denominator": 11,
+              "violation_rate": 0.18181818181818182
+            }
+          }
+        },
+        {
+          "seed": "13",
+          "policy": "tau_0.30",
+          "family": "tau",
+          "parameter": 0.3,
+          "cost": {
+            "payload_bytes": 16616448,
+            "reference_payload_bytes": 18743296,
+            "payload_savings": 0.113472465034965,
+            "package_bytes": 16858914,
+            "reference_package_bytes": 18956957,
+            "package_savings": 0.11067403908760254,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/fewnerd/seed_13/tau_0.30/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.9759095456137638,
+              "macro_f1": 0.5948536198942833,
+              "violations": 0,
+              "denominator": 11,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.8360882142523872,
+              "macro_f1": 0.1626968289604767,
+              "violations": 2,
+              "denominator": 11,
+              "violation_rate": 0.18181818181818182
+            }
+          }
+        },
+        {
+          "seed": "13",
+          "policy": "tau_0.40",
+          "family": "tau",
+          "parameter": 0.4,
+          "cost": {
+            "payload_bytes": 16616448,
+            "reference_payload_bytes": 18743296,
+            "payload_savings": 0.113472465034965,
+            "package_bytes": 16858914,
+            "reference_package_bytes": 18956957,
+            "package_savings": 0.11067403908760254,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/fewnerd/seed_13/tau_0.40/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.9759095456137638,
+              "macro_f1": 0.5948536198942833,
+              "violations": 0,
+              "denominator": 11,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.8360882142523872,
+              "macro_f1": 0.1626968289604767,
+              "violations": 2,
+              "denominator": 11,
+              "violation_rate": 0.18181818181818182
+            }
+          }
+        },
+        {
+          "seed": "13",
+          "policy": "delta_0.00",
+          "family": "delta",
+          "parameter": 0.0,
+          "cost": {
+            "payload_bytes": 14913536,
+            "reference_payload_bytes": 18743296,
+            "payload_savings": 0.20432692307692313,
+            "package_bytes": 15165711,
+            "reference_package_bytes": 18956957,
+            "package_savings": 0.19999232999262484,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/fewnerd/seed_13/delta_0.00/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.9207134817641754,
+              "macro_f1": 0.5912245783276562,
+              "violations": 1,
+              "denominator": 11,
+              "violation_rate": 0.09090909090909091
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.6982057644588662,
+              "macro_f1": 0.15742801547766483,
+              "violations": 3,
+              "denominator": 11,
+              "violation_rate": 0.2727272727272727
+            }
+          }
+        },
+        {
+          "seed": "13",
+          "policy": "delta_0.01",
+          "family": "delta",
+          "parameter": 0.01,
+          "cost": {
+            "payload_bytes": 14913536,
+            "reference_payload_bytes": 18743296,
+            "payload_savings": 0.20432692307692313,
+            "package_bytes": 15165711,
+            "reference_package_bytes": 18956957,
+            "package_savings": 0.19999232999262484,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/fewnerd/seed_13/delta_0.01/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.9207134817641754,
+              "macro_f1": 0.5912245783276562,
+              "violations": 1,
+              "denominator": 11,
+              "violation_rate": 0.09090909090909091
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.6982057644588662,
+              "macro_f1": 0.15742801547766483,
+              "violations": 3,
+              "denominator": 11,
+              "violation_rate": 0.2727272727272727
+            }
+          }
+        },
+        {
+          "seed": "13",
+          "policy": "delta_0.02",
+          "family": "delta",
+          "parameter": 0.02,
+          "cost": {
+            "payload_bytes": 15339520,
+            "reference_payload_bytes": 18743296,
+            "payload_savings": 0.1815996503496503,
+            "package_bytes": 15591695,
+            "reference_package_bytes": 18956957,
+            "package_savings": 0.17752121292462708,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/fewnerd/seed_13/delta_0.02/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.9207134817641754,
+              "macro_f1": 0.5908075863251754,
+              "violations": 1,
+              "denominator": 11,
+              "violation_rate": 0.09090909090909091
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.7720897286993297,
+              "macro_f1": 0.16007119449014848,
+              "violations": 3,
+              "denominator": 11,
+              "violation_rate": 0.2727272727272727
+            }
+          }
+        },
+        {
+          "seed": "13",
+          "policy": "delta_0.03",
+          "family": "delta",
+          "parameter": 0.03,
+          "cost": {
+            "payload_bytes": 16190464,
+            "reference_payload_bytes": 18743296,
+            "payload_savings": 0.13619973776223782,
+            "package_bytes": 16432930,
+            "reference_package_bytes": 18956957,
+            "package_savings": 0.1331451561556003,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/fewnerd/seed_13/delta_0.03/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.9207134817641754,
+              "macro_f1": 0.5922510852500911,
+              "violations": 1,
+              "denominator": 11,
+              "violation_rate": 0.09090909090909091
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.7720897286993297,
+              "macro_f1": 0.1632133506719946,
+              "violations": 2,
+              "denominator": 11,
+              "violation_rate": 0.18181818181818182
+            }
+          }
+        },
+        {
+          "seed": "13",
+          "policy": "delta_0.05",
+          "family": "delta",
+          "parameter": 0.05,
+          "cost": {
+            "payload_bytes": 16190464,
+            "reference_payload_bytes": 18743296,
+            "payload_savings": 0.13619973776223782,
+            "package_bytes": 16432930,
+            "reference_package_bytes": 18956957,
+            "package_savings": 0.1331451561556003,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/fewnerd/seed_13/delta_0.05/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.9207134817641754,
+              "macro_f1": 0.5922510852500911,
+              "violations": 1,
+              "denominator": 11,
+              "violation_rate": 0.09090909090909091
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.7720897286993297,
+              "macro_f1": 0.1632133506719946,
+              "violations": 2,
+              "denominator": 11,
+              "violation_rate": 0.18181818181818182
+            }
+          }
+        },
+        {
+          "seed": "13",
+          "policy": "J",
+          "family": "J",
+          "parameter": null,
+          "cost": {
+            "payload_bytes": 17893376,
+            "reference_payload_bytes": 18743296,
+            "payload_savings": 0.045345279720279685,
+            "package_bytes": 18126133,
+            "reference_package_bytes": 18956957,
+            "package_savings": 0.043826865250577884,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/fewnerd/seed_13/J/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 1.0,
+              "macro_f1": 0.5973180458744717,
+              "violations": 0,
+              "denominator": 11,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.9374132354817165,
+              "macro_f1": 0.16717219091328053,
+              "violations": 1,
+              "denominator": 11,
+              "violation_rate": 0.09090909090909091
+            }
+          }
+        },
+        {
+          "seed": "42",
+          "policy": "tau_0.10",
+          "family": "tau",
+          "parameter": 0.1,
+          "cost": {
+            "payload_bytes": 15765504,
+            "reference_payload_bytes": 18743296,
+            "payload_savings": 0.1588723776223776,
+            "package_bytes": 16017679,
+            "reference_package_bytes": 18956957,
+            "package_savings": 0.15505009585662932,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/fewnerd/seed_42/tau_0.10/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.9659194459631856,
+              "macro_f1": 0.5939297269758955,
+              "violations": 0,
+              "denominator": 11,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.6640884815306839,
+              "macro_f1": 0.15379772379477907,
+              "violations": 3,
+              "denominator": 11,
+              "violation_rate": 0.2727272727272727
+            }
+          }
+        },
+        {
+          "seed": "42",
+          "policy": "tau_0.15",
+          "family": "tau",
+          "parameter": 0.15,
+          "cost": {
+            "payload_bytes": 16616448,
+            "reference_payload_bytes": 18743296,
+            "payload_savings": 0.113472465034965,
+            "package_bytes": 16858914,
+            "reference_package_bytes": 18956957,
+            "package_savings": 0.11067403908760254,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/fewnerd/seed_42/tau_0.15/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.9677737460537863,
+              "macro_f1": 0.5956483689804964,
+              "violations": 0,
+              "denominator": 11,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.7969832418408722,
+              "macro_f1": 0.15820018496869803,
+              "violations": 2,
+              "denominator": 11,
+              "violation_rate": 0.18181818181818182
+            }
+          }
+        },
+        {
+          "seed": "42",
+          "policy": "tau_0.20",
+          "family": "tau",
+          "parameter": 0.2,
+          "cost": {
+            "payload_bytes": 16616448,
+            "reference_payload_bytes": 18743296,
+            "payload_savings": 0.113472465034965,
+            "package_bytes": 16858914,
+            "reference_package_bytes": 18956957,
+            "package_savings": 0.11067403908760254,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/fewnerd/seed_42/tau_0.20/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.9677737460537863,
+              "macro_f1": 0.5956483689804964,
+              "violations": 0,
+              "denominator": 11,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.7969832418408722,
+              "macro_f1": 0.15820018496869803,
+              "violations": 2,
+              "denominator": 11,
+              "violation_rate": 0.18181818181818182
+            }
+          }
+        },
+        {
+          "seed": "42",
+          "policy": "tau_0.25",
+          "family": "tau",
+          "parameter": 0.25,
+          "cost": {
+            "payload_bytes": 16616448,
+            "reference_payload_bytes": 18743296,
+            "payload_savings": 0.113472465034965,
+            "package_bytes": 16858914,
+            "reference_package_bytes": 18956957,
+            "package_savings": 0.11067403908760254,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/fewnerd/seed_42/tau_0.25/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.9677737460537863,
+              "macro_f1": 0.5956483689804964,
+              "violations": 0,
+              "denominator": 11,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.7969832418408722,
+              "macro_f1": 0.15820018496869803,
+              "violations": 2,
+              "denominator": 11,
+              "violation_rate": 0.18181818181818182
+            }
+          }
+        },
+        {
+          "seed": "42",
+          "policy": "tau_0.30",
+          "family": "tau",
+          "parameter": 0.3,
+          "cost": {
+            "payload_bytes": 16616448,
+            "reference_payload_bytes": 18743296,
+            "payload_savings": 0.113472465034965,
+            "package_bytes": 16858914,
+            "reference_package_bytes": 18956957,
+            "package_savings": 0.11067403908760254,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/fewnerd/seed_42/tau_0.30/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.9677737460537863,
+              "macro_f1": 0.5956483689804964,
+              "violations": 0,
+              "denominator": 11,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.7969832418408722,
+              "macro_f1": 0.15820018496869803,
+              "violations": 2,
+              "denominator": 11,
+              "violation_rate": 0.18181818181818182
+            }
+          }
+        },
+        {
+          "seed": "42",
+          "policy": "tau_0.40",
+          "family": "tau",
+          "parameter": 0.4,
+          "cost": {
+            "payload_bytes": 16616448,
+            "reference_payload_bytes": 18743296,
+            "payload_savings": 0.113472465034965,
+            "package_bytes": 16858914,
+            "reference_package_bytes": 18956957,
+            "package_savings": 0.11067403908760254,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/fewnerd/seed_42/tau_0.40/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.9677737460537863,
+              "macro_f1": 0.5956483689804964,
+              "violations": 0,
+              "denominator": 11,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.7969832418408722,
+              "macro_f1": 0.15820018496869803,
+              "violations": 2,
+              "denominator": 11,
+              "violation_rate": 0.18181818181818182
+            }
+          }
+        },
+        {
+          "seed": "42",
+          "policy": "delta_0.00",
+          "family": "delta",
+          "parameter": 0.0,
+          "cost": {
+            "payload_bytes": 15339520,
+            "reference_payload_bytes": 18743296,
+            "payload_savings": 0.1815996503496503,
+            "package_bytes": 15591695,
+            "reference_package_bytes": 18956957,
+            "package_savings": 0.17752121292462708,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/fewnerd/seed_42/delta_0.00/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.9556593721826081,
+              "macro_f1": 0.5934123235982816,
+              "violations": 0,
+              "denominator": 11,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.6712684527063968,
+              "macro_f1": 0.15389182459988088,
+              "violations": 3,
+              "denominator": 11,
+              "violation_rate": 0.2727272727272727
+            }
+          }
+        },
+        {
+          "seed": "42",
+          "policy": "delta_0.01",
+          "family": "delta",
+          "parameter": 0.01,
+          "cost": {
+            "payload_bytes": 15765504,
+            "reference_payload_bytes": 18743296,
+            "payload_savings": 0.1588723776223776,
+            "package_bytes": 16017679,
+            "reference_package_bytes": 18956957,
+            "package_savings": 0.15505009585662932,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/fewnerd/seed_42/delta_0.01/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.9659194459631856,
+              "macro_f1": 0.5939297269758955,
+              "violations": 0,
+              "denominator": 11,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.6640884815306839,
+              "macro_f1": 0.15379772379477907,
+              "violations": 3,
+              "denominator": 11,
+              "violation_rate": 0.2727272727272727
+            }
+          }
+        },
+        {
+          "seed": "42",
+          "policy": "delta_0.02",
+          "family": "delta",
+          "parameter": 0.02,
+          "cost": {
+            "payload_bytes": 15765504,
+            "reference_payload_bytes": 18743296,
+            "payload_savings": 0.1588723776223776,
+            "package_bytes": 16017679,
+            "reference_package_bytes": 18956957,
+            "package_savings": 0.15505009585662932,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/fewnerd/seed_42/delta_0.02/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.9659194459631856,
+              "macro_f1": 0.5939297269758955,
+              "violations": 0,
+              "denominator": 11,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.6640884815306839,
+              "macro_f1": 0.15379772379477907,
+              "violations": 3,
+              "denominator": 11,
+              "violation_rate": 0.2727272727272727
+            }
+          }
+        },
+        {
+          "seed": "42",
+          "policy": "delta_0.03",
+          "family": "delta",
+          "parameter": 0.03,
+          "cost": {
+            "payload_bytes": 17467392,
+            "reference_payload_bytes": 18743296,
+            "payload_savings": 0.06807255244755239,
+            "package_bytes": 17700149,
+            "reference_package_bytes": 18956957,
+            "package_savings": 0.06629798231857575,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/fewnerd/seed_42/delta_0.03/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 1.0,
+              "macro_f1": 0.5975907800899144,
+              "violations": 0,
+              "denominator": 11,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.8809701450568568,
+              "macro_f1": 0.1619771709449009,
+              "violations": 1,
+              "denominator": 11,
+              "violation_rate": 0.09090909090909091
+            }
+          }
+        },
+        {
+          "seed": "42",
+          "policy": "delta_0.05",
+          "family": "delta",
+          "parameter": 0.05,
+          "cost": {
+            "payload_bytes": 18743296,
+            "reference_payload_bytes": 18743296,
+            "payload_savings": 0.0,
+            "package_bytes": 18956957,
+            "reference_package_bytes": 18956957,
+            "package_savings": 0.0,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/fewnerd/seed_42/delta_0.05/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 1.0,
+              "macro_f1": 0.5973581983832994,
+              "violations": 0,
+              "denominator": 11,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 1.0,
+              "macro_f1": 0.16328031710876986,
+              "violations": 0,
+              "denominator": 11,
+              "violation_rate": 0.0
+            }
+          }
+        },
+        {
+          "seed": "42",
+          "policy": "J",
+          "family": "J",
+          "parameter": null,
+          "cost": {
+            "payload_bytes": 17893376,
+            "reference_payload_bytes": 18743296,
+            "payload_savings": 0.045345279720279685,
+            "package_bytes": 18126133,
+            "reference_package_bytes": 18956957,
+            "package_savings": 0.043826865250577884,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/fewnerd/seed_42/J/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 1.0,
+              "macro_f1": 0.598581632064834,
+              "violations": 0,
+              "denominator": 11,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.9127594453886202,
+              "macro_f1": 0.1624999976119944,
+              "violations": 1,
+              "denominator": 11,
+              "violation_rate": 0.09090909090909091
+            }
+          }
+        },
+        {
+          "seed": "123",
+          "policy": "tau_0.10",
+          "family": "tau",
+          "parameter": 0.1,
+          "cost": {
+            "payload_bytes": 16190464,
+            "reference_payload_bytes": 18743296,
+            "payload_savings": 0.13619973776223782,
+            "package_bytes": 16432944,
+            "reference_package_bytes": 18956968,
+            "package_savings": 0.13314492064342776,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/fewnerd/seed_123/tau_0.10/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.9500385485522175,
+              "macro_f1": 0.5992510842265968,
+              "violations": 0,
+              "denominator": 11,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.7910605102255958,
+              "macro_f1": 0.15061030177721685,
+              "violations": 2,
+              "denominator": 11,
+              "violation_rate": 0.18181818181818182
+            }
+          }
+        },
+        {
+          "seed": "123",
+          "policy": "tau_0.15",
+          "family": "tau",
+          "parameter": 0.15,
+          "cost": {
+            "payload_bytes": 17467392,
+            "reference_payload_bytes": 18743296,
+            "payload_savings": 0.06807255244755239,
+            "package_bytes": 17700162,
+            "reference_package_bytes": 18956968,
+            "package_savings": 0.06629783834630099,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/fewnerd/seed_123/tau_0.15/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.9937259985055413,
+              "macro_f1": 0.6018323968812193,
+              "violations": 0,
+              "denominator": 11,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.90965330119861,
+              "macro_f1": 0.15280742666968852,
+              "violations": 1,
+              "denominator": 11,
+              "violation_rate": 0.09090909090909091
+            }
+          }
+        },
+        {
+          "seed": "123",
+          "policy": "tau_0.20",
+          "family": "tau",
+          "parameter": 0.2,
+          "cost": {
+            "payload_bytes": 17467392,
+            "reference_payload_bytes": 18743296,
+            "payload_savings": 0.06807255244755239,
+            "package_bytes": 17700162,
+            "reference_package_bytes": 18956968,
+            "package_savings": 0.06629783834630099,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/fewnerd/seed_123/tau_0.20/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.9937259985055413,
+              "macro_f1": 0.6018323968812193,
+              "violations": 0,
+              "denominator": 11,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.90965330119861,
+              "macro_f1": 0.15280742666968852,
+              "violations": 1,
+              "denominator": 11,
+              "violation_rate": 0.09090909090909091
+            }
+          }
+        },
+        {
+          "seed": "123",
+          "policy": "tau_0.25",
+          "family": "tau",
+          "parameter": 0.25,
+          "cost": {
+            "payload_bytes": 17467392,
+            "reference_payload_bytes": 18743296,
+            "payload_savings": 0.06807255244755239,
+            "package_bytes": 17700162,
+            "reference_package_bytes": 18956968,
+            "package_savings": 0.06629783834630099,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/fewnerd/seed_123/tau_0.25/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.9937259985055413,
+              "macro_f1": 0.6018323968812193,
+              "violations": 0,
+              "denominator": 11,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.90965330119861,
+              "macro_f1": 0.15280742666968852,
+              "violations": 1,
+              "denominator": 11,
+              "violation_rate": 0.09090909090909091
+            }
+          }
+        },
+        {
+          "seed": "123",
+          "policy": "tau_0.30",
+          "family": "tau",
+          "parameter": 0.3,
+          "cost": {
+            "payload_bytes": 17467392,
+            "reference_payload_bytes": 18743296,
+            "payload_savings": 0.06807255244755239,
+            "package_bytes": 17700162,
+            "reference_package_bytes": 18956968,
+            "package_savings": 0.06629783834630099,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/fewnerd/seed_123/tau_0.30/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.9937259985055413,
+              "macro_f1": 0.6018323968812193,
+              "violations": 0,
+              "denominator": 11,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.90965330119861,
+              "macro_f1": 0.15280742666968852,
+              "violations": 1,
+              "denominator": 11,
+              "violation_rate": 0.09090909090909091
+            }
+          }
+        },
+        {
+          "seed": "123",
+          "policy": "tau_0.40",
+          "family": "tau",
+          "parameter": 0.4,
+          "cost": {
+            "payload_bytes": 17467392,
+            "reference_payload_bytes": 18743296,
+            "payload_savings": 0.06807255244755239,
+            "package_bytes": 17700162,
+            "reference_package_bytes": 18956968,
+            "package_savings": 0.06629783834630099,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/fewnerd/seed_123/tau_0.40/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.9937259985055413,
+              "macro_f1": 0.6018323968812193,
+              "violations": 0,
+              "denominator": 11,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.90965330119861,
+              "macro_f1": 0.15280742666968852,
+              "violations": 1,
+              "denominator": 11,
+              "violation_rate": 0.09090909090909091
+            }
+          }
+        },
+        {
+          "seed": "123",
+          "policy": "delta_0.00",
+          "family": "delta",
+          "parameter": 0.0,
+          "cost": {
+            "payload_bytes": 16190464,
+            "reference_payload_bytes": 18743296,
+            "payload_savings": 0.13619973776223782,
+            "package_bytes": 16432944,
+            "reference_package_bytes": 18956968,
+            "package_savings": 0.13314492064342776,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/fewnerd/seed_123/delta_0.00/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.9500385485522175,
+              "macro_f1": 0.5992510842265968,
+              "violations": 0,
+              "denominator": 11,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.7910605102255958,
+              "macro_f1": 0.15061030177721685,
+              "violations": 2,
+              "denominator": 11,
+              "violation_rate": 0.18181818181818182
+            }
+          }
+        },
+        {
+          "seed": "123",
+          "policy": "delta_0.01",
+          "family": "delta",
+          "parameter": 0.01,
+          "cost": {
+            "payload_bytes": 16190464,
+            "reference_payload_bytes": 18743296,
+            "payload_savings": 0.13619973776223782,
+            "package_bytes": 16432944,
+            "reference_package_bytes": 18956968,
+            "package_savings": 0.13314492064342776,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/fewnerd/seed_123/delta_0.01/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.9500385485522175,
+              "macro_f1": 0.5992510842265968,
+              "violations": 0,
+              "denominator": 11,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.7910605102255958,
+              "macro_f1": 0.15061030177721685,
+              "violations": 2,
+              "denominator": 11,
+              "violation_rate": 0.18181818181818182
+            }
+          }
+        },
+        {
+          "seed": "123",
+          "policy": "delta_0.02",
+          "family": "delta",
+          "parameter": 0.02,
+          "cost": {
+            "payload_bytes": 16190464,
+            "reference_payload_bytes": 18743296,
+            "payload_savings": 0.13619973776223782,
+            "package_bytes": 16432944,
+            "reference_package_bytes": 18956968,
+            "package_savings": 0.13314492064342776,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/fewnerd/seed_123/delta_0.02/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.9500385485522175,
+              "macro_f1": 0.5992510842265968,
+              "violations": 0,
+              "denominator": 11,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.7910605102255958,
+              "macro_f1": 0.15061030177721685,
+              "violations": 2,
+              "denominator": 11,
+              "violation_rate": 0.18181818181818182
+            }
+          }
+        },
+        {
+          "seed": "123",
+          "policy": "delta_0.03",
+          "family": "delta",
+          "parameter": 0.03,
+          "cost": {
+            "payload_bytes": 16190464,
+            "reference_payload_bytes": 18743296,
+            "payload_savings": 0.13619973776223782,
+            "package_bytes": 16432944,
+            "reference_package_bytes": 18956968,
+            "package_savings": 0.13314492064342776,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/fewnerd/seed_123/delta_0.03/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.9500385485522175,
+              "macro_f1": 0.5992510842265968,
+              "violations": 0,
+              "denominator": 11,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.7910605102255958,
+              "macro_f1": 0.15061030177721685,
+              "violations": 2,
+              "denominator": 11,
+              "violation_rate": 0.18181818181818182
+            }
+          }
+        },
+        {
+          "seed": "123",
+          "policy": "delta_0.05",
+          "family": "delta",
+          "parameter": 0.05,
+          "cost": {
+            "payload_bytes": 17042432,
+            "reference_payload_bytes": 18743296,
+            "payload_savings": 0.09074519230769229,
+            "package_bytes": 17284912,
+            "reference_package_bytes": 18956968,
+            "package_savings": 0.08820271258568357,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/fewnerd/seed_123/delta_0.05/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.9324623881165492,
+              "macro_f1": 0.5971197723845083,
+              "violations": 1,
+              "denominator": 11,
+              "violation_rate": 0.09090909090909091
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.7618540775766253,
+              "macro_f1": 0.14921233917438645,
+              "violations": 2,
+              "denominator": 11,
+              "violation_rate": 0.18181818181818182
+            }
+          }
+        },
+        {
+          "seed": "123",
+          "policy": "J",
+          "family": "J",
+          "parameter": null,
+          "cost": {
+            "payload_bytes": 18743296,
+            "reference_payload_bytes": 18743296,
+            "payload_savings": 0.0,
+            "package_bytes": 18956968,
+            "reference_package_bytes": 18956968,
+            "package_savings": 0.0,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/fewnerd/seed_123/J/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 1.0,
+              "macro_f1": 0.6017611439345688,
+              "violations": 0,
+              "denominator": 11,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 1.0,
+              "macro_f1": 0.1552233560782075,
+              "violations": 0,
+              "denominator": 11,
+              "violation_rate": 0.0
+            }
+          }
+        },
+        {
+          "seed": "2026",
+          "policy": "tau_0.10",
+          "family": "tau",
+          "parameter": 0.1,
+          "cost": {
+            "payload_bytes": 16190464,
+            "reference_payload_bytes": 18743296,
+            "payload_savings": 0.13619973776223782,
+            "package_bytes": 16432958,
+            "reference_package_bytes": 18956979,
+            "package_savings": 0.13314468513152855,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/fewnerd/seed_2026/tau_0.10/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.9099865223251163,
+              "macro_f1": 0.5926452976377745,
+              "violations": 1,
+              "denominator": 11,
+              "violation_rate": 0.09090909090909091
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.830235556076409,
+              "macro_f1": 0.14930217146270838,
+              "violations": 1,
+              "denominator": 11,
+              "violation_rate": 0.09090909090909091
+            }
+          }
+        },
+        {
+          "seed": "2026",
+          "policy": "tau_0.15",
+          "family": "tau",
+          "parameter": 0.15,
+          "cost": {
+            "payload_bytes": 17467392,
+            "reference_payload_bytes": 18743296,
+            "payload_savings": 0.06807255244755239,
+            "package_bytes": 17700175,
+            "reference_package_bytes": 18956979,
+            "package_savings": 0.0662976943741933,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/fewnerd/seed_2026/tau_0.15/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.9996278146516966,
+              "macro_f1": 0.5972498548238884,
+              "violations": 0,
+              "denominator": 11,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.830235556076409,
+              "macro_f1": 0.14960582873330155,
+              "violations": 1,
+              "denominator": 11,
+              "violation_rate": 0.09090909090909091
+            }
+          }
+        },
+        {
+          "seed": "2026",
+          "policy": "tau_0.20",
+          "family": "tau",
+          "parameter": 0.2,
+          "cost": {
+            "payload_bytes": 17467392,
+            "reference_payload_bytes": 18743296,
+            "payload_savings": 0.06807255244755239,
+            "package_bytes": 17700175,
+            "reference_package_bytes": 18956979,
+            "package_savings": 0.0662976943741933,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/fewnerd/seed_2026/tau_0.20/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.9996278146516966,
+              "macro_f1": 0.5972498548238884,
+              "violations": 0,
+              "denominator": 11,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.830235556076409,
+              "macro_f1": 0.14960582873330155,
+              "violations": 1,
+              "denominator": 11,
+              "violation_rate": 0.09090909090909091
+            }
+          }
+        },
+        {
+          "seed": "2026",
+          "policy": "tau_0.25",
+          "family": "tau",
+          "parameter": 0.25,
+          "cost": {
+            "payload_bytes": 17467392,
+            "reference_payload_bytes": 18743296,
+            "payload_savings": 0.06807255244755239,
+            "package_bytes": 17700175,
+            "reference_package_bytes": 18956979,
+            "package_savings": 0.0662976943741933,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/fewnerd/seed_2026/tau_0.25/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.9996278146516966,
+              "macro_f1": 0.5972498548238884,
+              "violations": 0,
+              "denominator": 11,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.830235556076409,
+              "macro_f1": 0.14960582873330155,
+              "violations": 1,
+              "denominator": 11,
+              "violation_rate": 0.09090909090909091
+            }
+          }
+        },
+        {
+          "seed": "2026",
+          "policy": "tau_0.30",
+          "family": "tau",
+          "parameter": 0.3,
+          "cost": {
+            "payload_bytes": 17467392,
+            "reference_payload_bytes": 18743296,
+            "payload_savings": 0.06807255244755239,
+            "package_bytes": 17700175,
+            "reference_package_bytes": 18956979,
+            "package_savings": 0.0662976943741933,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/fewnerd/seed_2026/tau_0.30/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.9996278146516966,
+              "macro_f1": 0.5972498548238884,
+              "violations": 0,
+              "denominator": 11,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.830235556076409,
+              "macro_f1": 0.14960582873330155,
+              "violations": 1,
+              "denominator": 11,
+              "violation_rate": 0.09090909090909091
+            }
+          }
+        },
+        {
+          "seed": "2026",
+          "policy": "tau_0.40",
+          "family": "tau",
+          "parameter": 0.4,
+          "cost": {
+            "payload_bytes": 17467392,
+            "reference_payload_bytes": 18743296,
+            "payload_savings": 0.06807255244755239,
+            "package_bytes": 17700175,
+            "reference_package_bytes": 18956979,
+            "package_savings": 0.0662976943741933,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/fewnerd/seed_2026/tau_0.40/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.9996278146516966,
+              "macro_f1": 0.5972498548238884,
+              "violations": 0,
+              "denominator": 11,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.830235556076409,
+              "macro_f1": 0.14960582873330155,
+              "violations": 1,
+              "denominator": 11,
+              "violation_rate": 0.09090909090909091
+            }
+          }
+        },
+        {
+          "seed": "2026",
+          "policy": "delta_0.00",
+          "family": "delta",
+          "parameter": 0.0,
+          "cost": {
+            "payload_bytes": 14913536,
+            "reference_payload_bytes": 18743296,
+            "payload_savings": 0.20432692307692313,
+            "package_bytes": 15165741,
+            "reference_package_bytes": 18956979,
+            "package_savings": 0.1999916758888639,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/fewnerd/seed_2026/delta_0.00/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.9099865223251163,
+              "macro_f1": 0.5911783055344885,
+              "violations": 1,
+              "denominator": 11,
+              "violation_rate": 0.09090909090909091
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.830235556076409,
+              "macro_f1": 0.14724683426138108,
+              "violations": 2,
+              "denominator": 11,
+              "violation_rate": 0.18181818181818182
+            }
+          }
+        },
+        {
+          "seed": "2026",
+          "policy": "delta_0.01",
+          "family": "delta",
+          "parameter": 0.01,
+          "cost": {
+            "payload_bytes": 14913536,
+            "reference_payload_bytes": 18743296,
+            "payload_savings": 0.20432692307692313,
+            "package_bytes": 15165741,
+            "reference_package_bytes": 18956979,
+            "package_savings": 0.1999916758888639,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/fewnerd/seed_2026/delta_0.01/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.9099865223251163,
+              "macro_f1": 0.5911783055344885,
+              "violations": 1,
+              "denominator": 11,
+              "violation_rate": 0.09090909090909091
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.830235556076409,
+              "macro_f1": 0.14724683426138108,
+              "violations": 2,
+              "denominator": 11,
+              "violation_rate": 0.18181818181818182
+            }
+          }
+        },
+        {
+          "seed": "2026",
+          "policy": "delta_0.02",
+          "family": "delta",
+          "parameter": 0.02,
+          "cost": {
+            "payload_bytes": 16190464,
+            "reference_payload_bytes": 18743296,
+            "payload_savings": 0.13619973776223782,
+            "package_bytes": 16432958,
+            "reference_package_bytes": 18956979,
+            "package_savings": 0.13314468513152855,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/fewnerd/seed_2026/delta_0.02/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.9099865223251163,
+              "macro_f1": 0.5926452976377745,
+              "violations": 1,
+              "denominator": 11,
+              "violation_rate": 0.09090909090909091
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.830235556076409,
+              "macro_f1": 0.14930217146270838,
+              "violations": 1,
+              "denominator": 11,
+              "violation_rate": 0.09090909090909091
+            }
+          }
+        },
+        {
+          "seed": "2026",
+          "policy": "delta_0.03",
+          "family": "delta",
+          "parameter": 0.03,
+          "cost": {
+            "payload_bytes": 16616448,
+            "reference_payload_bytes": 18743296,
+            "payload_savings": 0.113472465034965,
+            "package_bytes": 16858942,
+            "reference_package_bytes": 18956979,
+            "package_savings": 0.11067359414176703,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/fewnerd/seed_2026/delta_0.03/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.9467314629309533,
+              "macro_f1": 0.5945249514928453,
+              "violations": 1,
+              "denominator": 11,
+              "violation_rate": 0.09090909090909091
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.830235556076409,
+              "macro_f1": 0.15033061858439076,
+              "violations": 1,
+              "denominator": 11,
+              "violation_rate": 0.09090909090909091
+            }
+          }
+        },
+        {
+          "seed": "2026",
+          "policy": "delta_0.05",
+          "family": "delta",
+          "parameter": 0.05,
+          "cost": {
+            "payload_bytes": 18743296,
+            "reference_payload_bytes": 18743296,
+            "payload_savings": 0.0,
+            "package_bytes": 18956979,
+            "reference_package_bytes": 18956979,
+            "package_savings": 0.0,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/fewnerd/seed_2026/delta_0.05/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 1.0,
+              "macro_f1": 0.5964336702678775,
+              "violations": 0,
+              "denominator": 11,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 1.0,
+              "macro_f1": 0.15269438219077913,
+              "violations": 0,
+              "denominator": 11,
+              "violation_rate": 0.0
+            }
+          }
+        },
+        {
+          "seed": "2026",
+          "policy": "J",
+          "family": "J",
+          "parameter": null,
+          "cost": {
+            "payload_bytes": 17467392,
+            "reference_payload_bytes": 18743296,
+            "payload_savings": 0.06807255244755239,
+            "package_bytes": 17700175,
+            "reference_package_bytes": 18956979,
+            "package_savings": 0.0662976943741933,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/fewnerd/seed_2026/J/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.9996278146516966,
+              "macro_f1": 0.5972498548238884,
+              "violations": 0,
+              "denominator": 11,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.830235556076409,
+              "macro_f1": 0.14960582873330155,
+              "violations": 1,
+              "denominator": 11,
+              "violation_rate": 0.09090909090909091
+            }
+          }
+        },
+        {
+          "seed": "3407",
+          "policy": "tau_0.10",
+          "family": "tau",
+          "parameter": 0.1,
+          "cost": {
+            "payload_bytes": 14913536,
+            "reference_payload_bytes": 18743296,
+            "payload_savings": 0.20432692307692313,
+            "package_bytes": 15165741,
+            "reference_package_bytes": 18956979,
+            "package_savings": 0.1999916758888639,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/fewnerd/seed_3407/tau_0.10/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.9507986093616165,
+              "macro_f1": 0.5960172886502711,
+              "violations": 0,
+              "denominator": 11,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.7519957885411084,
+              "macro_f1": 0.1491191703268246,
+              "violations": 3,
+              "denominator": 11,
+              "violation_rate": 0.2727272727272727
+            }
+          }
+        },
+        {
+          "seed": "3407",
+          "policy": "tau_0.15",
+          "family": "tau",
+          "parameter": 0.15,
+          "cost": {
+            "payload_bytes": 16190464,
+            "reference_payload_bytes": 18743296,
+            "payload_savings": 0.13619973776223782,
+            "package_bytes": 16432958,
+            "reference_package_bytes": 18956979,
+            "package_savings": 0.13314468513152855,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/fewnerd/seed_3407/tau_0.15/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.9848813192928386,
+              "macro_f1": 0.5985015884606096,
+              "violations": 0,
+              "denominator": 11,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.7519957885411084,
+              "macro_f1": 0.15029113219278156,
+              "violations": 2,
+              "denominator": 11,
+              "violation_rate": 0.18181818181818182
+            }
+          }
+        },
+        {
+          "seed": "3407",
+          "policy": "tau_0.20",
+          "family": "tau",
+          "parameter": 0.2,
+          "cost": {
+            "payload_bytes": 16190464,
+            "reference_payload_bytes": 18743296,
+            "payload_savings": 0.13619973776223782,
+            "package_bytes": 16432958,
+            "reference_package_bytes": 18956979,
+            "package_savings": 0.13314468513152855,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/fewnerd/seed_3407/tau_0.20/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.9848813192928386,
+              "macro_f1": 0.5985015884606096,
+              "violations": 0,
+              "denominator": 11,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.7519957885411084,
+              "macro_f1": 0.15029113219278156,
+              "violations": 2,
+              "denominator": 11,
+              "violation_rate": 0.18181818181818182
+            }
+          }
+        },
+        {
+          "seed": "3407",
+          "policy": "tau_0.25",
+          "family": "tau",
+          "parameter": 0.25,
+          "cost": {
+            "payload_bytes": 16190464,
+            "reference_payload_bytes": 18743296,
+            "payload_savings": 0.13619973776223782,
+            "package_bytes": 16432958,
+            "reference_package_bytes": 18956979,
+            "package_savings": 0.13314468513152855,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/fewnerd/seed_3407/tau_0.25/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.9848813192928386,
+              "macro_f1": 0.5985015884606096,
+              "violations": 0,
+              "denominator": 11,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.7519957885411084,
+              "macro_f1": 0.15029113219278156,
+              "violations": 2,
+              "denominator": 11,
+              "violation_rate": 0.18181818181818182
+            }
+          }
+        },
+        {
+          "seed": "3407",
+          "policy": "tau_0.30",
+          "family": "tau",
+          "parameter": 0.3,
+          "cost": {
+            "payload_bytes": 16190464,
+            "reference_payload_bytes": 18743296,
+            "payload_savings": 0.13619973776223782,
+            "package_bytes": 16432958,
+            "reference_package_bytes": 18956979,
+            "package_savings": 0.13314468513152855,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/fewnerd/seed_3407/tau_0.30/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.9848813192928386,
+              "macro_f1": 0.5985015884606096,
+              "violations": 0,
+              "denominator": 11,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.7519957885411084,
+              "macro_f1": 0.15029113219278156,
+              "violations": 2,
+              "denominator": 11,
+              "violation_rate": 0.18181818181818182
+            }
+          }
+        },
+        {
+          "seed": "3407",
+          "policy": "tau_0.40",
+          "family": "tau",
+          "parameter": 0.4,
+          "cost": {
+            "payload_bytes": 16190464,
+            "reference_payload_bytes": 18743296,
+            "payload_savings": 0.13619973776223782,
+            "package_bytes": 16432958,
+            "reference_package_bytes": 18956979,
+            "package_savings": 0.13314468513152855,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/fewnerd/seed_3407/tau_0.40/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.9848813192928386,
+              "macro_f1": 0.5985015884606096,
+              "violations": 0,
+              "denominator": 11,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.7519957885411084,
+              "macro_f1": 0.15029113219278156,
+              "violations": 2,
+              "denominator": 11,
+              "violation_rate": 0.18181818181818182
+            }
+          }
+        },
+        {
+          "seed": "3407",
+          "policy": "delta_0.00",
+          "family": "delta",
+          "parameter": 0.0,
+          "cost": {
+            "payload_bytes": 14062592,
+            "reference_payload_bytes": 18743296,
+            "payload_savings": 0.24972683566433562,
+            "package_bytes": 14324508,
+            "reference_package_bytes": 18956979,
+            "package_savings": 0.24436757565643763,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/fewnerd/seed_3407/delta_0.00/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.8961751893277168,
+              "macro_f1": 0.5908431884662068,
+              "violations": 1,
+              "denominator": 11,
+              "violation_rate": 0.09090909090909091
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.7175084175084175,
+              "macro_f1": 0.1458653531998792,
+              "violations": 4,
+              "denominator": 11,
+              "violation_rate": 0.36363636363636365
+            }
+          }
+        },
+        {
+          "seed": "3407",
+          "policy": "delta_0.01",
+          "family": "delta",
+          "parameter": 0.01,
+          "cost": {
+            "payload_bytes": 14062592,
+            "reference_payload_bytes": 18743296,
+            "payload_savings": 0.24972683566433562,
+            "package_bytes": 14324508,
+            "reference_package_bytes": 18956979,
+            "package_savings": 0.24436757565643763,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/fewnerd/seed_3407/delta_0.01/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.8961751893277168,
+              "macro_f1": 0.5908431884662068,
+              "violations": 1,
+              "denominator": 11,
+              "violation_rate": 0.09090909090909091
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.7175084175084175,
+              "macro_f1": 0.1458653531998792,
+              "violations": 4,
+              "denominator": 11,
+              "violation_rate": 0.36363636363636365
+            }
+          }
+        },
+        {
+          "seed": "3407",
+          "policy": "delta_0.02",
+          "family": "delta",
+          "parameter": 0.02,
+          "cost": {
+            "payload_bytes": 14913536,
+            "reference_payload_bytes": 18743296,
+            "payload_savings": 0.20432692307692313,
+            "package_bytes": 15165741,
+            "reference_package_bytes": 18956979,
+            "package_savings": 0.1999916758888639,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/fewnerd/seed_3407/delta_0.02/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.9507986093616165,
+              "macro_f1": 0.5960172886502711,
+              "violations": 0,
+              "denominator": 11,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.7519957885411084,
+              "macro_f1": 0.1491191703268246,
+              "violations": 3,
+              "denominator": 11,
+              "violation_rate": 0.2727272727272727
+            }
+          }
+        },
+        {
+          "seed": "3407",
+          "policy": "delta_0.03",
+          "family": "delta",
+          "parameter": 0.03,
+          "cost": {
+            "payload_bytes": 15339520,
+            "reference_payload_bytes": 18743296,
+            "payload_savings": 0.1815996503496503,
+            "package_bytes": 15591725,
+            "reference_package_bytes": 18956979,
+            "package_savings": 0.17752058489910238,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/fewnerd/seed_3407/delta_0.03/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.9476044371017228,
+              "macro_f1": 0.5958560069987471,
+              "violations": 1,
+              "denominator": 11,
+              "violation_rate": 0.09090909090909091
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.7519957885411084,
+              "macro_f1": 0.14775463039873152,
+              "violations": 3,
+              "denominator": 11,
+              "violation_rate": 0.2727272727272727
+            }
+          }
+        },
+        {
+          "seed": "3407",
+          "policy": "delta_0.05",
+          "family": "delta",
+          "parameter": 0.05,
+          "cost": {
+            "payload_bytes": 17893376,
+            "reference_payload_bytes": 18743296,
+            "payload_savings": 0.045345279720279685,
+            "package_bytes": 18126159,
+            "reference_package_bytes": 18956979,
+            "package_savings": 0.04382660338443167,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/fewnerd/seed_3407/delta_0.05/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 0.9977769544275655,
+              "macro_f1": 0.6000651854401924,
+              "violations": 0,
+              "denominator": 11,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 0.8465281574630947,
+              "macro_f1": 0.1564698215471793,
+              "violations": 1,
+              "denominator": 11,
+              "violation_rate": 0.09090909090909091
+            }
+          }
+        },
+        {
+          "seed": "3407",
+          "policy": "J",
+          "family": "J",
+          "parameter": null,
+          "cost": {
+            "payload_bytes": 18743296,
+            "reference_payload_bytes": 18743296,
+            "payload_savings": 0.0,
+            "package_bytes": 18956979,
+            "reference_package_bytes": 18956979,
+            "package_savings": 0.0,
+            "manifest_path": "artifacts/review_supplement_20261202_v1/counterfactual/deployments/fewnerd/seed_3407/J/manifest.json"
+          },
+          "metrics": {
+            "entity_set": {
+              "minimum_recovery": 1.0,
+              "macro_f1": 0.5995509666944617,
+              "violations": 0,
+              "denominator": 11,
+              "violation_rate": 0.0
+            },
+            "span_multiset": {
+              "minimum_recovery": 1.0,
+              "macro_f1": 0.15944428783094616,
+              "violations": 0,
+              "denominator": 11,
+              "violation_rate": 0.0
+            }
+          }
+        }
+      ]
+    }
+  },
+  "dare": {
+    "seeds": [
+      "13",
+      "42",
+      "123"
+    ],
+    "scenes": [
+      "ai",
+      "literature",
+      "music",
+      "politics",
+      "science"
+    ],
+    "pairs": [
+      [
+        "F2-src0",
+        "DARE-r16"
+      ],
+      [
+        "F2",
+        "DARE-r18"
+      ]
+    ],
+    "rows": [
+      {
+        "seed": "13",
+        "method": "I8",
+        "cost": {
+          "payload_bytes": 8519680,
+          "reference_payload_bytes": 8519680,
+          "payload_savings": 0.0,
+          "package_bytes": 8616874,
+          "reference_package_bytes": 8616874,
+          "package_savings": 0.0,
+          "manifest_path": "artifacts/supplement_20261201_v1/crossner/deployments/seed_13/I8/manifest.json"
+        },
+        "metrics": {
+          "entity_set": {
+            "minimum_recovery": 1.0,
+            "macro_f1": 0.47648440561543837,
+            "violations": 0,
+            "denominator": 5,
+            "violation_rate": 0.0
+          },
+          "span_multiset": {
+            "minimum_recovery": 1.0,
+            "macro_f1": 0.06369429080009216,
+            "violations": 0,
+            "denominator": 5,
+            "violation_rate": 0.0
+          }
+        }
+      },
+      {
+        "seed": "13",
+        "method": "F2-src0",
+        "cost": {
+          "payload_bytes": 3412992,
+          "reference_payload_bytes": 8519680,
+          "payload_savings": 0.5993990384615384,
+          "package_bytes": 3558436,
+          "reference_package_bytes": 8616874,
+          "package_savings": 0.5870386406949899,
+          "manifest_path": "artifacts/supplement_20261201_v1/crossner/deployments/seed_13/F2-src0/manifest.json"
+        },
+        "metrics": {
+          "entity_set": {
+            "minimum_recovery": 0.8660752151368144,
+            "macro_f1": 0.468642478228649,
+            "violations": 2,
+            "denominator": 5,
+            "violation_rate": 0.4
+          },
+          "span_multiset": {
+            "minimum_recovery": 0.6375126141781918,
+            "macro_f1": 0.05870371816239342,
+            "violations": 2,
+            "denominator": 5,
+            "violation_rate": 0.4
+          }
+        }
+      },
+      {
+        "seed": "13",
+        "method": "F2",
+        "cost": {
+          "payload_bytes": 3838976,
+          "reference_payload_bytes": 8519680,
+          "payload_savings": 0.5493990384615385,
+          "package_bytes": 4003823,
+          "reference_package_bytes": 8616874,
+          "package_savings": 0.535350870861057,
+          "manifest_path": "artifacts/supplement_20261201_v1/crossner/deployments/seed_13/F2/manifest.json"
+        },
+        "metrics": {
+          "entity_set": {
+            "minimum_recovery": 0.8660752151368144,
+            "macro_f1": 0.4685843350814922,
+            "violations": 2,
+            "denominator": 5,
+            "violation_rate": 0.4
+          },
+          "span_multiset": {
+            "minimum_recovery": 0.6375126141781918,
+            "macro_f1": 0.05743125982168827,
+            "violations": 3,
+            "denominator": 5,
+            "violation_rate": 0.6
+          }
+        }
+      },
+      {
+        "seed": "13",
+        "method": "DARE-r8",
+        "cost": {
+          "payload_bytes": 1703936,
+          "reference_payload_bytes": 8519680,
+          "payload_savings": 0.8,
+          "package_bytes": 1724591,
+          "reference_package_bytes": 8616874,
+          "package_savings": 0.7998588583284378,
+          "manifest_path": "artifacts/review_supplement_20261202_v1/dare/deployments/seed_13/DARE-r8/manifest.json"
+        },
+        "metrics": {
+          "entity_set": {
+            "minimum_recovery": 0.3218896234469695,
+            "macro_f1": 0.24531403839575236,
+            "violations": 5,
+            "denominator": 5,
+            "violation_rate": 1.0
+          },
+          "span_multiset": {
+            "minimum_recovery": 0.24813996855926332,
+            "macro_f1": 0.027577368620667116,
+            "violations": 5,
+            "denominator": 5,
+            "violation_rate": 1.0
+          }
+        }
+      },
+      {
+        "seed": "13",
+        "method": "DARE-r16",
+        "cost": {
+          "payload_bytes": 3407872,
+          "reference_payload_bytes": 8519680,
+          "payload_savings": 0.6,
+          "package_bytes": 3428533,
+          "reference_package_bytes": 8616874,
+          "package_savings": 0.6021140613173641,
+          "manifest_path": "artifacts/review_supplement_20261202_v1/dare/deployments/seed_13/DARE-r16/manifest.json"
+        },
+        "metrics": {
+          "entity_set": {
+            "minimum_recovery": 0.33239168714747125,
+            "macro_f1": 0.2534467105091036,
+            "violations": 5,
+            "denominator": 5,
+            "violation_rate": 1.0
+          },
+          "span_multiset": {
+            "minimum_recovery": 0.27845985729896516,
+            "macro_f1": 0.03219123259345135,
+            "violations": 5,
+            "denominator": 5,
+            "violation_rate": 1.0
+          }
+        }
+      },
+      {
+        "seed": "13",
+        "method": "DARE-r18",
+        "cost": {
+          "payload_bytes": 3833856,
+          "reference_payload_bytes": 8519680,
+          "payload_savings": 0.55,
+          "package_bytes": 3854517,
+          "reference_package_bytes": 8616874,
+          "package_savings": 0.5526780361416448,
+          "manifest_path": "artifacts/review_supplement_20261202_v1/dare/deployments/seed_13/DARE-r18/manifest.json"
+        },
+        "metrics": {
+          "entity_set": {
+            "minimum_recovery": 0.32856972020937597,
+            "macro_f1": 0.25361429098081334,
+            "violations": 5,
+            "denominator": 5,
+            "violation_rate": 1.0
+          },
+          "span_multiset": {
+            "minimum_recovery": 0.2560283687943263,
+            "macro_f1": 0.03332751080199078,
+            "violations": 5,
+            "denominator": 5,
+            "violation_rate": 1.0
+          }
+        }
+      },
+      {
+        "seed": "42",
+        "method": "I8",
+        "cost": {
+          "payload_bytes": 8519680,
+          "reference_payload_bytes": 8519680,
+          "payload_savings": 0.0,
+          "package_bytes": 8616874,
+          "reference_package_bytes": 8616874,
+          "package_savings": 0.0,
+          "manifest_path": "artifacts/supplement_20261201_v1/crossner/deployments/seed_42/I8/manifest.json"
+        },
+        "metrics": {
+          "entity_set": {
+            "minimum_recovery": 1.0,
+            "macro_f1": 0.46868262052262816,
+            "violations": 0,
+            "denominator": 5,
+            "violation_rate": 0.0
+          },
+          "span_multiset": {
+            "minimum_recovery": 1.0,
+            "macro_f1": 0.06050611379307498,
+            "violations": 0,
+            "denominator": 5,
+            "violation_rate": 0.0
+          }
+        }
+      },
+      {
+        "seed": "42",
+        "method": "F2-src0",
+        "cost": {
+          "payload_bytes": 3412992,
+          "reference_payload_bytes": 8519680,
+          "payload_savings": 0.5993990384615384,
+          "package_bytes": 3558436,
+          "reference_package_bytes": 8616874,
+          "package_savings": 0.5870386406949899,
+          "manifest_path": "artifacts/supplement_20261201_v1/crossner/deployments/seed_42/F2-src0/manifest.json"
+        },
+        "metrics": {
+          "entity_set": {
+            "minimum_recovery": 0.9817286654249061,
+            "macro_f1": 0.4807512242407131,
+            "violations": 0,
+            "denominator": 5,
+            "violation_rate": 0.0
+          },
+          "span_multiset": {
+            "minimum_recovery": 0.6829914955275547,
+            "macro_f1": 0.05297240386405583,
+            "violations": 3,
+            "denominator": 5,
+            "violation_rate": 0.6
+          }
+        }
+      },
+      {
+        "seed": "42",
+        "method": "F2",
+        "cost": {
+          "payload_bytes": 3838976,
+          "reference_payload_bytes": 8519680,
+          "payload_savings": 0.5493990384615385,
+          "package_bytes": 4003823,
+          "reference_package_bytes": 8616874,
+          "package_savings": 0.535350870861057,
+          "manifest_path": "artifacts/supplement_20261201_v1/crossner/deployments/seed_42/F2/manifest.json"
+        },
+        "metrics": {
+          "entity_set": {
+            "minimum_recovery": 0.9769247230221686,
+            "macro_f1": 0.47925912159893486,
+            "violations": 0,
+            "denominator": 5,
+            "violation_rate": 0.0
+          },
+          "span_multiset": {
+            "minimum_recovery": 0.6829914955275547,
+            "macro_f1": 0.058101698471801494,
+            "violations": 3,
+            "denominator": 5,
+            "violation_rate": 0.6
+          }
+        }
+      },
+      {
+        "seed": "42",
+        "method": "DARE-r8",
+        "cost": {
+          "payload_bytes": 1703936,
+          "reference_payload_bytes": 8519680,
+          "payload_savings": 0.8,
+          "package_bytes": 1724591,
+          "reference_package_bytes": 8616874,
+          "package_savings": 0.7998588583284378,
+          "manifest_path": "artifacts/review_supplement_20261202_v1/dare/deployments/seed_42/DARE-r8/manifest.json"
+        },
+        "metrics": {
+          "entity_set": {
+            "minimum_recovery": 0.3311202450742716,
+            "macro_f1": 0.2517793441732771,
+            "violations": 5,
+            "denominator": 5,
+            "violation_rate": 1.0
+          },
+          "span_multiset": {
+            "minimum_recovery": 0.4440405876116917,
+            "macro_f1": 0.030886967278425322,
+            "violations": 5,
+            "denominator": 5,
+            "violation_rate": 1.0
+          }
+        }
+      },
+      {
+        "seed": "42",
+        "method": "DARE-r16",
+        "cost": {
+          "payload_bytes": 3407872,
+          "reference_payload_bytes": 8519680,
+          "payload_savings": 0.6,
+          "package_bytes": 3428533,
+          "reference_package_bytes": 8616874,
+          "package_savings": 0.6021140613173641,
+          "manifest_path": "artifacts/review_supplement_20261202_v1/dare/deployments/seed_42/DARE-r16/manifest.json"
+        },
+        "metrics": {
+          "entity_set": {
+            "minimum_recovery": 0.3455172569660687,
+            "macro_f1": 0.25963569247292845,
+            "violations": 5,
+            "denominator": 5,
+            "violation_rate": 1.0
+          },
+          "span_multiset": {
+            "minimum_recovery": 0.47212316393056314,
+            "macro_f1": 0.03456187741268459,
+            "violations": 5,
+            "denominator": 5,
+            "violation_rate": 1.0
+          }
+        }
+      },
+      {
+        "seed": "42",
+        "method": "DARE-r18",
+        "cost": {
+          "payload_bytes": 3833856,
+          "reference_payload_bytes": 8519680,
+          "payload_savings": 0.55,
+          "package_bytes": 3854517,
+          "reference_package_bytes": 8616874,
+          "package_savings": 0.5526780361416448,
+          "manifest_path": "artifacts/review_supplement_20261202_v1/dare/deployments/seed_42/DARE-r18/manifest.json"
+        },
+        "metrics": {
+          "entity_set": {
+            "minimum_recovery": 0.34885096655169645,
+            "macro_f1": 0.2622276271130302,
+            "violations": 5,
+            "denominator": 5,
+            "violation_rate": 1.0
+          },
+          "span_multiset": {
+            "minimum_recovery": 0.49530631127005076,
+            "macro_f1": 0.03695194567410759,
+            "violations": 5,
+            "denominator": 5,
+            "violation_rate": 1.0
+          }
+        }
+      },
+      {
+        "seed": "123",
+        "method": "I8",
+        "cost": {
+          "payload_bytes": 8519680,
+          "reference_payload_bytes": 8519680,
+          "payload_savings": 0.0,
+          "package_bytes": 8616879,
+          "reference_package_bytes": 8616879,
+          "package_savings": 0.0,
+          "manifest_path": "artifacts/supplement_20261201_v1/crossner/deployments/seed_123/I8/manifest.json"
+        },
+        "metrics": {
+          "entity_set": {
+            "minimum_recovery": 1.0,
+            "macro_f1": 0.4715578577951131,
+            "violations": 0,
+            "denominator": 5,
+            "violation_rate": 0.0
+          },
+          "span_multiset": {
+            "minimum_recovery": 1.0,
+            "macro_f1": 0.06390753944026807,
+            "violations": 0,
+            "denominator": 5,
+            "violation_rate": 0.0
+          }
+        }
+      },
+      {
+        "seed": "123",
+        "method": "F2-src0",
+        "cost": {
+          "payload_bytes": 3412992,
+          "reference_payload_bytes": 8519680,
+          "payload_savings": 0.5993990384615384,
+          "package_bytes": 3558446,
+          "reference_package_bytes": 8616879,
+          "package_savings": 0.5870377198055119,
+          "manifest_path": "artifacts/supplement_20261201_v1/crossner/deployments/seed_123/F2-src0/manifest.json"
+        },
+        "metrics": {
+          "entity_set": {
+            "minimum_recovery": 0.9904266187557247,
+            "macro_f1": 0.4891741533818497,
+            "violations": 0,
+            "denominator": 5,
+            "violation_rate": 0.0
+          },
+          "span_multiset": {
+            "minimum_recovery": 0.907403456880083,
+            "macro_f1": 0.06586786150886115,
+            "violations": 2,
+            "denominator": 5,
+            "violation_rate": 0.4
+          }
+        }
+      },
+      {
+        "seed": "123",
+        "method": "F2",
+        "cost": {
+          "payload_bytes": 3838976,
+          "reference_payload_bytes": 8519680,
+          "payload_savings": 0.5493990384615385,
+          "package_bytes": 4003834,
+          "reference_package_bytes": 8616879,
+          "package_savings": 0.5353498639124443,
+          "manifest_path": "artifacts/supplement_20261201_v1/crossner/deployments/seed_123/F2/manifest.json"
+        },
+        "metrics": {
+          "entity_set": {
+            "minimum_recovery": 0.9951764548614206,
+            "macro_f1": 0.4896297037904645,
+            "violations": 0,
+            "denominator": 5,
+            "violation_rate": 0.0
+          },
+          "span_multiset": {
+            "minimum_recovery": 0.907403456880083,
+            "macro_f1": 0.06936118574027139,
+            "violations": 2,
+            "denominator": 5,
+            "violation_rate": 0.4
+          }
+        }
+      },
+      {
+        "seed": "123",
+        "method": "DARE-r8",
+        "cost": {
+          "payload_bytes": 1703936,
+          "reference_payload_bytes": 8519680,
+          "payload_savings": 0.8,
+          "package_bytes": 1724592,
+          "reference_package_bytes": 8616879,
+          "package_savings": 0.7998588584103363,
+          "manifest_path": "artifacts/review_supplement_20261202_v1/dare/deployments/seed_123/DARE-r8/manifest.json"
+        },
+        "metrics": {
+          "entity_set": {
+            "minimum_recovery": 0.34958039095281956,
+            "macro_f1": 0.26014288949300857,
+            "violations": 5,
+            "denominator": 5,
+            "violation_rate": 1.0
+          },
+          "span_multiset": {
+            "minimum_recovery": 0.3633049817739976,
+            "macro_f1": 0.03369565832955672,
+            "violations": 5,
+            "denominator": 5,
+            "violation_rate": 1.0
+          }
+        }
+      },
+      {
+        "seed": "123",
+        "method": "DARE-r16",
+        "cost": {
+          "payload_bytes": 3407872,
+          "reference_payload_bytes": 8519680,
+          "payload_savings": 0.6,
+          "package_bytes": 3428534,
+          "reference_package_bytes": 8616879,
+          "package_savings": 0.602114176141965,
+          "manifest_path": "artifacts/review_supplement_20261202_v1/dare/deployments/seed_123/DARE-r16/manifest.json"
+        },
+        "metrics": {
+          "entity_set": {
+            "minimum_recovery": 0.34680364292313787,
+            "macro_f1": 0.26185967782305225,
+            "violations": 5,
+            "denominator": 5,
+            "violation_rate": 1.0
+          },
+          "span_multiset": {
+            "minimum_recovery": 0.37142857142857144,
+            "macro_f1": 0.0349992566689605,
+            "violations": 5,
+            "denominator": 5,
+            "violation_rate": 1.0
+          }
+        }
+      },
+      {
+        "seed": "123",
+        "method": "DARE-r18",
+        "cost": {
+          "payload_bytes": 3833856,
+          "reference_payload_bytes": 8519680,
+          "payload_savings": 0.55,
+          "package_bytes": 3854518,
+          "reference_package_bytes": 8616879,
+          "package_savings": 0.5526781796518205,
+          "manifest_path": "artifacts/review_supplement_20261202_v1/dare/deployments/seed_123/DARE-r18/manifest.json"
+        },
+        "metrics": {
+          "entity_set": {
+            "minimum_recovery": 0.34595716666423737,
+            "macro_f1": 0.2668359824830152,
+            "violations": 5,
+            "denominator": 5,
+            "violation_rate": 1.0
+          },
+          "span_multiset": {
+            "minimum_recovery": 0.3615477629987908,
+            "macro_f1": 0.03635341579171791,
+            "violations": 5,
+            "denominator": 5,
+            "violation_rate": 1.0
+          }
+        }
+      }
+    ]
+  },
+  "scope": "Post-review descriptive visualizations; no new tuning or confirmatory claims",
+  "captions": {
+    "rank_recovery": "Minimum scene recovery relative to I8, separately for each registered seed and both metrics. All services include the source. The dashed line is 0.95. Connecting segments only guide the eye between tested discrete ranks; they do not assume monotonicity or identify an optimal rank. No scene-level error bars are used. CrossNER: 5 scenes, n=3 seeds; Few-NERD: 11 scenes, n=5 seeds.",
+    "sensitivity_risk_package": "Post-review sensitivity analyses, not newly selected main policies. Faint points are individual seeds; connected large markers are arithmetic means across seeds. Risk is the fraction of registered services with test recovery below 0.95; source is included. The x-axis uses actual serialized packages plus routing manifest, relative to the matching I8 deployment. Letter callouts and the parameter key belong to entity-set points. Coincident parameters share labels. No confidence intervals or scene-independent sampling assumptions are introduced. CrossNER: 5 scenes, n=3 seeds; Few-NERD: 11 scenes, n=5 seeds.",
+    "dare_near_payload": "Paired CrossNER seed trajectories for entity-set and exact-span macro F1. F2-src0 is compared with DARE-r16, and historical F2 with DARE-r18. Labels show observed mean tensor payload and actual serialized package size, using decimal MB. Near tensor payload does not imply equal representation or training/calibration budget. Three seed pairs are shown without significance claims; the tests and Holm family remain in the source report."
+  },
+  "output_formats": [
+    "pdf",
+    "svg",
+    "png"
+  ],
+  "scene_error_bars": false,
+  "_record_export": {
+    "source": "artifacts/review_supplement_20261202_v1/figures/r240_layout_v2/figure_data.json",
+    "source_sha256": "c07d7c2cde0a2e28dd203aa7a42f304a5d0e594cfd4b07d83c9b107afb7fe6ff",
+    "view": "selected aggregate/statistical fields; raw inputs and bulk hash/path inventories omitted",
+    "not_a_raw_reproducibility_archive": true
+  }
+}

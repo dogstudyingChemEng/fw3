@@ -1,0 +1,22 @@
+{
+  "kind": "local_threshold_timeline_not_public_preregistration",
+  "recorded_at_utc": "2026-12-02T14:10:43.419071+00:00",
+  "earliest_plan_in_checked_version_series": "refine-logs/EXPERIMENT_PLAN_20261201_182352.md",
+  "plan_version_local_label": "2026-12-01 18:23:52 Asia/Shanghai",
+  "plan_sha256": "622f397628f84a728a73e51b108f6b4a5f516f90872744c48fee14d67a46daec",
+  "old_m0_frozen_at_local": "2026-12-01T22:42:59",
+  "old_m0_sha256": "5e79f82cd332eef76b0013ea6bab6469537544ea41679fb482da16eecfd65658",
+  "old_protocol_sha256": "31da9ba74ddd1d308f68c5774853fd0ee1dedf136b5779b8c1ce838ff4b4ecb4",
+  "first_matched_old_formal_test_receipt_start_utc": "2026-12-01T16:19:35.512454+00:00",
+  "first_test_receipt": "artifacts/supplement_20261201_v1/jobs/crossner_test_seed13_attempt1/receipt.json",
+  "first_test_receipt_sha256": "8307252308643e5b4c7d0d3f1169902d1d696dbade69d2688aa3fa6554a94aa7",
+  "new_m0_frozen_at_utc": "2026-12-02T11:22:29.173834+00:00",
+  "new_m0_sha256": "9fd88cf74ab81107b7a787e535f5cbf95ea4df47f874b3eaea212b59f9856f4c",
+  "limit": "The checked early plan already contains tau=.2 and constructed overlap groups. Local labels and receipts do not prove third-party preregistration, threshold choice before schema knowledge, or untouched tests. Historical test exposure remains.",
+  "_record_export": {
+    "source": "artifacts/review_supplement_20261202_v1/statistics/threshold_timeline.json",
+    "source_sha256": "ff3e3f452cfd12d1650d6bb15b7c7bc23f27605de1eddc4e749b18bd2064c8be",
+    "view": "selected aggregate/statistical fields; raw inputs and bulk hash/path inventories omitted",
+    "not_a_raw_reproducibility_archive": true
+  }
+}

@@ -1,0 +1,194 @@
+{
+  "audit_skill": "experiment-audit",
+  "verdict": "WARN",
+  "reason_code": "qualified_scientific_scope_and_provisional_review",
+  "summary": "All scoped deterministic terminal checks pass, including raw evidence and final manuscript. No unresolved numerical/integrity mismatch. Scientific limits and same-family/provisional assurance remain.",
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T14:28:00.099326+00:00",
+  "agent_id": "/root/terminal_integrity_review",
+  "verdict_id": "terminal_20261202_dba05613a044",
+  "executor_model": null,
+  "executor_family": null,
+  "requested_reviewer_model": "gpt-6-astra",
+  "requested_reasoning_effort": "ultra",
+  "reviewer_model": null,
+  "reviewer_reasoning": null,
+  "reviewer_family": null,
+  "model_identity_source": "Native tool reports task identity only. Requested model/effort are not actual-identity evidence.",
+  "review_independence": "same-family",
+  "independence_verified": false,
+  "independence_basis": "Conservative base native Codex route classification; no actual family attestation or cross-family acceptance.",
+  "acceptance_status": "provisional",
+  "reviewer_call_completed": true,
+  "review_scope_complete": true,
+  "cross_family_acceptance": false,
+  "overall_verdict": "warn",
+  "integrity_status": "warn",
+  "deterministic_evidence_status": "pass",
+  "unresolved_integrity_failures": [],
+  "checks": {
+    "gt_provenance": {
+      "status": "pass",
+      "classification": "real_gt",
+      "details": "Dataset annotations independently reconstructed; every raw row matches frozen gold and identity. Official benchmark equivalence is not claimed.",
+      "evidence": [
+        "scfc_lora/supplement/data.py:50",
+        "scfc_lora/supplement/data.py:137",
+        "scfc_lora/span_data.py:81",
+        "scfc_lora/supplement/runtime.py:370",
+        "deterministic_snapshot.json"
+      ]
+    },
+    "score_normalization": {
+      "status": "pass",
+      "details": "Raw parsing and both TP/FP/FN/F1 definitions replay for all rows. Candidate/I8 recovery is separate and undefined at zero reference; no own-output-max normalization.",
+      "evidence": [
+        "scfc_lora/span_metrics.py:9",
+        "scfc_lora/span_metrics.py:35",
+        "scfc_lora/review_supplement/analysis.py:52",
+        "statistics_replay.json"
+      ]
+    },
+    "result_existence": {
+      "status": "pass",
+      "details": "All registered terminal units exist; no imputation. Checkpoint identity, DARE selection/ties/chronology, archives, actual storage, summaries, CSVs, figures and final manuscript checked. Original cost classification issue resolved in preserved versioned correction.",
+      "evidence": [
+        "terminal_checks.json",
+        "final_artifact_checks.json",
+        "manuscript_checks.json",
+        "latest_manuscript_update_check.json"
+      ]
+    },
+    "dead_code": {
+      "status": "pass",
+      "details": "Current claimed metrics are called by the actual worker/runtime path and their persisted counts reproduce the reported results; unrelated historical functionality outside renewed scope.",
+      "evidence": [
+        "scfc_lora/review_supplement/worker.py:19",
+        "scfc_lora/supplement/runtime.py:298",
+        "scfc_lora/span_metrics.py:35"
+      ]
+    },
+    "scope": {
+      "status": "warn",
+      "details": "Custom coarse positive-scene task; CrossNER cross-split text overlap; historical test exposure; finite seeds and fixed base/budgets; fixed-alpha rank/scale confounding; adapted DARE with unequal representation/training; conditional bootstrap; no positive-saving Few-NERD J span success. Current text retains these limits.",
+      "current_scoped_claims_exceed_evidence": false,
+      "evidence": [
+        "scfc_lora/review_supplement/analysis.py:767",
+        "scfc_lora/review_supplement/analysis.py:878",
+        "artifacts/review_supplement_20261202_v1/FINAL_REPORT.md:69",
+        "artifacts/review_supplement_20261202_v1/writing/PAPER_DRAFT_completed.md:562"
+      ]
+    },
+    "eval_type": {
+      "status": "pass",
+      "formal_evaluations": "real_gt",
+      "synthetic_numerical_witnesses": "simulation_only",
+      "engineering_diagnostics": "not scientific performance evidence",
+      "model_generated_reference_found": false
+    }
+  },
+  "coverage": {
+    "evaluation_units_total": 1583,
+    "generated_rows_total": 735629,
+    "old_campaign_units": 1016,
+    "new_campaign_units": 567,
+    "new_formal_generated_rows": 256320,
+    "new_rank_test_units": 155,
+    "new_dare_dev_units": 360,
+    "new_dare_selected_test_units": 45,
+    "new_counterfactual_gap_units": 7,
+    "new_train_models": 155,
+    "new_train_updates": 42000,
+    "formal_dare_svds": 384,
+    "csv_data_rows_all_cells_checked": 3776,
+    "final_report_numerical_rows": 50,
+    "new_manuscript_data_rows": 64,
+    "figure_seed_metric_records_per_layout": 298,
+    "final_pngs_visually_inspected": 3,
+    "pending_registered_evaluations": 0
+  },
+  "scope_exclusions": [
+    "Renewed semantic certification of historical pre-supplement manuscript tables",
+    "Fresh bibliographic authenticity and literature review",
+    "GPU rerun or independent re-training",
+    "External tamper-proof timestamp or preregistration attestation",
+    "Independent rendering of PDF/SVG figure versions"
+  ],
+  "inherited_snapshot_metadata": {
+    "scope_literal": "snapshot; terminal coverage pending",
+    "resolution": "Literal metadata inherited from copied verifier. Actual terminal snapshot has zero pending/zero errors; terminal_checks and this report certify registered completion.",
+    "actual_execution_path": "artifacts/review_supplement_20261202_v1/audit/terminal/check_snapshot.py"
+  },
+  "resolved_findings": [
+    {
+      "id": "T001",
+      "issue": "Engineering allocator witness misclassified formal in original cost ledger; coverage explanation also wrong.",
+      "receipt": "jobs/r203c_allocator_witness/receipt.json",
+      "worker_seconds": 83.15395212173462,
+      "resolution": "Preserved original; inspected and independently verified cost_ledger_corrected.json. Only classification/subtotals/coverage changed.",
+      "canonical_artifact": "cost_ledger_corrected.json",
+      "future_reuse_note": "Original generator still needs explicit classification correction if reused."
+    }
+  ],
+  "canonical_costs": {
+    "formal_campaign_attempts": {
+      "attempts": 65,
+      "worker_wall_seconds": 27892.05216884613
+    },
+    "engineering_preflight": {
+      "attempts": 3,
+      "worker_wall_seconds": 163.31327319145203
+    }
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "claim": "Registered complete evidence and actual deployment inventory",
+      "impact": "supported"
+    },
+    {
+      "id": "C2",
+      "claim": "Validation-frozen DARE selection precedes selected test",
+      "impact": "supported",
+      "qualifier": "Local receipts/timestamps, not external attestation"
+    },
+    {
+      "id": "C3",
+      "claim": "Finite-seed rank/DARE macro comparisons and negative feasibility findings",
+      "impact": "needs_qualifier",
+      "qualifier": "Custom task, budgets, scale and representation limitations retained"
+    },
+    {
+      "id": "C4",
+      "claim": "Text-cluster uncertainty",
+      "impact": "needs_qualifier",
+      "qualifier": "Conditional on models/seeds/choices; no equivalence or reliability guarantee"
+    },
+    {
+      "id": "C5",
+      "claim": "Universal superiority, official benchmark equivalence, positive-saving strict-span reliability, continual retention or cross-family acceptance",
+      "impact": "unsupported",
+      "asserted_by_current_scoped_text": false
+    }
+  ],
+  "action_items": [
+    "Keep corrected cost ledger canonical; preserve original evidence and current scientific qualifications.",
+    "Bind subsequent completion/acceptance records to this report and manuscript hash without upgrading assurance.",
+    "Re-audit identities if scientific inputs or reviewed text change."
+  ],
+  "author_side_audit_used_as_independent_judgment": false,
+  "reviewed_manuscript_sha256": "dba05613a044ec7ded325555b0c051c9159b0bf51470607a7ca764879c255014",
+  "reviewed_application_sha256": "20f8cc767d04faa49c15badee1ebc7dc5d62d4dcdf19fd37f4b900af2527bd07",
+  "audited_input_hashes_algorithm": "sha256",
+  "authoritative_input_manifest_sha256": "1269f55731a1d92a327edc5f879c4f42a626eed459782d4005dc7e898e450754",
+  "input_rehash_file_count": 6625,
+  "input_rehash_changes": [],
+  "input_rehash_missing": [],
+  "review_markdown_sha256": "4b9fbfd0aab0292b0f955b59e25db07287435792bae1dd2f3c76cb5e4d524ef0",
+  "_record_export": {
+    "source": "artifacts/review_supplement_20261202_v1/audit/terminal/EXPERIMENT_AUDIT.json",
+    "source_sha256": "4c1d9ab24d297a6ca817925c149f80f4adfa4f4062e5fba062f0c48056971c5f",
+    "view": "selected aggregate/statistical fields; raw inputs and bulk hash/path inventories omitted",
+    "not_a_raw_reproducibility_archive": true
+  }
+}

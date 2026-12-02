@@ -1,0 +1,1166 @@
+{
+  "kind": "postreview_dare_frozen_test_raw_report",
+  "threshold": 0.95,
+  "split": "test",
+  "status": "complete",
+  "expected_seeds": [
+    "13",
+    "42",
+    "123"
+  ],
+  "scenes": [
+    "ai",
+    "literature",
+    "music",
+    "politics",
+    "science"
+  ],
+  "source": "ai",
+  "output_ranks": [
+    8,
+    16,
+    18
+  ],
+  "mode": "matched_only",
+  "aggregate": {
+    "I8": {
+      "status": "complete",
+      "metrics": {
+        "entity_set": {
+          "all_services": {
+            "denominator": 15,
+            "total_seeds": 3,
+            "observed_count": 15,
+            "violation_count": 0,
+            "violation_count_by_seed": {
+              "13": 0,
+              "42": 0,
+              "123": 0
+            },
+            "undefined_count": 0,
+            "feasible_seed_count": 3,
+            "feasible_by_seed": {
+              "13": true,
+              "42": true,
+              "123": true
+            },
+            "macro_f1": 0.47224162797772656,
+            "macro_f1_by_seed": {
+              "13": 0.47648440561543837,
+              "42": 0.46868262052262816,
+              "123": 0.4715578577951131
+            },
+            "minimum_recovery_by_seed": {
+              "13": 1.0,
+              "42": 1.0,
+              "123": 1.0
+            },
+            "positive_payload_saving_feasible_seeds": 0,
+            "positive_package_saving_feasible_seeds": 0
+          },
+          "targets": {
+            "denominator": 12,
+            "total_seeds": 3,
+            "observed_count": 12,
+            "violation_count": 0,
+            "violation_count_by_seed": {
+              "13": 0,
+              "42": 0,
+              "123": 0
+            },
+            "undefined_count": 0,
+            "feasible_seed_count": 3,
+            "feasible_by_seed": {
+              "13": true,
+              "42": true,
+              "123": true
+            },
+            "macro_f1": 0.47157269929188156,
+            "macro_f1_by_seed": {
+              "13": 0.47438394266903305,
+              "42": 0.47077265598841006,
+              "123": 0.4695614992182016
+            },
+            "minimum_recovery_by_seed": {
+              "13": 1.0,
+              "42": 1.0,
+              "123": 1.0
+            }
+          }
+        },
+        "span_multiset": {
+          "all_services": {
+            "denominator": 15,
+            "total_seeds": 3,
+            "observed_count": 15,
+            "violation_count": 0,
+            "violation_count_by_seed": {
+              "13": 0,
+              "42": 0,
+              "123": 0
+            },
+            "undefined_count": 0,
+            "feasible_seed_count": 3,
+            "feasible_by_seed": {
+              "13": true,
+              "42": true,
+              "123": true
+            },
+            "macro_f1": 0.06270264801114507,
+            "macro_f1_by_seed": {
+              "13": 0.06369429080009216,
+              "42": 0.06050611379307498,
+              "123": 0.06390753944026807
+            },
+            "minimum_recovery_by_seed": {
+              "13": 1.0,
+              "42": 1.0,
+              "123": 1.0
+            },
+            "positive_payload_saving_feasible_seeds": 0,
+            "positive_package_saving_feasible_seeds": 0
+          },
+          "targets": {
+            "denominator": 12,
+            "total_seeds": 3,
+            "observed_count": 12,
+            "violation_count": 0,
+            "violation_count_by_seed": {
+              "13": 0,
+              "42": 0,
+              "123": 0
+            },
+            "undefined_count": 0,
+            "feasible_seed_count": 3,
+            "feasible_by_seed": {
+              "13": true,
+              "42": true,
+              "123": true
+            },
+            "macro_f1": 0.06078166724221309,
+            "macro_f1_by_seed": {
+              "13": 0.05791887919725278,
+              "42": 0.06377246745982063,
+              "123": 0.060653655069565854
+            },
+            "minimum_recovery_by_seed": {
+              "13": 1.0,
+              "42": 1.0,
+              "123": 1.0
+            }
+          }
+        }
+      },
+      "cost": {
+        "payload_bytes": {
+          "per_seed": {
+            "13": 8519680,
+            "42": 8519680,
+            "123": 8519680
+          },
+          "mean": 8519680
+        },
+        "package_bytes": {
+          "per_seed": {
+            "13": 8616874,
+            "42": 8616874,
+            "123": 8616879
+          },
+          "mean": 8616875.666666666
+        },
+        "payload_savings": {
+          "per_seed": {
+            "13": 0.0,
+            "42": 0.0,
+            "123": 0.0
+          },
+          "mean": 0.0
+        },
+        "package_savings": {
+          "per_seed": {
+            "13": 0.0,
+            "42": 0.0,
+            "123": 0.0
+          },
+          "mean": 0.0
+        }
+      }
+    },
+    "F2-src0": {
+      "status": "complete",
+      "metrics": {
+        "entity_set": {
+          "all_services": {
+            "denominator": 15,
+            "total_seeds": 3,
+            "observed_count": 15,
+            "violation_count": 2,
+            "violation_count_by_seed": {
+              "13": 2,
+              "42": 0,
+              "123": 0
+            },
+            "undefined_count": 0,
+            "feasible_seed_count": 2,
+            "feasible_by_seed": {
+              "13": false,
+              "42": true,
+              "123": true
+            },
+            "macro_f1": 0.47952261861707063,
+            "macro_f1_by_seed": {
+              "13": 0.468642478228649,
+              "42": 0.4807512242407131,
+              "123": 0.4891741533818497
+            },
+            "minimum_recovery_by_seed": {
+              "13": 0.8660752151368144,
+              "42": 0.9817286654249061,
+              "123": 0.9904266187557247
+            },
+            "positive_payload_saving_feasible_seeds": 2,
+            "positive_package_saving_feasible_seeds": 2
+          },
+          "targets": {
+            "denominator": 12,
+            "total_seeds": 3,
+            "observed_count": 12,
+            "violation_count": 2,
+            "violation_count_by_seed": {
+              "13": 2,
+              "42": 0,
+              "123": 0
+            },
+            "undefined_count": 0,
+            "feasible_seed_count": 2,
+            "feasible_by_seed": {
+              "13": false,
+              "42": true,
+              "123": true
+            },
+            "macro_f1": 0.48092773945169615,
+            "macro_f1_by_seed": {
+              "13": 0.46340483745651645,
+              "42": 0.4866487995073409,
+              "123": 0.492729581391231
+            },
+            "minimum_recovery_by_seed": {
+              "13": 0.8660752151368144,
+              "42": 0.9817286654249061,
+              "123": 1.0103395703395701
+            }
+          }
+        },
+        "span_multiset": {
+          "all_services": {
+            "denominator": 15,
+            "total_seeds": 3,
+            "observed_count": 15,
+            "violation_count": 7,
+            "violation_count_by_seed": {
+              "13": 2,
+              "42": 3,
+              "123": 2
+            },
+            "undefined_count": 0,
+            "feasible_seed_count": 0,
+            "feasible_by_seed": {
+              "13": false,
+              "42": false,
+              "123": false
+            },
+            "macro_f1": 0.059181327845103465,
+            "macro_f1_by_seed": {
+              "13": 0.05870371816239342,
+              "42": 0.05297240386405583,
+              "123": 0.06586786150886115
+            },
+            "minimum_recovery_by_seed": {
+              "13": 0.6375126141781918,
+              "42": 0.6829914955275547,
+              "123": 0.907403456880083
+            },
+            "positive_payload_saving_feasible_seeds": 0,
+            "positive_package_saving_feasible_seeds": 0
+          },
+          "targets": {
+            "denominator": 12,
+            "total_seeds": 3,
+            "observed_count": 12,
+            "violation_count": 7,
+            "violation_count_by_seed": {
+              "13": 2,
+              "42": 3,
+              "123": 2
+            },
+            "undefined_count": 0,
+            "feasible_seed_count": 0,
+            "feasible_by_seed": {
+              "13": false,
+              "42": false,
+              "123": false
+            },
+            "macro_f1": 0.05646820860186515,
+            "macro_f1_by_seed": {
+              "13": 0.05173396148868413,
+              "42": 0.05390637425979867,
+              "123": 0.06376429005711264
+            },
+            "minimum_recovery_by_seed": {
+              "13": 0.6375126141781918,
+              "42": 0.6829914955275547,
+              "123": 0.907403456880083
+            }
+          }
+        }
+      },
+      "cost": {
+        "payload_bytes": {
+          "per_seed": {
+            "13": 3412992,
+            "42": 3412992,
+            "123": 3412992
+          },
+          "mean": 3412992
+        },
+        "package_bytes": {
+          "per_seed": {
+            "13": 3558436,
+            "42": 3558436,
+            "123": 3558446
+          },
+          "mean": 3558439.3333333335
+        },
+        "payload_savings": {
+          "per_seed": {
+            "13": 0.5993990384615384,
+            "42": 0.5993990384615384,
+            "123": 0.5993990384615384
+          },
+          "mean": 0.5993990384615384
+        },
+        "package_savings": {
+          "per_seed": {
+            "13": 0.5870386406949899,
+            "42": 0.5870386406949899,
+            "123": 0.5870377198055119
+          },
+          "mean": 0.5870383337318306
+        }
+      }
+    },
+    "F2": {
+      "status": "complete",
+      "metrics": {
+        "entity_set": {
+          "all_services": {
+            "denominator": 15,
+            "total_seeds": 3,
+            "observed_count": 15,
+            "violation_count": 2,
+            "violation_count_by_seed": {
+              "13": 2,
+              "42": 0,
+              "123": 0
+            },
+            "undefined_count": 0,
+            "feasible_seed_count": 2,
+            "feasible_by_seed": {
+              "13": false,
+              "42": true,
+              "123": true
+            },
+            "macro_f1": 0.47915772015696384,
+            "macro_f1_by_seed": {
+              "13": 0.4685843350814922,
+              "42": 0.47925912159893486,
+              "123": 0.4896297037904645
+            },
+            "minimum_recovery_by_seed": {
+              "13": 0.8660752151368144,
+              "42": 0.9769247230221686,
+              "123": 0.9951764548614206
+            },
+            "positive_payload_saving_feasible_seeds": 2,
+            "positive_package_saving_feasible_seeds": 2
+          },
+          "targets": {
+            "denominator": 12,
+            "total_seeds": 3,
+            "observed_count": 12,
+            "violation_count": 2,
+            "violation_count_by_seed": {
+              "13": 2,
+              "42": 0,
+              "123": 0
+            },
+            "undefined_count": 0,
+            "feasible_seed_count": 2,
+            "feasible_by_seed": {
+              "13": false,
+              "42": true,
+              "123": true
+            },
+            "macro_f1": 0.48092773945169615,
+            "macro_f1_by_seed": {
+              "13": 0.46340483745651645,
+              "42": 0.4866487995073409,
+              "123": 0.492729581391231
+            },
+            "minimum_recovery_by_seed": {
+              "13": 0.8660752151368144,
+              "42": 0.9817286654249061,
+              "123": 1.0103395703395701
+            }
+          }
+        },
+        "span_multiset": {
+          "all_services": {
+            "denominator": 15,
+            "total_seeds": 3,
+            "observed_count": 15,
+            "violation_count": 8,
+            "violation_count_by_seed": {
+              "13": 3,
+              "42": 3,
+              "123": 2
+            },
+            "undefined_count": 0,
+            "feasible_seed_count": 0,
+            "feasible_by_seed": {
+              "13": false,
+              "42": false,
+              "123": false
+            },
+            "macro_f1": 0.06163138134458705,
+            "macro_f1_by_seed": {
+              "13": 0.05743125982168827,
+              "42": 0.058101698471801494,
+              "123": 0.06936118574027139
+            },
+            "minimum_recovery_by_seed": {
+              "13": 0.6375126141781918,
+              "42": 0.6829914955275547,
+              "123": 0.907403456880083
+            },
+            "positive_payload_saving_feasible_seeds": 0,
+            "positive_package_saving_feasible_seeds": 0
+          },
+          "targets": {
+            "denominator": 12,
+            "total_seeds": 3,
+            "observed_count": 12,
+            "violation_count": 7,
+            "violation_count_by_seed": {
+              "13": 2,
+              "42": 3,
+              "123": 2
+            },
+            "undefined_count": 0,
+            "feasible_seed_count": 0,
+            "feasible_by_seed": {
+              "13": false,
+              "42": false,
+              "123": false
+            },
+            "macro_f1": 0.05646820860186515,
+            "macro_f1_by_seed": {
+              "13": 0.05173396148868413,
+              "42": 0.05390637425979867,
+              "123": 0.06376429005711264
+            },
+            "minimum_recovery_by_seed": {
+              "13": 0.6375126141781918,
+              "42": 0.6829914955275547,
+              "123": 0.907403456880083
+            }
+          }
+        }
+      },
+      "cost": {
+        "payload_bytes": {
+          "per_seed": {
+            "13": 3838976,
+            "42": 3838976,
+            "123": 3838976
+          },
+          "mean": 3838976
+        },
+        "package_bytes": {
+          "per_seed": {
+            "13": 4003823,
+            "42": 4003823,
+            "123": 4003834
+          },
+          "mean": 4003826.6666666665
+        },
+        "payload_savings": {
+          "per_seed": {
+            "13": 0.5493990384615385,
+            "42": 0.5493990384615385,
+            "123": 0.5493990384615385
+          },
+          "mean": 0.5493990384615385
+        },
+        "package_savings": {
+          "per_seed": {
+            "13": 0.535350870861057,
+            "42": 0.535350870861057,
+            "123": 0.5353498639124443
+          },
+          "mean": 0.5353505352115194
+        }
+      }
+    },
+    "DARE-r8": {
+      "status": "complete",
+      "metrics": {
+        "entity_set": {
+          "all_services": {
+            "denominator": 15,
+            "total_seeds": 3,
+            "observed_count": 15,
+            "violation_count": 15,
+            "violation_count_by_seed": {
+              "13": 5,
+              "42": 5,
+              "123": 5
+            },
+            "undefined_count": 0,
+            "feasible_seed_count": 0,
+            "feasible_by_seed": {
+              "13": false,
+              "42": false,
+              "123": false
+            },
+            "macro_f1": 0.252412090687346,
+            "macro_f1_by_seed": {
+              "13": 0.24531403839575236,
+              "42": 0.2517793441732771,
+              "123": 0.26014288949300857
+            },
+            "minimum_recovery_by_seed": {
+              "13": 0.3218896234469695,
+              "42": 0.3311202450742716,
+              "123": 0.34958039095281956
+            },
+            "positive_payload_saving_feasible_seeds": 0,
+            "positive_package_saving_feasible_seeds": 0
+          },
+          "targets": {
+            "denominator": 12,
+            "total_seeds": 3,
+            "observed_count": 12,
+            "violation_count": 12,
+            "violation_count_by_seed": {
+              "13": 4,
+              "42": 4,
+              "123": 4
+            },
+            "undefined_count": 0,
+            "feasible_seed_count": 0,
+            "feasible_by_seed": {
+              "13": false,
+              "42": false,
+              "123": false
+            },
+            "macro_f1": 0.27583670683514483,
+            "macro_f1_by_seed": {
+              "13": 0.2676225842923311,
+              "42": 0.2766186572298639,
+              "123": 0.28326887898323955
+            },
+            "minimum_recovery_by_seed": {
+              "13": 0.4943068585349389,
+              "42": 0.47882654969168814,
+              "123": 0.507367718160089
+            }
+          }
+        },
+        "span_multiset": {
+          "all_services": {
+            "denominator": 15,
+            "total_seeds": 3,
+            "observed_count": 15,
+            "violation_count": 15,
+            "violation_count_by_seed": {
+              "13": 5,
+              "42": 5,
+              "123": 5
+            },
+            "undefined_count": 0,
+            "feasible_seed_count": 0,
+            "feasible_by_seed": {
+              "13": false,
+              "42": false,
+              "123": false
+            },
+            "macro_f1": 0.030719998076216386,
+            "macro_f1_by_seed": {
+              "13": 0.027577368620667116,
+              "42": 0.030886967278425322,
+              "123": 0.03369565832955672
+            },
+            "minimum_recovery_by_seed": {
+              "13": 0.24813996855926332,
+              "42": 0.4440405876116917,
+              "123": 0.3633049817739976
+            },
+            "positive_payload_saving_feasible_seeds": 0,
+            "positive_package_saving_feasible_seeds": 0
+          },
+          "targets": {
+            "denominator": 12,
+            "total_seeds": 3,
+            "observed_count": 12,
+            "violation_count": 12,
+            "violation_count_by_seed": {
+              "13": 4,
+              "42": 4,
+              "123": 4
+            },
+            "undefined_count": 0,
+            "feasible_seed_count": 0,
+            "feasible_by_seed": {
+              "13": false,
+              "42": false,
+              "123": false
+            },
+            "macro_f1": 0.03244482258124705,
+            "macro_f1_by_seed": {
+              "13": 0.029087325493153664,
+              "42": 0.03311420360352616,
+              "123": 0.03513293864706133
+            },
+            "minimum_recovery_by_seed": {
+              "13": 0.4527383392687896,
+              "42": 0.4440405876116917,
+              "123": 0.4735827255132082
+            }
+          }
+        }
+      },
+      "cost": {
+        "payload_bytes": {
+          "per_seed": {
+            "13": 1703936,
+            "42": 1703936,
+            "123": 1703936
+          },
+          "mean": 1703936
+        },
+        "package_bytes": {
+          "per_seed": {
+            "13": 1724591,
+            "42": 1724591,
+            "123": 1724592
+          },
+          "mean": 1724591.3333333333
+        },
+        "payload_savings": {
+          "per_seed": {
+            "13": 0.8,
+            "42": 0.8,
+            "123": 0.8
+          },
+          "mean": 0.8
+        },
+        "package_savings": {
+          "per_seed": {
+            "13": 0.7998588583284378,
+            "42": 0.7998588583284378,
+            "123": 0.7998588584103363
+          },
+          "mean": 0.7998588583557373
+        }
+      }
+    },
+    "DARE-r16": {
+      "status": "complete",
+      "metrics": {
+        "entity_set": {
+          "all_services": {
+            "denominator": 15,
+            "total_seeds": 3,
+            "observed_count": 15,
+            "violation_count": 15,
+            "violation_count_by_seed": {
+              "13": 5,
+              "42": 5,
+              "123": 5
+            },
+            "undefined_count": 0,
+            "feasible_seed_count": 0,
+            "feasible_by_seed": {
+              "13": false,
+              "42": false,
+              "123": false
+            },
+            "macro_f1": 0.2583140269350281,
+            "macro_f1_by_seed": {
+              "13": 0.2534467105091036,
+              "42": 0.25963569247292845,
+              "123": 0.26185967782305225
+            },
+            "minimum_recovery_by_seed": {
+              "13": 0.33239168714747125,
+              "42": 0.3455172569660687,
+              "123": 0.34680364292313787
+            },
+            "positive_payload_saving_feasible_seeds": 0,
+            "positive_package_saving_feasible_seeds": 0
+          },
+          "targets": {
+            "denominator": 12,
+            "total_seeds": 3,
+            "observed_count": 12,
+            "violation_count": 12,
+            "violation_count_by_seed": {
+              "13": 4,
+              "42": 4,
+              "123": 4
+            },
+            "undefined_count": 0,
+            "feasible_seed_count": 0,
+            "feasible_by_seed": {
+              "13": false,
+              "42": false,
+              "123": false
+            },
+            "macro_f1": 0.2823484601722014,
+            "macro_f1_by_seed": {
+              "13": 0.2765153478433392,
+              "42": 0.2847822755545975,
+              "123": 0.2857477571186675
+            },
+            "minimum_recovery_by_seed": {
+              "13": 0.5104809531668615,
+              "42": 0.489872059651367,
+              "123": 0.5261562444661035
+            }
+          }
+        },
+        "span_multiset": {
+          "all_services": {
+            "denominator": 15,
+            "total_seeds": 3,
+            "observed_count": 15,
+            "violation_count": 15,
+            "violation_count_by_seed": {
+              "13": 5,
+              "42": 5,
+              "123": 5
+            },
+            "undefined_count": 0,
+            "feasible_seed_count": 0,
+            "feasible_by_seed": {
+              "13": false,
+              "42": false,
+              "123": false
+            },
+            "macro_f1": 0.03391745555836548,
+            "macro_f1_by_seed": {
+              "13": 0.03219123259345135,
+              "42": 0.03456187741268459,
+              "123": 0.0349992566689605
+            },
+            "minimum_recovery_by_seed": {
+              "13": 0.27845985729896516,
+              "42": 0.47212316393056314,
+              "123": 0.37142857142857144
+            },
+            "positive_payload_saving_feasible_seeds": 0,
+            "positive_package_saving_feasible_seeds": 0
+          },
+          "targets": {
+            "denominator": 12,
+            "total_seeds": 3,
+            "observed_count": 12,
+            "violation_count": 12,
+            "violation_count_by_seed": {
+              "13": 4,
+              "42": 4,
+              "123": 4
+            },
+            "undefined_count": 0,
+            "feasible_seed_count": 0,
+            "feasible_by_seed": {
+              "13": false,
+              "42": false,
+              "123": false
+            },
+            "macro_f1": 0.03584248345099035,
+            "macro_f1_by_seed": {
+              "13": 0.03419674466930663,
+              "42": 0.036724491990320934,
+              "123": 0.036606213693343485
+            },
+            "minimum_recovery_by_seed": {
+              "13": 0.5251760609540589,
+              "42": 0.47212316393056314,
+              "123": 0.5270602442891431
+            }
+          }
+        }
+      },
+      "cost": {
+        "payload_bytes": {
+          "per_seed": {
+            "13": 3407872,
+            "42": 3407872,
+            "123": 3407872
+          },
+          "mean": 3407872
+        },
+        "package_bytes": {
+          "per_seed": {
+            "13": 3428533,
+            "42": 3428533,
+            "123": 3428534
+          },
+          "mean": 3428533.3333333335
+        },
+        "payload_savings": {
+          "per_seed": {
+            "13": 0.6,
+            "42": 0.6,
+            "123": 0.6
+          },
+          "mean": 0.6
+        },
+        "package_savings": {
+          "per_seed": {
+            "13": 0.6021140613173641,
+            "42": 0.6021140613173641,
+            "123": 0.602114176141965
+          },
+          "mean": 0.6021140995922311
+        }
+      }
+    },
+    "DARE-r18": {
+      "status": "complete",
+      "metrics": {
+        "entity_set": {
+          "all_services": {
+            "denominator": 15,
+            "total_seeds": 3,
+            "observed_count": 15,
+            "violation_count": 15,
+            "violation_count_by_seed": {
+              "13": 5,
+              "42": 5,
+              "123": 5
+            },
+            "undefined_count": 0,
+            "feasible_seed_count": 0,
+            "feasible_by_seed": {
+              "13": false,
+              "42": false,
+              "123": false
+            },
+            "macro_f1": 0.2608926335256196,
+            "macro_f1_by_seed": {
+              "13": 0.25361429098081334,
+              "42": 0.2622276271130302,
+              "123": 0.2668359824830152
+            },
+            "minimum_recovery_by_seed": {
+              "13": 0.32856972020937597,
+              "42": 0.34885096655169645,
+              "123": 0.34595716666423737
+            },
+            "positive_payload_saving_feasible_seeds": 0,
+            "positive_package_saving_feasible_seeds": 0
+          },
+          "targets": {
+            "denominator": 12,
+            "total_seeds": 3,
+            "observed_count": 12,
+            "violation_count": 12,
+            "violation_count_by_seed": {
+              "13": 4,
+              "42": 4,
+              "123": 4
+            },
+            "undefined_count": 0,
+            "feasible_seed_count": 0,
+            "feasible_by_seed": {
+              "13": false,
+              "42": false,
+              "123": false
+            },
+            "macro_f1": 0.2856320983935088,
+            "macro_f1_by_seed": {
+              "13": 0.2771881282441072,
+              "42": 0.2876385484898279,
+              "123": 0.2920696184465912
+            },
+            "minimum_recovery_by_seed": {
+              "13": 0.5103855505779302,
+              "42": 0.5076635838652253,
+              "123": 0.5332667847903303
+            }
+          }
+        },
+        "span_multiset": {
+          "all_services": {
+            "denominator": 15,
+            "total_seeds": 3,
+            "observed_count": 15,
+            "violation_count": 15,
+            "violation_count_by_seed": {
+              "13": 5,
+              "42": 5,
+              "123": 5
+            },
+            "undefined_count": 0,
+            "feasible_seed_count": 0,
+            "feasible_by_seed": {
+              "13": false,
+              "42": false,
+              "123": false
+            },
+            "macro_f1": 0.035544290755938755,
+            "macro_f1_by_seed": {
+              "13": 0.03332751080199078,
+              "42": 0.03695194567410759,
+              "123": 0.03635341579171791
+            },
+            "minimum_recovery_by_seed": {
+              "13": 0.2560283687943263,
+              "42": 0.49530631127005076,
+              "123": 0.3615477629987908
+            },
+            "positive_payload_saving_feasible_seeds": 0,
+            "positive_package_saving_feasible_seeds": 0
+          },
+          "targets": {
+            "denominator": 12,
+            "total_seeds": 3,
+            "observed_count": 12,
+            "violation_count": 12,
+            "violation_count_by_seed": {
+              "13": 4,
+              "42": 4,
+              "123": 4
+            },
+            "undefined_count": 0,
+            "feasible_seed_count": 0,
+            "feasible_by_seed": {
+              "13": false,
+              "42": false,
+              "123": false
+            },
+            "macro_f1": 0.03770373767955995,
+            "macro_f1_by_seed": {
+              "13": 0.036103832946932916,
+              "42": 0.038518451948230156,
+              "123": 0.03848892814351679
+            },
+            "minimum_recovery_by_seed": {
+              "13": 0.5883896145904879,
+              "42": 0.49530631127005076,
+              "123": 0.5670411931162864
+            }
+          }
+        }
+      },
+      "cost": {
+        "payload_bytes": {
+          "per_seed": {
+            "13": 3833856,
+            "42": 3833856,
+            "123": 3833856
+          },
+          "mean": 3833856
+        },
+        "package_bytes": {
+          "per_seed": {
+            "13": 3854517,
+            "42": 3854517,
+            "123": 3854518
+          },
+          "mean": 3854517.3333333335
+        },
+        "payload_savings": {
+          "per_seed": {
+            "13": 0.55,
+            "42": 0.55,
+            "123": 0.55
+          },
+          "mean": 0.55
+        },
+        "package_savings": {
+          "per_seed": {
+            "13": 0.5526780361416448,
+            "42": 0.5526780361416448,
+            "123": 0.5526781796518205
+          },
+          "mean": 0.55267808397837
+        }
+      }
+    }
+  },
+  "primary_comparisons": {
+    "F2-src0 minus DARE-r16": {
+      "left": "F2-src0",
+      "right": "DARE-r16",
+      "metrics": {
+        "entity_set": {
+          "n": 3,
+          "difference": "left_minus_right",
+          "per_seed": {
+            "13": 0.2151957677195454,
+            "42": 0.22111553176778465,
+            "123": 0.22731447555879747
+          },
+          "mean": 0.22120859168204252,
+          "std_ddof1": 0.00605988985329095,
+          "ci95": [
+            0.2061549907684293,
+            0.23626219259565573
+          ],
+          "method": "paired_seed_student_t",
+          "equivalence_claim": false,
+          "status": "complete",
+          "expected_n": 3,
+          "sampling_unit": "seed; within-seed all-scene macro F1",
+          "t_statistic": 63.226317497500574,
+          "p_two_sided": 0.00025005831598907404,
+          "test_status": "student_t",
+          "p_holm_two_primary_entity_tests": 0.00025005831598907404,
+          "holm_reject_at_0_05": true
+        },
+        "span_multiset": {
+          "n": 3,
+          "difference": "left_minus_right",
+          "per_seed": {
+            "13": 0.02651248556894207,
+            "42": 0.018410526451371236,
+            "123": 0.03086860483990065
+          },
+          "mean": 0.025263872286737984,
+          "std_ddof1": 0.006322199429791681,
+          "ci95": [
+            0.009558658261986035,
+            0.04096908631148993
+          ],
+          "method": "paired_seed_student_t",
+          "equivalence_claim": false,
+          "status": "complete",
+          "expected_n": 3,
+          "sampling_unit": "seed; within-seed all-scene macro F1",
+          "t_statistic": 6.921374575810139,
+          "p_two_sided": 0.020242786484360092,
+          "test_status": "student_t"
+        }
+      },
+      "cost_differences_by_seed": {
+        "13": {
+          "payload_bytes_left_minus_right": 5120,
+          "package_bytes_left_minus_right": 129903
+        },
+        "42": {
+          "payload_bytes_left_minus_right": 5120,
+          "package_bytes_left_minus_right": 129903
+        },
+        "123": {
+          "payload_bytes_left_minus_right": 5120,
+          "package_bytes_left_minus_right": 129912
+        }
+      }
+    },
+    "F2 minus DARE-r18": {
+      "left": "F2",
+      "right": "DARE-r18",
+      "metrics": {
+        "entity_set": {
+          "n": 3,
+          "difference": "left_minus_right",
+          "per_seed": {
+            "13": 0.21497004410067888,
+            "42": 0.21703149448590464,
+            "123": 0.2227937213074493
+          },
+          "mean": 0.21826508663134428,
+          "std_ddof1": 0.004055094751655312,
+          "ci95": [
+            0.20819167283403647,
+            0.22833850042865209
+          ],
+          "method": "paired_seed_student_t",
+          "equivalence_claim": false,
+          "status": "complete",
+          "expected_n": 3,
+          "sampling_unit": "seed; within-seed all-scene macro F1",
+          "t_statistic": 93.22746883031284,
+          "p_two_sided": 0.00011503692624238596,
+          "test_status": "student_t",
+          "p_holm_two_primary_entity_tests": 0.00023007385248477192,
+          "holm_reject_at_0_05": true
+        },
+        "span_multiset": {
+          "n": 3,
+          "difference": "left_minus_right",
+          "per_seed": {
+            "13": 0.024103749019697494,
+            "42": 0.021149752797693905,
+            "123": 0.033007769948553485
+          },
+          "mean": 0.026087090588648294,
+          "std_ddof1": 0.0061727931701836694,
+          "ci95": [
+            0.010753022287760167,
+            0.041421158889536416
+          ],
+          "method": "paired_seed_student_t",
+          "equivalence_claim": false,
+          "status": "complete",
+          "expected_n": 3,
+          "sampling_unit": "seed; within-seed all-scene macro F1",
+          "t_statistic": 7.319889890275765,
+          "p_two_sided": 0.018156660558870278,
+          "test_status": "student_t"
+        }
+      },
+      "cost_differences_by_seed": {
+        "13": {
+          "payload_bytes_left_minus_right": 5120,
+          "package_bytes_left_minus_right": 149306
+        },
+        "42": {
+          "payload_bytes_left_minus_right": 5120,
+          "package_bytes_left_minus_right": 149306
+        },
+        "123": {
+          "payload_bytes_left_minus_right": 5120,
+          "package_bytes_left_minus_right": 149316
+        }
+      }
+    }
+  },
+  "holm": {
+    "status": "complete",
+    "family_size": 2,
+    "family": [
+      "F2-src0 minus DARE-r16",
+      "F2 minus DARE-r18"
+    ],
+    "metric": "entity_set",
+    "alpha": 0.05,
+    "span_tests": "descriptive; outside the two-primary-entity-test Holm family"
+  },
+  "limitations": [
+    "n=3 paired seeds; t intervals and tests are unstable; crossing zero is not equivalence",
+    "near tensor payload does not imply equal representation, training, or calibration budget",
+    "scope is this frozen DARE-TA low-rank adaptation, not all merge methods",
+    "post-review test evidence has historical exposure; no rank or hyperparameter selected from test"
+  ],
+  "_record_export": {
+    "source": "artifacts/review_supplement_20261202_v1/tables/dare.json",
+    "source_sha256": "c5f226dbe92d716b6a2e731ee752f7bbea51509b29b002093d7d93590112f534",
+    "view": "selected aggregate/statistical fields; raw inputs and bulk hash/path inventories omitted",
+    "not_a_raw_reproducibility_archive": true
+  }
+}

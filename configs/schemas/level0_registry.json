@@ -1,0 +1,28 @@
+{
+  "scenes": {
+    "conll2003": {
+      "scene_id": "conll2003",
+      "entity_types": ["loc", "misc", "org", "per"],
+      "output_key": "entities",
+      "description": "CoNLL-2003 named entities"
+    },
+    "scierc": {
+      "scene_id": "scierc",
+      "entity_types": ["Generic", "Material", "Method", "Metric", "OtherScientificTerm", "Task"],
+      "output_key": "entities",
+      "description": "SciERC scientific entities"
+    },
+    "wnut17": {
+      "scene_id": "wnut17",
+      "entity_types": ["corporation", "creative-work", "group", "location", "person", "product"],
+      "output_key": "entities",
+      "description": "WNUT-17 emerging entities"
+    },
+    "fewnerd": {
+      "scene_id": "fewnerd",
+      "entity_types": ["art", "building", "event", "location", "organization", "other", "person", "product"],
+      "output_key": "entities",
+      "description": "Few-NERD coarse entities"
+    }
+  }
+}

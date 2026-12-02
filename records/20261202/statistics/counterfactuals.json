@@ -1,0 +1,3433 @@
+{
+  "kind": "postreview_counterfactual_results",
+  "status": "complete",
+  "scope": "post-review sensitivity, not an independently confirmed new main policy",
+  "datasets": {
+    "crossner": {
+      "source": "ai",
+      "expected_seeds": [
+        "13",
+        "42",
+        "123"
+      ],
+      "aggregate": {
+        "tau_0.10": {
+          "metrics": {
+            "entity_set": {
+              "all_services": {
+                "denominator": 15,
+                "violation_count": 0,
+                "violation_count_by_seed": {
+                  "13": 0,
+                  "42": 0,
+                  "123": 0
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 3,
+                "total_seeds": 3,
+                "macro_f1": {
+                  "n": 3,
+                  "mean": 0.4877917759206446,
+                  "std_ddof1": 0.002716250296260436
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 1.0,
+                  "42": 0.9931318681318679,
+                  "123": 0.9904266187557247
+                },
+                "positive_saving_feasible_seeds": 3
+              },
+              "targets": {
+                "denominator": 12,
+                "violation_count": 0,
+                "violation_count_by_seed": {
+                  "13": 0,
+                  "42": 0,
+                  "123": 0
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 3,
+                "total_seeds": 3,
+                "macro_f1": {
+                  "n": 3,
+                  "mean": 0.4912641860811636,
+                  "std_ddof1": 0.0008971841975483617
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 1.0,
+                  "42": 1.0247291438822317,
+                  "123": 1.0
+                }
+              }
+            },
+            "span_multiset": {
+              "all_services": {
+                "denominator": 15,
+                "violation_count": 5,
+                "violation_count_by_seed": {
+                  "13": 1,
+                  "42": 3,
+                  "123": 1
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 0,
+                "total_seeds": 3,
+                "macro_f1": {
+                  "n": 3,
+                  "mean": 0.06045011775043145,
+                  "std_ddof1": 0.006763947813535764
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 0.6375126141781918,
+                  "42": 0.6829914955275547,
+                  "123": 0.907403456880083
+                },
+                "positive_saving_feasible_seeds": 0
+              },
+              "targets": {
+                "denominator": 12,
+                "violation_count": 5,
+                "violation_count_by_seed": {
+                  "13": 1,
+                  "42": 3,
+                  "123": 1
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 0,
+                "total_seeds": 3,
+                "macro_f1": {
+                  "n": 3,
+                  "mean": 0.058054195983525125,
+                  "std_ddof1": 0.005745224733394753
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 0.6375126141781918,
+                  "42": 0.6829914955275547,
+                  "123": 0.907403456880083
+                }
+              }
+            }
+          },
+          "storage": {
+            "payload_bytes": {
+              "n": 3,
+              "mean": 4831914.666666667,
+              "std_ddof1": 1071018.9896156525
+            },
+            "package_bytes": {
+              "n": 3,
+              "mean": 4967646.333333333,
+              "std_ddof1": 1061366.498114734
+            },
+            "payload_savings": {
+              "n": 3,
+              "mean": 0.43285256410256406,
+              "std_ddof1": 0.12571117572674712
+            },
+            "package_savings": {
+              "n": 3,
+              "mean": 0.4234979645797518,
+              "std_ddof1": 0.12317305387216874
+            }
+          },
+          "selection": {
+            "schema_passed_targets": 12,
+            "shared_targets": 9,
+            "source_gate_failed_seeds": [],
+            "no_target_admitted_seeds": [],
+            "changed_scene_count_vs_P": 0,
+            "same_decision_as_by_seed": {
+              "13": "tau_0.10",
+              "42": "tau_0.10",
+              "123": "tau_0.10"
+            }
+          }
+        },
+        "tau_0.15": {
+          "metrics": {
+            "entity_set": {
+              "all_services": {
+                "denominator": 15,
+                "violation_count": 0,
+                "violation_count_by_seed": {
+                  "13": 0,
+                  "42": 0,
+                  "123": 0
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 3,
+                "total_seeds": 3,
+                "macro_f1": {
+                  "n": 3,
+                  "mean": 0.4877917759206446,
+                  "std_ddof1": 0.002716250296260436
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 1.0,
+                  "42": 0.9931318681318679,
+                  "123": 0.9904266187557247
+                },
+                "positive_saving_feasible_seeds": 3
+              },
+              "targets": {
+                "denominator": 12,
+                "violation_count": 0,
+                "violation_count_by_seed": {
+                  "13": 0,
+                  "42": 0,
+                  "123": 0
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 3,
+                "total_seeds": 3,
+                "macro_f1": {
+                  "n": 3,
+                  "mean": 0.4912641860811636,
+                  "std_ddof1": 0.0008971841975483617
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 1.0,
+                  "42": 1.0247291438822317,
+                  "123": 1.0
+                }
+              }
+            },
+            "span_multiset": {
+              "all_services": {
+                "denominator": 15,
+                "violation_count": 5,
+                "violation_count_by_seed": {
+                  "13": 1,
+                  "42": 3,
+                  "123": 1
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 0,
+                "total_seeds": 3,
+                "macro_f1": {
+                  "n": 3,
+                  "mean": 0.06045011775043145,
+                  "std_ddof1": 0.006763947813535764
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 0.6375126141781918,
+                  "42": 0.6829914955275547,
+                  "123": 0.907403456880083
+                },
+                "positive_saving_feasible_seeds": 0
+              },
+              "targets": {
+                "denominator": 12,
+                "violation_count": 5,
+                "violation_count_by_seed": {
+                  "13": 1,
+                  "42": 3,
+                  "123": 1
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 0,
+                "total_seeds": 3,
+                "macro_f1": {
+                  "n": 3,
+                  "mean": 0.058054195983525125,
+                  "std_ddof1": 0.005745224733394753
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 0.6375126141781918,
+                  "42": 0.6829914955275547,
+                  "123": 0.907403456880083
+                }
+              }
+            }
+          },
+          "storage": {
+            "payload_bytes": {
+              "n": 3,
+              "mean": 4831914.666666667,
+              "std_ddof1": 1071018.9896156525
+            },
+            "package_bytes": {
+              "n": 3,
+              "mean": 4967646.333333333,
+              "std_ddof1": 1061366.498114734
+            },
+            "payload_savings": {
+              "n": 3,
+              "mean": 0.43285256410256406,
+              "std_ddof1": 0.12571117572674712
+            },
+            "package_savings": {
+              "n": 3,
+              "mean": 0.4234979645797518,
+              "std_ddof1": 0.12317305387216874
+            }
+          },
+          "selection": {
+            "schema_passed_targets": 12,
+            "shared_targets": 9,
+            "source_gate_failed_seeds": [],
+            "no_target_admitted_seeds": [],
+            "changed_scene_count_vs_P": 0,
+            "same_decision_as_by_seed": {
+              "13": "tau_0.10",
+              "42": "tau_0.10",
+              "123": "tau_0.10"
+            }
+          }
+        },
+        "tau_0.20": {
+          "metrics": {
+            "entity_set": {
+              "all_services": {
+                "denominator": 15,
+                "violation_count": 0,
+                "violation_count_by_seed": {
+                  "13": 0,
+                  "42": 0,
+                  "123": 0
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 3,
+                "total_seeds": 3,
+                "macro_f1": {
+                  "n": 3,
+                  "mean": 0.4877917759206446,
+                  "std_ddof1": 0.002716250296260436
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 1.0,
+                  "42": 0.9931318681318679,
+                  "123": 0.9904266187557247
+                },
+                "positive_saving_feasible_seeds": 3
+              },
+              "targets": {
+                "denominator": 12,
+                "violation_count": 0,
+                "violation_count_by_seed": {
+                  "13": 0,
+                  "42": 0,
+                  "123": 0
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 3,
+                "total_seeds": 3,
+                "macro_f1": {
+                  "n": 3,
+                  "mean": 0.4912641860811636,
+                  "std_ddof1": 0.0008971841975483617
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 1.0,
+                  "42": 1.0247291438822317,
+                  "123": 1.0
+                }
+              }
+            },
+            "span_multiset": {
+              "all_services": {
+                "denominator": 15,
+                "violation_count": 5,
+                "violation_count_by_seed": {
+                  "13": 1,
+                  "42": 3,
+                  "123": 1
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 0,
+                "total_seeds": 3,
+                "macro_f1": {
+                  "n": 3,
+                  "mean": 0.06045011775043145,
+                  "std_ddof1": 0.006763947813535764
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 0.6375126141781918,
+                  "42": 0.6829914955275547,
+                  "123": 0.907403456880083
+                },
+                "positive_saving_feasible_seeds": 0
+              },
+              "targets": {
+                "denominator": 12,
+                "violation_count": 5,
+                "violation_count_by_seed": {
+                  "13": 1,
+                  "42": 3,
+                  "123": 1
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 0,
+                "total_seeds": 3,
+                "macro_f1": {
+                  "n": 3,
+                  "mean": 0.058054195983525125,
+                  "std_ddof1": 0.005745224733394753
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 0.6375126141781918,
+                  "42": 0.6829914955275547,
+                  "123": 0.907403456880083
+                }
+              }
+            }
+          },
+          "storage": {
+            "payload_bytes": {
+              "n": 3,
+              "mean": 4831914.666666667,
+              "std_ddof1": 1071018.9896156525
+            },
+            "package_bytes": {
+              "n": 3,
+              "mean": 4967646.333333333,
+              "std_ddof1": 1061366.498114734
+            },
+            "payload_savings": {
+              "n": 3,
+              "mean": 0.43285256410256406,
+              "std_ddof1": 0.12571117572674712
+            },
+            "package_savings": {
+              "n": 3,
+              "mean": 0.4234979645797518,
+              "std_ddof1": 0.12317305387216874
+            }
+          },
+          "selection": {
+            "schema_passed_targets": 12,
+            "shared_targets": 9,
+            "source_gate_failed_seeds": [],
+            "no_target_admitted_seeds": [],
+            "changed_scene_count_vs_P": 0,
+            "same_decision_as_by_seed": {
+              "13": "tau_0.10",
+              "42": "tau_0.10",
+              "123": "tau_0.10"
+            }
+          }
+        },
+        "tau_0.25": {
+          "metrics": {
+            "entity_set": {
+              "all_services": {
+                "denominator": 15,
+                "violation_count": 0,
+                "violation_count_by_seed": {
+                  "13": 0,
+                  "42": 0,
+                  "123": 0
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 3,
+                "total_seeds": 3,
+                "macro_f1": {
+                  "n": 3,
+                  "mean": 0.4760724340116416,
+                  "std_ddof1": 0.008497685188728416
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 1.0,
+                  "42": 0.9931318681318679,
+                  "123": 0.9904266187557247
+                },
+                "positive_saving_feasible_seeds": 3
+              },
+              "targets": {
+                "denominator": 12,
+                "violation_count": 0,
+                "violation_count_by_seed": {
+                  "13": 0,
+                  "42": 0,
+                  "123": 0
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 3,
+                "total_seeds": 3,
+                "macro_f1": {
+                  "n": 3,
+                  "mean": 0.4766150086949099,
+                  "std_ddof1": 0.00737005113883814
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 1.0,
+                  "42": 1.0,
+                  "123": 1.0
+                }
+              }
+            },
+            "span_multiset": {
+              "all_services": {
+                "denominator": 15,
+                "violation_count": 2,
+                "violation_count_by_seed": {
+                  "13": 0,
+                  "42": 1,
+                  "123": 1
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 1,
+                "total_seeds": 3,
+                "macro_f1": {
+                  "n": 3,
+                  "mean": 0.06237298707474099,
+                  "std_ddof1": 0.003304511825058197
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 0.997543751918944,
+                  "42": 0.9013510849149604,
+                  "123": 0.907403456880083
+                },
+                "positive_saving_feasible_seeds": 1
+              },
+              "targets": {
+                "denominator": 12,
+                "violation_count": 2,
+                "violation_count_by_seed": {
+                  "13": 0,
+                  "42": 1,
+                  "123": 1
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 1,
+                "total_seeds": 3,
+                "macro_f1": {
+                  "n": 3,
+                  "mean": 0.06045778263891205,
+                  "std_ddof1": 0.0014949695409532378
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 1.0,
+                  "42": 0.9013510849149604,
+                  "123": 0.907403456880083
+                }
+              }
+            }
+          },
+          "storage": {
+            "payload_bytes": {
+              "n": 3,
+              "mean": 7385770.666666667,
+              "std_ddof1": 245941.97707047354
+            },
+            "package_bytes": {
+              "n": 3,
+              "mean": 7502071,
+              "std_ddof1": 245939.95636943582
+            },
+            "payload_savings": {
+              "n": 3,
+              "mean": 0.13309294871794872,
+              "std_ddof1": 0.02886751345948125
+            },
+            "package_savings": {
+              "n": 3,
+              "mean": 0.12937457639258346,
+              "std_ddof1": 0.028541811009800088
+            }
+          },
+          "selection": {
+            "schema_passed_targets": 3,
+            "shared_targets": 3,
+            "source_gate_failed_seeds": [],
+            "no_target_admitted_seeds": [],
+            "changed_scene_count_vs_P": 6,
+            "same_decision_as_by_seed": {
+              "13": "tau_0.25",
+              "42": "tau_0.25",
+              "123": "tau_0.25"
+            }
+          }
+        },
+        "tau_0.30": {
+          "metrics": {
+            "entity_set": {
+              "all_services": {
+                "denominator": 15,
+                "violation_count": 0,
+                "violation_count_by_seed": {
+                  "13": 0,
+                  "42": 0,
+                  "123": 0
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 3,
+                "total_seeds": 3,
+                "macro_f1": {
+                  "n": 3,
+                  "mean": 0.47224162797772656,
+                  "std_ddof1": 0.003945582201091787
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 1.0,
+                  "42": 1.0,
+                  "123": 1.0
+                },
+                "positive_saving_feasible_seeds": 0
+              },
+              "targets": {
+                "denominator": 12,
+                "violation_count": 0,
+                "violation_count_by_seed": {
+                  "13": 0,
+                  "42": 0,
+                  "123": 0
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 3,
+                "total_seeds": 3,
+                "macro_f1": {
+                  "n": 3,
+                  "mean": 0.47157269929188156,
+                  "std_ddof1": 0.002508792971667644
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 1.0,
+                  "42": 1.0,
+                  "123": 1.0
+                }
+              }
+            },
+            "span_multiset": {
+              "all_services": {
+                "denominator": 15,
+                "violation_count": 0,
+                "violation_count_by_seed": {
+                  "13": 0,
+                  "42": 0,
+                  "123": 0
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 3,
+                "total_seeds": 3,
+                "macro_f1": {
+                  "n": 3,
+                  "mean": 0.06270264801114507,
+                  "std_ddof1": 0.001905240319224534
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 1.0,
+                  "42": 1.0,
+                  "123": 1.0
+                },
+                "positive_saving_feasible_seeds": 0
+              },
+              "targets": {
+                "denominator": 12,
+                "violation_count": 0,
+                "violation_count_by_seed": {
+                  "13": 0,
+                  "42": 0,
+                  "123": 0
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 3,
+                "total_seeds": 3,
+                "macro_f1": {
+                  "n": 3,
+                  "mean": 0.06078166724221309,
+                  "std_ddof1": 0.002928893003197181
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 1.0,
+                  "42": 1.0,
+                  "123": 1.0
+                }
+              }
+            }
+          },
+          "storage": {
+            "payload_bytes": {
+              "n": 3,
+              "mean": 8519680,
+              "std_ddof1": 0.0
+            },
+            "package_bytes": {
+              "n": 3,
+              "mean": 8616875.666666666,
+              "std_ddof1": 2.8867513459481287
+            },
+            "payload_savings": {
+              "n": 3,
+              "mean": 0.0,
+              "std_ddof1": 0.0
+            },
+            "package_savings": {
+              "n": 3,
+              "mean": 0.0,
+              "std_ddof1": 0.0
+            }
+          },
+          "selection": {
+            "schema_passed_targets": 0,
+            "shared_targets": 0,
+            "source_gate_failed_seeds": [],
+            "no_target_admitted_seeds": [
+              "13",
+              "42",
+              "123"
+            ],
+            "changed_scene_count_vs_P": 12,
+            "same_decision_as_by_seed": {
+              "13": "tau_0.30",
+              "42": "tau_0.30",
+              "123": "tau_0.30"
+            }
+          }
+        },
+        "tau_0.40": {
+          "metrics": {
+            "entity_set": {
+              "all_services": {
+                "denominator": 15,
+                "violation_count": 0,
+                "violation_count_by_seed": {
+                  "13": 0,
+                  "42": 0,
+                  "123": 0
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 3,
+                "total_seeds": 3,
+                "macro_f1": {
+                  "n": 3,
+                  "mean": 0.47224162797772656,
+                  "std_ddof1": 0.003945582201091787
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 1.0,
+                  "42": 1.0,
+                  "123": 1.0
+                },
+                "positive_saving_feasible_seeds": 0
+              },
+              "targets": {
+                "denominator": 12,
+                "violation_count": 0,
+                "violation_count_by_seed": {
+                  "13": 0,
+                  "42": 0,
+                  "123": 0
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 3,
+                "total_seeds": 3,
+                "macro_f1": {
+                  "n": 3,
+                  "mean": 0.47157269929188156,
+                  "std_ddof1": 0.002508792971667644
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 1.0,
+                  "42": 1.0,
+                  "123": 1.0
+                }
+              }
+            },
+            "span_multiset": {
+              "all_services": {
+                "denominator": 15,
+                "violation_count": 0,
+                "violation_count_by_seed": {
+                  "13": 0,
+                  "42": 0,
+                  "123": 0
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 3,
+                "total_seeds": 3,
+                "macro_f1": {
+                  "n": 3,
+                  "mean": 0.06270264801114507,
+                  "std_ddof1": 0.001905240319224534
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 1.0,
+                  "42": 1.0,
+                  "123": 1.0
+                },
+                "positive_saving_feasible_seeds": 0
+              },
+              "targets": {
+                "denominator": 12,
+                "violation_count": 0,
+                "violation_count_by_seed": {
+                  "13": 0,
+                  "42": 0,
+                  "123": 0
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 3,
+                "total_seeds": 3,
+                "macro_f1": {
+                  "n": 3,
+                  "mean": 0.06078166724221309,
+                  "std_ddof1": 0.002928893003197181
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 1.0,
+                  "42": 1.0,
+                  "123": 1.0
+                }
+              }
+            }
+          },
+          "storage": {
+            "payload_bytes": {
+              "n": 3,
+              "mean": 8519680,
+              "std_ddof1": 0.0
+            },
+            "package_bytes": {
+              "n": 3,
+              "mean": 8616875.666666666,
+              "std_ddof1": 2.8867513459481287
+            },
+            "payload_savings": {
+              "n": 3,
+              "mean": 0.0,
+              "std_ddof1": 0.0
+            },
+            "package_savings": {
+              "n": 3,
+              "mean": 0.0,
+              "std_ddof1": 0.0
+            }
+          },
+          "selection": {
+            "schema_passed_targets": 0,
+            "shared_targets": 0,
+            "source_gate_failed_seeds": [],
+            "no_target_admitted_seeds": [
+              "13",
+              "42",
+              "123"
+            ],
+            "changed_scene_count_vs_P": 12,
+            "same_decision_as_by_seed": {
+              "13": "tau_0.30",
+              "42": "tau_0.30",
+              "123": "tau_0.30"
+            }
+          }
+        },
+        "delta_0.00": {
+          "metrics": {
+            "entity_set": {
+              "all_services": {
+                "denominator": 15,
+                "violation_count": 0,
+                "violation_count_by_seed": {
+                  "13": 0,
+                  "42": 0,
+                  "123": 0
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 3,
+                "total_seeds": 3,
+                "macro_f1": {
+                  "n": 3,
+                  "mean": 0.48657084980671206,
+                  "std_ddof1": 0.0011607251503149018
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 0.9692226125509709,
+                  "42": 0.9931318681318679,
+                  "123": 0.9904266187557247
+                },
+                "positive_saving_feasible_seeds": 3
+              },
+              "targets": {
+                "denominator": 12,
+                "violation_count": 0,
+                "violation_count_by_seed": {
+                  "13": 0,
+                  "42": 0,
+                  "123": 0
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 3,
+                "total_seeds": 3,
+                "macro_f1": {
+                  "n": 3,
+                  "mean": 0.489738028438748,
+                  "std_ddof1": 0.003056011381826991
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 0.9692226125509709,
+                  "42": 1.0247291438822317,
+                  "123": 0.9999927511543786
+                }
+              }
+            },
+            "span_multiset": {
+              "all_services": {
+                "denominator": 15,
+                "violation_count": 6,
+                "violation_count_by_seed": {
+                  "13": 1,
+                  "42": 3,
+                  "123": 2
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 0,
+                "total_seeds": 3,
+                "macro_f1": {
+                  "n": 3,
+                  "mean": 0.061370808376374195,
+                  "std_ddof1": 0.007082880693029855
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 0.6375126141781918,
+                  "42": 0.6829914955275547,
+                  "123": 0.8635771326698464
+                },
+                "positive_saving_feasible_seeds": 0
+              },
+              "targets": {
+                "denominator": 12,
+                "violation_count": 6,
+                "violation_count_by_seed": {
+                  "13": 1,
+                  "42": 3,
+                  "123": 2
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 0,
+                "total_seeds": 3,
+                "macro_f1": {
+                  "n": 3,
+                  "mean": 0.059205059265953555,
+                  "std_ddof1": 0.004553076394711587
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 0.6375126141781918,
+                  "42": 0.6829914955275547,
+                  "123": 0.8635771326698464
+                }
+              }
+            }
+          },
+          "storage": {
+            "payload_bytes": {
+              "n": 3,
+              "mean": 3980970.6666666665,
+              "std_ddof1": 245941.97707047354
+            },
+            "package_bytes": {
+              "n": 3,
+              "mean": 4126418,
+              "std_ddof1": 245939.0903699532
+            },
+            "payload_savings": {
+              "n": 3,
+              "mean": 0.5327323717948718,
+              "std_ddof1": 0.028867513459481315
+            },
+            "package_savings": {
+              "n": 3,
+              "mean": 0.5211236430593965,
+              "std_ddof1": 0.028541644889270985
+            }
+          },
+          "selection": {
+            "schema_passed_targets": 12,
+            "shared_targets": 12,
+            "source_gate_failed_seeds": [],
+            "no_target_admitted_seeds": [],
+            "changed_scene_count_vs_P": 3,
+            "same_decision_as_by_seed": {
+              "13": "delta_0.00",
+              "42": "tau_0.10",
+              "123": "delta_0.00"
+            }
+          }
+        },
+        "delta_0.01": {
+          "metrics": {
+            "entity_set": {
+              "all_services": {
+                "denominator": 15,
+                "violation_count": 0,
+                "violation_count_by_seed": {
+                  "13": 0,
+                  "42": 0,
+                  "123": 0
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 3,
+                "total_seeds": 3,
+                "macro_f1": {
+                  "n": 3,
+                  "mean": 0.4868216160661593,
+                  "std_ddof1": 0.0013624653243363577
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 0.9692226125509709,
+                  "42": 0.9931318681318679,
+                  "123": 0.9904266187557247
+                },
+                "positive_saving_feasible_seeds": 3
+              },
+              "targets": {
+                "denominator": 12,
+                "violation_count": 0,
+                "violation_count_by_seed": {
+                  "13": 0,
+                  "42": 0,
+                  "123": 0
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 3,
+                "total_seeds": 3,
+                "macro_f1": {
+                  "n": 3,
+                  "mean": 0.49005148626305706,
+                  "std_ddof1": 0.0025393988060513103
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 0.9692226125509709,
+                  "42": 1.0247291438822317,
+                  "123": 1.0
+                }
+              }
+            },
+            "span_multiset": {
+              "all_services": {
+                "denominator": 15,
+                "violation_count": 5,
+                "violation_count_by_seed": {
+                  "13": 1,
+                  "42": 3,
+                  "123": 1
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 0,
+                "total_seeds": 3,
+                "macro_f1": {
+                  "n": 3,
+                  "mean": 0.06121732446154717,
+                  "std_ddof1": 0.00707862733539433
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 0.6375126141781918,
+                  "42": 0.6829914955275547,
+                  "123": 0.907403456880083
+                },
+                "positive_saving_feasible_seeds": 0
+              },
+              "targets": {
+                "denominator": 12,
+                "violation_count": 5,
+                "violation_count_by_seed": {
+                  "13": 1,
+                  "42": 3,
+                  "123": 1
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 0,
+                "total_seeds": 3,
+                "macro_f1": {
+                  "n": 3,
+                  "mean": 0.059013204372419775,
+                  "std_ddof1": 0.005283075697011753
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 0.6375126141781918,
+                  "42": 0.6829914955275547,
+                  "123": 0.907403456880083
+                }
+              }
+            }
+          },
+          "storage": {
+            "payload_bytes": {
+              "n": 3,
+              "mean": 4548266.666666667,
+              "std_ddof1": 650142.6992817295
+            },
+            "package_bytes": {
+              "n": 3,
+              "mean": 4687237.666666667,
+              "std_ddof1": 644847.0776985295
+            },
+            "payload_savings": {
+              "n": 3,
+              "mean": 0.4661458333333333,
+              "std_ddof1": 0.07631069468357139
+            },
+            "package_savings": {
+              "n": 3,
+              "mean": 0.45603977343835495,
+              "std_ddof1": 0.07483534947415041
+            }
+          },
+          "selection": {
+            "schema_passed_targets": 12,
+            "shared_targets": 10,
+            "source_gate_failed_seeds": [],
+            "no_target_admitted_seeds": [],
+            "changed_scene_count_vs_P": 1,
+            "same_decision_as_by_seed": {
+              "13": "delta_0.01",
+              "42": "tau_0.10",
+              "123": "tau_0.10"
+            }
+          }
+        },
+        "delta_0.02": {
+          "metrics": {
+            "entity_set": {
+              "all_services": {
+                "denominator": 15,
+                "violation_count": 0,
+                "violation_count_by_seed": {
+                  "13": 0,
+                  "42": 0,
+                  "123": 0
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 3,
+                "total_seeds": 3,
+                "macro_f1": {
+                  "n": 3,
+                  "mean": 0.4877917759206446,
+                  "std_ddof1": 0.002716250296260436
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 1.0,
+                  "42": 0.9931318681318679,
+                  "123": 0.9904266187557247
+                },
+                "positive_saving_feasible_seeds": 3
+              },
+              "targets": {
+                "denominator": 12,
+                "violation_count": 0,
+                "violation_count_by_seed": {
+                  "13": 0,
+                  "42": 0,
+                  "123": 0
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 3,
+                "total_seeds": 3,
+                "macro_f1": {
+                  "n": 3,
+                  "mean": 0.4912641860811636,
+                  "std_ddof1": 0.0008971841975483617
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 1.0,
+                  "42": 1.0247291438822317,
+                  "123": 1.0
+                }
+              }
+            },
+            "span_multiset": {
+              "all_services": {
+                "denominator": 15,
+                "violation_count": 5,
+                "violation_count_by_seed": {
+                  "13": 1,
+                  "42": 3,
+                  "123": 1
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 0,
+                "total_seeds": 3,
+                "macro_f1": {
+                  "n": 3,
+                  "mean": 0.06045011775043145,
+                  "std_ddof1": 0.006763947813535764
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 0.6375126141781918,
+                  "42": 0.6829914955275547,
+                  "123": 0.907403456880083
+                },
+                "positive_saving_feasible_seeds": 0
+              },
+              "targets": {
+                "denominator": 12,
+                "violation_count": 5,
+                "violation_count_by_seed": {
+                  "13": 1,
+                  "42": 3,
+                  "123": 1
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 0,
+                "total_seeds": 3,
+                "macro_f1": {
+                  "n": 3,
+                  "mean": 0.058054195983525125,
+                  "std_ddof1": 0.005745224733394753
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 0.6375126141781918,
+                  "42": 0.6829914955275547,
+                  "123": 0.907403456880083
+                }
+              }
+            }
+          },
+          "storage": {
+            "payload_bytes": {
+              "n": 3,
+              "mean": 4831914.666666667,
+              "std_ddof1": 1071018.9896156525
+            },
+            "package_bytes": {
+              "n": 3,
+              "mean": 4967646.333333333,
+              "std_ddof1": 1061366.498114734
+            },
+            "payload_savings": {
+              "n": 3,
+              "mean": 0.43285256410256406,
+              "std_ddof1": 0.12571117572674712
+            },
+            "package_savings": {
+              "n": 3,
+              "mean": 0.4234979645797518,
+              "std_ddof1": 0.12317305387216874
+            }
+          },
+          "selection": {
+            "schema_passed_targets": 12,
+            "shared_targets": 9,
+            "source_gate_failed_seeds": [],
+            "no_target_admitted_seeds": [],
+            "changed_scene_count_vs_P": 0,
+            "same_decision_as_by_seed": {
+              "13": "tau_0.10",
+              "42": "tau_0.10",
+              "123": "tau_0.10"
+            }
+          }
+        },
+        "delta_0.03": {
+          "metrics": {
+            "entity_set": {
+              "all_services": {
+                "denominator": 15,
+                "violation_count": 0,
+                "violation_count_by_seed": {
+                  "13": 0,
+                  "42": 0,
+                  "123": 0
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 3,
+                "total_seeds": 3,
+                "macro_f1": {
+                  "n": 3,
+                  "mean": 0.4869279774058394,
+                  "std_ddof1": 0.004022972080537027
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 1.0,
+                  "42": 0.9931318681318679,
+                  "123": 0.9904266187557247
+                },
+                "positive_saving_feasible_seeds": 3
+              },
+              "targets": {
+                "denominator": 12,
+                "violation_count": 0,
+                "violation_count_by_seed": {
+                  "13": 0,
+                  "42": 0,
+                  "123": 0
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 3,
+                "total_seeds": 3,
+                "macro_f1": {
+                  "n": 3,
+                  "mean": 0.4901844379376571,
+                  "std_ddof1": 0.0010037659305571446
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 1.0,
+                  "42": 1.0,
+                  "123": 1.0
+                }
+              }
+            },
+            "span_multiset": {
+              "all_services": {
+                "denominator": 15,
+                "violation_count": 4,
+                "violation_count_by_seed": {
+                  "13": 1,
+                  "42": 2,
+                  "123": 1
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 0,
+                "total_seeds": 3,
+                "macro_f1": {
+                  "n": 3,
+                  "mean": 0.06097050311422702,
+                  "std_ddof1": 0.005935955632600169
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 0.6375126141781918,
+                  "42": 0.6829914955275547,
+                  "123": 0.907403456880083
+                },
+                "positive_saving_feasible_seeds": 0
+              },
+              "targets": {
+                "denominator": 12,
+                "violation_count": 4,
+                "violation_count_by_seed": {
+                  "13": 1,
+                  "42": 2,
+                  "123": 1
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 0,
+                "total_seeds": 3,
+                "macro_f1": {
+                  "n": 3,
+                  "mean": 0.058704677688269584,
+                  "std_ddof1": 0.005169473006136949
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 0.6375126141781918,
+                  "42": 0.6829914955275547,
+                  "123": 0.907403456880083
+                }
+              }
+            }
+          },
+          "storage": {
+            "payload_bytes": {
+              "n": 3,
+              "mean": 5115562.666666667,
+              "std_ddof1": 737234.7245357705
+            },
+            "package_bytes": {
+              "n": 3,
+              "mean": 5248055.666666667,
+              "std_ddof1": 731621.1478930427
+            },
+            "payload_savings": {
+              "n": 3,
+              "mean": 0.3995592948717948,
+              "std_ddof1": 0.08653314731724318
+            },
+            "package_savings": {
+              "n": 3,
+              "mean": 0.39095607835357127,
+              "std_ddof1": 0.08490572755364396
+            }
+          },
+          "selection": {
+            "schema_passed_targets": 12,
+            "shared_targets": 8,
+            "source_gate_failed_seeds": [],
+            "no_target_admitted_seeds": [],
+            "changed_scene_count_vs_P": 1,
+            "same_decision_as_by_seed": {
+              "13": "tau_0.10",
+              "42": "delta_0.03",
+              "123": "tau_0.10"
+            }
+          }
+        },
+        "delta_0.05": {
+          "metrics": {
+            "entity_set": {
+              "all_services": {
+                "denominator": 15,
+                "violation_count": 0,
+                "violation_count_by_seed": {
+                  "13": 0,
+                  "42": 0,
+                  "123": 0
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 3,
+                "total_seeds": 3,
+                "macro_f1": {
+                  "n": 3,
+                  "mean": 0.4869279774058394,
+                  "std_ddof1": 0.004022972080537027
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 1.0,
+                  "42": 0.9931318681318679,
+                  "123": 0.9904266187557247
+                },
+                "positive_saving_feasible_seeds": 3
+              },
+              "targets": {
+                "denominator": 12,
+                "violation_count": 0,
+                "violation_count_by_seed": {
+                  "13": 0,
+                  "42": 0,
+                  "123": 0
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 3,
+                "total_seeds": 3,
+                "macro_f1": {
+                  "n": 3,
+                  "mean": 0.4901844379376571,
+                  "std_ddof1": 0.0010037659305571446
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 1.0,
+                  "42": 1.0,
+                  "123": 1.0
+                }
+              }
+            },
+            "span_multiset": {
+              "all_services": {
+                "denominator": 15,
+                "violation_count": 4,
+                "violation_count_by_seed": {
+                  "13": 1,
+                  "42": 2,
+                  "123": 1
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 0,
+                "total_seeds": 3,
+                "macro_f1": {
+                  "n": 3,
+                  "mean": 0.06097050311422702,
+                  "std_ddof1": 0.005935955632600169
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 0.6375126141781918,
+                  "42": 0.6829914955275547,
+                  "123": 0.907403456880083
+                },
+                "positive_saving_feasible_seeds": 0
+              },
+              "targets": {
+                "denominator": 12,
+                "violation_count": 4,
+                "violation_count_by_seed": {
+                  "13": 1,
+                  "42": 2,
+                  "123": 1
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 0,
+                "total_seeds": 3,
+                "macro_f1": {
+                  "n": 3,
+                  "mean": 0.058704677688269584,
+                  "std_ddof1": 0.005169473006136949
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 0.6375126141781918,
+                  "42": 0.6829914955275547,
+                  "123": 0.907403456880083
+                }
+              }
+            }
+          },
+          "storage": {
+            "payload_bytes": {
+              "n": 3,
+              "mean": 5115562.666666667,
+              "std_ddof1": 737234.7245357705
+            },
+            "package_bytes": {
+              "n": 3,
+              "mean": 5248055.666666667,
+              "std_ddof1": 731621.1478930427
+            },
+            "payload_savings": {
+              "n": 3,
+              "mean": 0.3995592948717948,
+              "std_ddof1": 0.08653314731724318
+            },
+            "package_savings": {
+              "n": 3,
+              "mean": 0.39095607835357127,
+              "std_ddof1": 0.08490572755364396
+            }
+          },
+          "selection": {
+            "schema_passed_targets": 12,
+            "shared_targets": 8,
+            "source_gate_failed_seeds": [],
+            "no_target_admitted_seeds": [],
+            "changed_scene_count_vs_P": 1,
+            "same_decision_as_by_seed": {
+              "13": "tau_0.10",
+              "42": "delta_0.03",
+              "123": "tau_0.10"
+            }
+          }
+        },
+        "J": {
+          "metrics": {
+            "entity_set": {
+              "all_services": {
+                "denominator": 15,
+                "violation_count": 0,
+                "violation_count_by_seed": {
+                  "13": 0,
+                  "42": 0,
+                  "123": 0
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 3,
+                "total_seeds": 3,
+                "macro_f1": {
+                  "n": 3,
+                  "mean": 0.4841303108873098,
+                  "std_ddof1": 0.007903536127729071
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 1.0,
+                  "42": 0.9931318681318679,
+                  "123": 0.9904266187557247
+                },
+                "positive_saving_feasible_seeds": 3
+              },
+              "targets": {
+                "denominator": 12,
+                "violation_count": 0,
+                "violation_count_by_seed": {
+                  "13": 0,
+                  "42": 0,
+                  "123": 0
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 3,
+                "total_seeds": 3,
+                "macro_f1": {
+                  "n": 3,
+                  "mean": 0.4866873547894951,
+                  "std_ddof1": 0.005946921653883722
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 1.0,
+                  "42": 1.0,
+                  "123": 1.0
+                }
+              }
+            },
+            "span_multiset": {
+              "all_services": {
+                "denominator": 15,
+                "violation_count": 2,
+                "violation_count_by_seed": {
+                  "13": 1,
+                  "42": 1,
+                  "123": 0
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 1,
+                "total_seeds": 3,
+                "macro_f1": {
+                  "n": 3,
+                  "mean": 0.06349724735470302,
+                  "std_ddof1": 0.003928340484051184
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 0.6375126141781918,
+                  "42": 0.9013510849149604,
+                  "123": 0.9656679151061175
+                },
+                "positive_saving_feasible_seeds": 1
+              },
+              "targets": {
+                "denominator": 12,
+                "violation_count": 2,
+                "violation_count_by_seed": {
+                  "13": 1,
+                  "42": 1,
+                  "123": 0
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 1,
+                "total_seeds": 3,
+                "macro_f1": {
+                  "n": 3,
+                  "mean": 0.06186310798886459,
+                  "std_ddof1": 0.005814499594638196
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 0.6375126141781918,
+                  "42": 0.9013510849149604,
+                  "123": 1.0
+                }
+              }
+            }
+          },
+          "storage": {
+            "payload_bytes": {
+              "n": 3,
+              "mean": 6108842.666666667,
+              "std_ddof1": 245941.97707047354
+            },
+            "package_bytes": {
+              "n": 3,
+              "mean": 6234859.333333333,
+              "std_ddof1": 245941.3997933925
+            },
+            "payload_savings": {
+              "n": 3,
+              "mean": 0.2829727564102564,
+              "std_ddof1": 0.02886751345948125
+            },
+            "package_savings": {
+              "n": 3,
+              "mean": 0.2764361931186014,
+              "std_ddof1": 0.028541953885685697
+            }
+          },
+          "selection": {
+            "schema_passed_targets": 12,
+            "shared_targets": 6,
+            "source_gate_failed_seeds": [],
+            "no_target_admitted_seeds": [],
+            "changed_scene_count_vs_P": 3,
+            "same_decision_as_by_seed": {
+              "13": "tau_0.10",
+              "42": "J",
+              "123": "J"
+            }
+          }
+        }
+      }
+    },
+    "fewnerd": {
+      "source": "source",
+      "expected_seeds": [
+        "13",
+        "42",
+        "123",
+        "2026",
+        "3407"
+      ],
+      "aggregate": {
+        "tau_0.10": {
+          "metrics": {
+            "entity_set": {
+              "all_services": {
+                "denominator": 55,
+                "violation_count": 2,
+                "violation_count_by_seed": {
+                  "13": 1,
+                  "42": 0,
+                  "123": 0,
+                  "2026": 1,
+                  "3407": 0
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 3,
+                "total_seeds": 5,
+                "macro_f1": {
+                  "n": 5,
+                  "mean": 0.5945301967631427,
+                  "std_ddof1": 0.0032507482936408216
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 0.9207134817641754,
+                  "42": 0.9659194459631856,
+                  "123": 0.9500385485522175,
+                  "2026": 0.9099865223251163,
+                  "3407": 0.9507986093616165
+                },
+                "positive_saving_feasible_seeds": 3
+              },
+              "targets": {
+                "denominator": 50,
+                "violation_count": 2,
+                "violation_count_by_seed": {
+                  "13": 1,
+                  "42": 0,
+                  "123": 0,
+                  "2026": 1,
+                  "3407": 0
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 3,
+                "total_seeds": 5,
+                "macro_f1": {
+                  "n": 5,
+                  "mean": 0.586673762432711,
+                  "std_ddof1": 0.0036958156633529033
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 0.9207134817641754,
+                  "42": 0.9659194459631856,
+                  "123": 0.9500385485522175,
+                  "2026": 0.9099865223251163,
+                  "3407": 0.9507986093616165
+                }
+              }
+            },
+            "span_multiset": {
+              "all_services": {
+                "denominator": 55,
+                "violation_count": 12,
+                "violation_count_by_seed": {
+                  "13": 3,
+                  "42": 3,
+                  "123": 2,
+                  "2026": 1,
+                  "3407": 3
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 0,
+                "total_seeds": 5,
+                "macro_f1": {
+                  "n": 5,
+                  "mean": 0.15258011237033547,
+                  "std_ddof1": 0.004588083998302461
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 0.7720897286993297,
+                  "42": 0.6640884815306839,
+                  "123": 0.7910605102255958,
+                  "2026": 0.830235556076409,
+                  "3407": 0.7519957885411084
+                },
+                "positive_saving_feasible_seeds": 0
+              },
+              "targets": {
+                "denominator": 50,
+                "violation_count": 12,
+                "violation_count_by_seed": {
+                  "13": 3,
+                  "42": 3,
+                  "123": 2,
+                  "2026": 1,
+                  "3407": 3
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 0,
+                "total_seeds": 5,
+                "macro_f1": {
+                  "n": 5,
+                  "mean": 0.14653226029755662,
+                  "std_ddof1": 0.004057818712666024
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 0.7720897286993297,
+                  "42": 0.6640884815306839,
+                  "123": 0.7910605102255958,
+                  "2026": 0.830235556076409,
+                  "3407": 0.7519957885411084
+                }
+              }
+            }
+          },
+          "storage": {
+            "payload_bytes": {
+              "n": 5,
+              "mean": 15679897.6,
+              "std_ddof1": 554944.0435474553
+            },
+            "package_bytes": {
+              "n": 5,
+              "mean": 15928203.4,
+              "std_ddof1": 550484.5540951171
+            },
+            "payload_savings": {
+              "n": 5,
+              "mean": 0.16343968531468533,
+              "std_ddof1": 0.02960760175517983
+            },
+            "package_savings": {
+              "n": 5,
+              "mean": 0.15977051808901532,
+              "std_ddof1": 0.029038631630871514
+            }
+          },
+          "selection": {
+            "schema_passed_targets": 50,
+            "shared_targets": 13,
+            "source_gate_failed_seeds": [],
+            "no_target_admitted_seeds": [],
+            "changed_scene_count_vs_P": 0,
+            "same_decision_as_by_seed": {
+              "13": "tau_0.10",
+              "42": "tau_0.10",
+              "123": "tau_0.10",
+              "2026": "tau_0.10",
+              "3407": "tau_0.10"
+            }
+          }
+        },
+        "tau_0.15": {
+          "metrics": {
+            "entity_set": {
+              "all_services": {
+                "denominator": 55,
+                "violation_count": 0,
+                "violation_count_by_seed": {
+                  "13": 0,
+                  "42": 0,
+                  "123": 0,
+                  "2026": 0,
+                  "3407": 0
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 5,
+                "total_seeds": 5,
+                "macro_f1": {
+                  "n": 5,
+                  "mean": 0.5976171658080994,
+                  "std_ddof1": 0.0027476644970474257
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 0.9759095456137638,
+                  "42": 0.9677737460537863,
+                  "123": 0.9937259985055413,
+                  "2026": 0.9996278146516966,
+                  "3407": 0.9848813192928386
+                },
+                "positive_saving_feasible_seeds": 5
+              },
+              "targets": {
+                "denominator": 50,
+                "violation_count": 0,
+                "violation_count_by_seed": {
+                  "13": 0,
+                  "42": 0,
+                  "123": 0,
+                  "2026": 0,
+                  "3407": 0
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 5,
+                "total_seeds": 5,
+                "macro_f1": {
+                  "n": 5,
+                  "mean": 0.5900694283821633,
+                  "std_ddof1": 0.0031961221691212886
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 0.9759095456137638,
+                  "42": 0.9677737460537863,
+                  "123": 1.0,
+                  "2026": 1.0,
+                  "3407": 0.9848813192928386
+                }
+              }
+            },
+            "span_multiset": {
+              "all_services": {
+                "denominator": 55,
+                "violation_count": 8,
+                "violation_count_by_seed": {
+                  "13": 2,
+                  "42": 2,
+                  "123": 1,
+                  "2026": 1,
+                  "3407": 2
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 0,
+                "total_seeds": 5,
+                "macro_f1": {
+                  "n": 5,
+                  "mean": 0.15472028030498927,
+                  "std_ddof1": 0.005593948556944278
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 0.8360882142523872,
+                  "42": 0.7969832418408722,
+                  "123": 0.90965330119861,
+                  "2026": 0.830235556076409,
+                  "3407": 0.7519957885411084
+                },
+                "positive_saving_feasible_seeds": 0
+              },
+              "targets": {
+                "denominator": 50,
+                "violation_count": 8,
+                "violation_count_by_seed": {
+                  "13": 2,
+                  "42": 2,
+                  "123": 1,
+                  "2026": 1,
+                  "3407": 2
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 0,
+                "total_seeds": 5,
+                "macro_f1": {
+                  "n": 5,
+                  "mean": 0.1488864450256758,
+                  "std_ddof1": 0.005101252116169996
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 0.8360882142523872,
+                  "42": 0.7969832418408722,
+                  "123": 0.90965330119861,
+                  "2026": 0.830235556076409,
+                  "3407": 0.7519957885411084
+                }
+              }
+            }
+          },
+          "storage": {
+            "payload_bytes": {
+              "n": 5,
+              "mean": 16871628.8,
+              "std_ddof1": 570983.2631270377
+            },
+            "package_bytes": {
+              "n": 5,
+              "mean": 17110224.6,
+              "std_ddof1": 565922.1883791093
+            },
+            "payload_savings": {
+              "n": 5,
+              "mean": 0.09985795454545451,
+              "std_ddof1": 0.030463332763193754
+            },
+            "package_savings": {
+              "n": 5,
+              "mean": 0.09741765920544558,
+              "std_ddof1": 0.029852885363423187
+            }
+          },
+          "selection": {
+            "schema_passed_targets": 35,
+            "shared_targets": 8,
+            "source_gate_failed_seeds": [],
+            "no_target_admitted_seeds": [],
+            "changed_scene_count_vs_P": 5,
+            "same_decision_as_by_seed": {
+              "13": "tau_0.15",
+              "42": "tau_0.15",
+              "123": "tau_0.15",
+              "2026": "tau_0.15",
+              "3407": "tau_0.15"
+            }
+          }
+        },
+        "tau_0.20": {
+          "metrics": {
+            "entity_set": {
+              "all_services": {
+                "denominator": 55,
+                "violation_count": 0,
+                "violation_count_by_seed": {
+                  "13": 0,
+                  "42": 0,
+                  "123": 0,
+                  "2026": 0,
+                  "3407": 0
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 5,
+                "total_seeds": 5,
+                "macro_f1": {
+                  "n": 5,
+                  "mean": 0.5976171658080994,
+                  "std_ddof1": 0.0027476644970474257
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 0.9759095456137638,
+                  "42": 0.9677737460537863,
+                  "123": 0.9937259985055413,
+                  "2026": 0.9996278146516966,
+                  "3407": 0.9848813192928386
+                },
+                "positive_saving_feasible_seeds": 5
+              },
+              "targets": {
+                "denominator": 50,
+                "violation_count": 0,
+                "violation_count_by_seed": {
+                  "13": 0,
+                  "42": 0,
+                  "123": 0,
+                  "2026": 0,
+                  "3407": 0
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 5,
+                "total_seeds": 5,
+                "macro_f1": {
+                  "n": 5,
+                  "mean": 0.5900694283821633,
+                  "std_ddof1": 0.0031961221691212886
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 0.9759095456137638,
+                  "42": 0.9677737460537863,
+                  "123": 1.0,
+                  "2026": 1.0,
+                  "3407": 0.9848813192928386
+                }
+              }
+            },
+            "span_multiset": {
+              "all_services": {
+                "denominator": 55,
+                "violation_count": 8,
+                "violation_count_by_seed": {
+                  "13": 2,
+                  "42": 2,
+                  "123": 1,
+                  "2026": 1,
+                  "3407": 2
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 0,
+                "total_seeds": 5,
+                "macro_f1": {
+                  "n": 5,
+                  "mean": 0.15472028030498927,
+                  "std_ddof1": 0.005593948556944278
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 0.8360882142523872,
+                  "42": 0.7969832418408722,
+                  "123": 0.90965330119861,
+                  "2026": 0.830235556076409,
+                  "3407": 0.7519957885411084
+                },
+                "positive_saving_feasible_seeds": 0
+              },
+              "targets": {
+                "denominator": 50,
+                "violation_count": 8,
+                "violation_count_by_seed": {
+                  "13": 2,
+                  "42": 2,
+                  "123": 1,
+                  "2026": 1,
+                  "3407": 2
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 0,
+                "total_seeds": 5,
+                "macro_f1": {
+                  "n": 5,
+                  "mean": 0.1488864450256758,
+                  "std_ddof1": 0.005101252116169996
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 0.8360882142523872,
+                  "42": 0.7969832418408722,
+                  "123": 0.90965330119861,
+                  "2026": 0.830235556076409,
+                  "3407": 0.7519957885411084
+                }
+              }
+            }
+          },
+          "storage": {
+            "payload_bytes": {
+              "n": 5,
+              "mean": 16871628.8,
+              "std_ddof1": 570983.2631270377
+            },
+            "package_bytes": {
+              "n": 5,
+              "mean": 17110224.6,
+              "std_ddof1": 565922.1883791093
+            },
+            "payload_savings": {
+              "n": 5,
+              "mean": 0.09985795454545451,
+              "std_ddof1": 0.030463332763193754
+            },
+            "package_savings": {
+              "n": 5,
+              "mean": 0.09741765920544558,
+              "std_ddof1": 0.029852885363423187
+            }
+          },
+          "selection": {
+            "schema_passed_targets": 35,
+            "shared_targets": 8,
+            "source_gate_failed_seeds": [],
+            "no_target_admitted_seeds": [],
+            "changed_scene_count_vs_P": 5,
+            "same_decision_as_by_seed": {
+              "13": "tau_0.15",
+              "42": "tau_0.15",
+              "123": "tau_0.15",
+              "2026": "tau_0.15",
+              "3407": "tau_0.15"
+            }
+          }
+        },
+        "tau_0.25": {
+          "metrics": {
+            "entity_set": {
+              "all_services": {
+                "denominator": 55,
+                "violation_count": 0,
+                "violation_count_by_seed": {
+                  "13": 0,
+                  "42": 0,
+                  "123": 0,
+                  "2026": 0,
+                  "3407": 0
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 5,
+                "total_seeds": 5,
+                "macro_f1": {
+                  "n": 5,
+                  "mean": 0.5976171658080994,
+                  "std_ddof1": 0.0027476644970474257
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 0.9759095456137638,
+                  "42": 0.9677737460537863,
+                  "123": 0.9937259985055413,
+                  "2026": 0.9996278146516966,
+                  "3407": 0.9848813192928386
+                },
+                "positive_saving_feasible_seeds": 5
+              },
+              "targets": {
+                "denominator": 50,
+                "violation_count": 0,
+                "violation_count_by_seed": {
+                  "13": 0,
+                  "42": 0,
+                  "123": 0,
+                  "2026": 0,
+                  "3407": 0
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 5,
+                "total_seeds": 5,
+                "macro_f1": {
+                  "n": 5,
+                  "mean": 0.5900694283821633,
+                  "std_ddof1": 0.0031961221691212886
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 0.9759095456137638,
+                  "42": 0.9677737460537863,
+                  "123": 1.0,
+                  "2026": 1.0,
+                  "3407": 0.9848813192928386
+                }
+              }
+            },
+            "span_multiset": {
+              "all_services": {
+                "denominator": 55,
+                "violation_count": 8,
+                "violation_count_by_seed": {
+                  "13": 2,
+                  "42": 2,
+                  "123": 1,
+                  "2026": 1,
+                  "3407": 2
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 0,
+                "total_seeds": 5,
+                "macro_f1": {
+                  "n": 5,
+                  "mean": 0.15472028030498927,
+                  "std_ddof1": 0.005593948556944278
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 0.8360882142523872,
+                  "42": 0.7969832418408722,
+                  "123": 0.90965330119861,
+                  "2026": 0.830235556076409,
+                  "3407": 0.7519957885411084
+                },
+                "positive_saving_feasible_seeds": 0
+              },
+              "targets": {
+                "denominator": 50,
+                "violation_count": 8,
+                "violation_count_by_seed": {
+                  "13": 2,
+                  "42": 2,
+                  "123": 1,
+                  "2026": 1,
+                  "3407": 2
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 0,
+                "total_seeds": 5,
+                "macro_f1": {
+                  "n": 5,
+                  "mean": 0.1488864450256758,
+                  "std_ddof1": 0.005101252116169996
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 0.8360882142523872,
+                  "42": 0.7969832418408722,
+                  "123": 0.90965330119861,
+                  "2026": 0.830235556076409,
+                  "3407": 0.7519957885411084
+                }
+              }
+            }
+          },
+          "storage": {
+            "payload_bytes": {
+              "n": 5,
+              "mean": 16871628.8,
+              "std_ddof1": 570983.2631270377
+            },
+            "package_bytes": {
+              "n": 5,
+              "mean": 17110224.6,
+              "std_ddof1": 565922.1883791093
+            },
+            "payload_savings": {
+              "n": 5,
+              "mean": 0.09985795454545451,
+              "std_ddof1": 0.030463332763193754
+            },
+            "package_savings": {
+              "n": 5,
+              "mean": 0.09741765920544558,
+              "std_ddof1": 0.029852885363423187
+            }
+          },
+          "selection": {
+            "schema_passed_targets": 35,
+            "shared_targets": 8,
+            "source_gate_failed_seeds": [],
+            "no_target_admitted_seeds": [],
+            "changed_scene_count_vs_P": 5,
+            "same_decision_as_by_seed": {
+              "13": "tau_0.15",
+              "42": "tau_0.15",
+              "123": "tau_0.15",
+              "2026": "tau_0.15",
+              "3407": "tau_0.15"
+            }
+          }
+        },
+        "tau_0.30": {
+          "metrics": {
+            "entity_set": {
+              "all_services": {
+                "denominator": 55,
+                "violation_count": 0,
+                "violation_count_by_seed": {
+                  "13": 0,
+                  "42": 0,
+                  "123": 0,
+                  "2026": 0,
+                  "3407": 0
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 5,
+                "total_seeds": 5,
+                "macro_f1": {
+                  "n": 5,
+                  "mean": 0.5976171658080994,
+                  "std_ddof1": 0.0027476644970474257
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 0.9759095456137638,
+                  "42": 0.9677737460537863,
+                  "123": 0.9937259985055413,
+                  "2026": 0.9996278146516966,
+                  "3407": 0.9848813192928386
+                },
+                "positive_saving_feasible_seeds": 5
+              },
+              "targets": {
+                "denominator": 50,
+                "violation_count": 0,
+                "violation_count_by_seed": {
+                  "13": 0,
+                  "42": 0,
+                  "123": 0,
+                  "2026": 0,
+                  "3407": 0
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 5,
+                "total_seeds": 5,
+                "macro_f1": {
+                  "n": 5,
+                  "mean": 0.5900694283821633,
+                  "std_ddof1": 0.0031961221691212886
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 0.9759095456137638,
+                  "42": 0.9677737460537863,
+                  "123": 1.0,
+                  "2026": 1.0,
+                  "3407": 0.9848813192928386
+                }
+              }
+            },
+            "span_multiset": {
+              "all_services": {
+                "denominator": 55,
+                "violation_count": 8,
+                "violation_count_by_seed": {
+                  "13": 2,
+                  "42": 2,
+                  "123": 1,
+                  "2026": 1,
+                  "3407": 2
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 0,
+                "total_seeds": 5,
+                "macro_f1": {
+                  "n": 5,
+                  "mean": 0.15472028030498927,
+                  "std_ddof1": 0.005593948556944278
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 0.8360882142523872,
+                  "42": 0.7969832418408722,
+                  "123": 0.90965330119861,
+                  "2026": 0.830235556076409,
+                  "3407": 0.7519957885411084
+                },
+                "positive_saving_feasible_seeds": 0
+              },
+              "targets": {
+                "denominator": 50,
+                "violation_count": 8,
+                "violation_count_by_seed": {
+                  "13": 2,
+                  "42": 2,
+                  "123": 1,
+                  "2026": 1,
+                  "3407": 2
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 0,
+                "total_seeds": 5,
+                "macro_f1": {
+                  "n": 5,
+                  "mean": 0.1488864450256758,
+                  "std_ddof1": 0.005101252116169996
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 0.8360882142523872,
+                  "42": 0.7969832418408722,
+                  "123": 0.90965330119861,
+                  "2026": 0.830235556076409,
+                  "3407": 0.7519957885411084
+                }
+              }
+            }
+          },
+          "storage": {
+            "payload_bytes": {
+              "n": 5,
+              "mean": 16871628.8,
+              "std_ddof1": 570983.2631270377
+            },
+            "package_bytes": {
+              "n": 5,
+              "mean": 17110224.6,
+              "std_ddof1": 565922.1883791093
+            },
+            "payload_savings": {
+              "n": 5,
+              "mean": 0.09985795454545451,
+              "std_ddof1": 0.030463332763193754
+            },
+            "package_savings": {
+              "n": 5,
+              "mean": 0.09741765920544558,
+              "std_ddof1": 0.029852885363423187
+            }
+          },
+          "selection": {
+            "schema_passed_targets": 35,
+            "shared_targets": 8,
+            "source_gate_failed_seeds": [],
+            "no_target_admitted_seeds": [],
+            "changed_scene_count_vs_P": 5,
+            "same_decision_as_by_seed": {
+              "13": "tau_0.15",
+              "42": "tau_0.15",
+              "123": "tau_0.15",
+              "2026": "tau_0.15",
+              "3407": "tau_0.15"
+            }
+          }
+        },
+        "tau_0.40": {
+          "metrics": {
+            "entity_set": {
+              "all_services": {
+                "denominator": 55,
+                "violation_count": 0,
+                "violation_count_by_seed": {
+                  "13": 0,
+                  "42": 0,
+                  "123": 0,
+                  "2026": 0,
+                  "3407": 0
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 5,
+                "total_seeds": 5,
+                "macro_f1": {
+                  "n": 5,
+                  "mean": 0.5976171658080994,
+                  "std_ddof1": 0.0027476644970474257
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 0.9759095456137638,
+                  "42": 0.9677737460537863,
+                  "123": 0.9937259985055413,
+                  "2026": 0.9996278146516966,
+                  "3407": 0.9848813192928386
+                },
+                "positive_saving_feasible_seeds": 5
+              },
+              "targets": {
+                "denominator": 50,
+                "violation_count": 0,
+                "violation_count_by_seed": {
+                  "13": 0,
+                  "42": 0,
+                  "123": 0,
+                  "2026": 0,
+                  "3407": 0
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 5,
+                "total_seeds": 5,
+                "macro_f1": {
+                  "n": 5,
+                  "mean": 0.5900694283821633,
+                  "std_ddof1": 0.0031961221691212886
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 0.9759095456137638,
+                  "42": 0.9677737460537863,
+                  "123": 1.0,
+                  "2026": 1.0,
+                  "3407": 0.9848813192928386
+                }
+              }
+            },
+            "span_multiset": {
+              "all_services": {
+                "denominator": 55,
+                "violation_count": 8,
+                "violation_count_by_seed": {
+                  "13": 2,
+                  "42": 2,
+                  "123": 1,
+                  "2026": 1,
+                  "3407": 2
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 0,
+                "total_seeds": 5,
+                "macro_f1": {
+                  "n": 5,
+                  "mean": 0.15472028030498927,
+                  "std_ddof1": 0.005593948556944278
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 0.8360882142523872,
+                  "42": 0.7969832418408722,
+                  "123": 0.90965330119861,
+                  "2026": 0.830235556076409,
+                  "3407": 0.7519957885411084
+                },
+                "positive_saving_feasible_seeds": 0
+              },
+              "targets": {
+                "denominator": 50,
+                "violation_count": 8,
+                "violation_count_by_seed": {
+                  "13": 2,
+                  "42": 2,
+                  "123": 1,
+                  "2026": 1,
+                  "3407": 2
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 0,
+                "total_seeds": 5,
+                "macro_f1": {
+                  "n": 5,
+                  "mean": 0.1488864450256758,
+                  "std_ddof1": 0.005101252116169996
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 0.8360882142523872,
+                  "42": 0.7969832418408722,
+                  "123": 0.90965330119861,
+                  "2026": 0.830235556076409,
+                  "3407": 0.7519957885411084
+                }
+              }
+            }
+          },
+          "storage": {
+            "payload_bytes": {
+              "n": 5,
+              "mean": 16871628.8,
+              "std_ddof1": 570983.2631270377
+            },
+            "package_bytes": {
+              "n": 5,
+              "mean": 17110224.6,
+              "std_ddof1": 565922.1883791093
+            },
+            "payload_savings": {
+              "n": 5,
+              "mean": 0.09985795454545451,
+              "std_ddof1": 0.030463332763193754
+            },
+            "package_savings": {
+              "n": 5,
+              "mean": 0.09741765920544558,
+              "std_ddof1": 0.029852885363423187
+            }
+          },
+          "selection": {
+            "schema_passed_targets": 15,
+            "shared_targets": 8,
+            "source_gate_failed_seeds": [],
+            "no_target_admitted_seeds": [],
+            "changed_scene_count_vs_P": 5,
+            "same_decision_as_by_seed": {
+              "13": "tau_0.15",
+              "42": "tau_0.15",
+              "123": "tau_0.15",
+              "2026": "tau_0.15",
+              "3407": "tau_0.15"
+            }
+          }
+        },
+        "delta_0.00": {
+          "metrics": {
+            "entity_set": {
+              "all_services": {
+                "denominator": 55,
+                "violation_count": 3,
+                "violation_count_by_seed": {
+                  "13": 1,
+                  "42": 0,
+                  "123": 0,
+                  "2026": 1,
+                  "3407": 1
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 2,
+                "total_seeds": 5,
+                "macro_f1": {
+                  "n": 5,
+                  "mean": 0.593181896030646,
+                  "std_ddof1": 0.003542709512523227
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 0.9207134817641754,
+                  "42": 0.9556593721826081,
+                  "123": 0.9500385485522175,
+                  "2026": 0.9099865223251163,
+                  "3407": 0.8961751893277168
+                },
+                "positive_saving_feasible_seeds": 2
+              },
+              "targets": {
+                "denominator": 50,
+                "violation_count": 3,
+                "violation_count_by_seed": {
+                  "13": 1,
+                  "42": 0,
+                  "123": 0,
+                  "2026": 1,
+                  "3407": 1
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 2,
+                "total_seeds": 5,
+                "macro_f1": {
+                  "n": 5,
+                  "mean": 0.5851906316269645,
+                  "std_ddof1": 0.004173832898508959
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 0.9207134817641754,
+                  "42": 0.9556593721826081,
+                  "123": 0.9500385485522175,
+                  "2026": 0.9099865223251163,
+                  "3407": 0.8961751893277168
+                }
+              }
+            },
+            "span_multiset": {
+              "all_services": {
+                "denominator": 55,
+                "violation_count": 14,
+                "violation_count_by_seed": {
+                  "13": 3,
+                  "42": 3,
+                  "123": 2,
+                  "2026": 2,
+                  "3407": 4
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 0,
+                "total_seeds": 5,
+                "macro_f1": {
+                  "n": 5,
+                  "mean": 0.15100846586320457,
+                  "std_ddof1": 0.004750904905166747
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 0.6982057644588662,
+                  "42": 0.6712684527063968,
+                  "123": 0.7910605102255958,
+                  "2026": 0.830235556076409,
+                  "3407": 0.7175084175084175
+                },
+                "positive_saving_feasible_seeds": 0
+              },
+              "targets": {
+                "denominator": 50,
+                "violation_count": 14,
+                "violation_count_by_seed": {
+                  "13": 3,
+                  "42": 3,
+                  "123": 2,
+                  "2026": 2,
+                  "3407": 4
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 0,
+                "total_seeds": 5,
+                "macro_f1": {
+                  "n": 5,
+                  "mean": 0.1448034491397126,
+                  "std_ddof1": 0.004273649144166199
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 0.6982057644588662,
+                  "42": 0.6712684527063968,
+                  "123": 0.7910605102255958,
+                  "2026": 0.830235556076409,
+                  "3407": 0.7175084175084175
+                }
+              }
+            }
+          },
+          "storage": {
+            "payload_bytes": {
+              "n": 5,
+              "mean": 15083929.6,
+              "std_ddof1": 773133.7662350546
+            },
+            "package_bytes": {
+              "n": 5,
+              "mean": 15336119.8,
+              "std_ddof1": 766447.7374659671
+            },
+            "payload_savings": {
+              "n": 5,
+              "mean": 0.195236013986014,
+              "std_ddof1": 0.04124854914712194
+            },
+            "package_savings": {
+              "n": 5,
+              "mean": 0.19100354302119624,
+              "std_ddof1": 0.0404311087253545
+            }
+          },
+          "selection": {
+            "schema_passed_targets": 50,
+            "shared_targets": 15,
+            "source_gate_failed_seeds": [],
+            "no_target_admitted_seeds": [],
+            "changed_scene_count_vs_P": 4,
+            "same_decision_as_by_seed": {
+              "13": "delta_0.00",
+              "42": "delta_0.00",
+              "123": "tau_0.10",
+              "2026": "delta_0.00",
+              "3407": "delta_0.00"
+            }
+          }
+        },
+        "delta_0.01": {
+          "metrics": {
+            "entity_set": {
+              "all_services": {
+                "denominator": 55,
+                "violation_count": 3,
+                "violation_count_by_seed": {
+                  "13": 1,
+                  "42": 0,
+                  "123": 0,
+                  "2026": 1,
+                  "3407": 1
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 2,
+                "total_seeds": 5,
+                "macro_f1": {
+                  "n": 5,
+                  "mean": 0.5932853767061688,
+                  "std_ddof1": 0.003558643553666319
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 0.9207134817641754,
+                  "42": 0.9659194459631856,
+                  "123": 0.9500385485522175,
+                  "2026": 0.9099865223251163,
+                  "3407": 0.8961751893277168
+                },
+                "positive_saving_feasible_seeds": 2
+              },
+              "targets": {
+                "denominator": 50,
+                "violation_count": 3,
+                "violation_count_by_seed": {
+                  "13": 1,
+                  "42": 0,
+                  "123": 0,
+                  "2026": 1,
+                  "3407": 1
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 2,
+                "total_seeds": 5,
+                "macro_f1": {
+                  "n": 5,
+                  "mean": 0.5853044603700396,
+                  "std_ddof1": 0.0041944785286665755
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 0.9207134817641754,
+                  "42": 0.9659194459631856,
+                  "123": 0.9500385485522175,
+                  "2026": 0.9099865223251163,
+                  "3407": 0.8961751893277168
+                }
+              }
+            },
+            "span_multiset": {
+              "all_services": {
+                "denominator": 55,
+                "violation_count": 14,
+                "violation_count_by_seed": {
+                  "13": 3,
+                  "42": 3,
+                  "123": 2,
+                  "2026": 2,
+                  "3407": 4
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 0,
+                "total_seeds": 5,
+                "macro_f1": {
+                  "n": 5,
+                  "mean": 0.1509896457021842,
+                  "std_ddof1": 0.0047367927145888855
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 0.6982057644588662,
+                  "42": 0.6640884815306839,
+                  "123": 0.7910605102255958,
+                  "2026": 0.830235556076409,
+                  "3407": 0.7175084175084175
+                },
+                "positive_saving_feasible_seeds": 0
+              },
+              "targets": {
+                "denominator": 50,
+                "violation_count": 14,
+                "violation_count_by_seed": {
+                  "13": 3,
+                  "42": 3,
+                  "123": 2,
+                  "2026": 2,
+                  "3407": 4
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 0,
+                "total_seeds": 5,
+                "macro_f1": {
+                  "n": 5,
+                  "mean": 0.14478274696259022,
+                  "std_ddof1": 0.004265175620464228
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 0.6982057644588662,
+                  "42": 0.6640884815306839,
+                  "123": 0.7910605102255958,
+                  "2026": 0.830235556076409,
+                  "3407": 0.7175084175084175
+                }
+              }
+            }
+          },
+          "storage": {
+            "payload_bytes": {
+              "n": 5,
+              "mean": 15169126.4,
+              "std_ddof1": 829739.1184106002
+            },
+            "package_bytes": {
+              "n": 5,
+              "mean": 15421316.6,
+              "std_ddof1": 823510.8262289574
+            },
+            "payload_savings": {
+              "n": 5,
+              "mean": 0.19069055944055946,
+              "std_ddof1": 0.044268581065496686
+            },
+            "package_savings": {
+              "n": 5,
+              "mean": 0.1865093196075967,
+              "std_ddof1": 0.04344129696720468
+            }
+          },
+          "selection": {
+            "schema_passed_targets": 50,
+            "shared_targets": 15,
+            "source_gate_failed_seeds": [],
+            "no_target_admitted_seeds": [],
+            "changed_scene_count_vs_P": 3,
+            "same_decision_as_by_seed": {
+              "13": "delta_0.00",
+              "42": "tau_0.10",
+              "123": "tau_0.10",
+              "2026": "delta_0.00",
+              "3407": "delta_0.00"
+            }
+          }
+        },
+        "delta_0.02": {
+          "metrics": {
+            "entity_set": {
+              "all_services": {
+                "denominator": 55,
+                "violation_count": 2,
+                "violation_count_by_seed": {
+                  "13": 1,
+                  "42": 0,
+                  "123": 0,
+                  "2026": 1,
+                  "3407": 0
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 3,
+                "total_seeds": 5,
+                "macro_f1": {
+                  "n": 5,
+                  "mean": 0.5945301967631427,
+                  "std_ddof1": 0.0032507482936408216
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 0.9207134817641754,
+                  "42": 0.9659194459631856,
+                  "123": 0.9500385485522175,
+                  "2026": 0.9099865223251163,
+                  "3407": 0.9507986093616165
+                },
+                "positive_saving_feasible_seeds": 3
+              },
+              "targets": {
+                "denominator": 50,
+                "violation_count": 2,
+                "violation_count_by_seed": {
+                  "13": 1,
+                  "42": 0,
+                  "123": 0,
+                  "2026": 1,
+                  "3407": 0
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 3,
+                "total_seeds": 5,
+                "macro_f1": {
+                  "n": 5,
+                  "mean": 0.586673762432711,
+                  "std_ddof1": 0.0036958156633529033
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 0.9207134817641754,
+                  "42": 0.9659194459631856,
+                  "123": 0.9500385485522175,
+                  "2026": 0.9099865223251163,
+                  "3407": 0.9507986093616165
+                }
+              }
+            },
+            "span_multiset": {
+              "all_services": {
+                "denominator": 55,
+                "violation_count": 12,
+                "violation_count_by_seed": {
+                  "13": 3,
+                  "42": 3,
+                  "123": 2,
+                  "2026": 1,
+                  "3407": 3
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 0,
+                "total_seeds": 5,
+                "macro_f1": {
+                  "n": 5,
+                  "mean": 0.15258011237033547,
+                  "std_ddof1": 0.004588083998302461
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 0.7720897286993297,
+                  "42": 0.6640884815306839,
+                  "123": 0.7910605102255958,
+                  "2026": 0.830235556076409,
+                  "3407": 0.7519957885411084
+                },
+                "positive_saving_feasible_seeds": 0
+              },
+              "targets": {
+                "denominator": 50,
+                "violation_count": 12,
+                "violation_count_by_seed": {
+                  "13": 3,
+                  "42": 3,
+                  "123": 2,
+                  "2026": 1,
+                  "3407": 3
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 0,
+                "total_seeds": 5,
+                "macro_f1": {
+                  "n": 5,
+                  "mean": 0.14653226029755662,
+                  "std_ddof1": 0.004057818712666024
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 0.7720897286993297,
+                  "42": 0.6640884815306839,
+                  "123": 0.7910605102255958,
+                  "2026": 0.830235556076409,
+                  "3407": 0.7519957885411084
+                }
+              }
+            }
+          },
+          "storage": {
+            "payload_bytes": {
+              "n": 5,
+              "mean": 15679897.6,
+              "std_ddof1": 554944.0435474553
+            },
+            "package_bytes": {
+              "n": 5,
+              "mean": 15928203.4,
+              "std_ddof1": 550484.5540951171
+            },
+            "payload_savings": {
+              "n": 5,
+              "mean": 0.16343968531468533,
+              "std_ddof1": 0.02960760175517983
+            },
+            "package_savings": {
+              "n": 5,
+              "mean": 0.15977051808901532,
+              "std_ddof1": 0.029038631630871514
+            }
+          },
+          "selection": {
+            "schema_passed_targets": 50,
+            "shared_targets": 13,
+            "source_gate_failed_seeds": [],
+            "no_target_admitted_seeds": [],
+            "changed_scene_count_vs_P": 0,
+            "same_decision_as_by_seed": {
+              "13": "tau_0.10",
+              "42": "tau_0.10",
+              "123": "tau_0.10",
+              "2026": "tau_0.10",
+              "3407": "tau_0.10"
+            }
+          }
+        },
+        "delta_0.03": {
+          "metrics": {
+            "entity_set": {
+              "all_services": {
+                "denominator": 55,
+                "violation_count": 3,
+                "violation_count_by_seed": {
+                  "13": 1,
+                  "42": 0,
+                  "123": 0,
+                  "2026": 1,
+                  "3407": 1
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 2,
+                "total_seeds": 5,
+                "macro_f1": {
+                  "n": 5,
+                  "mean": 0.5958947816116389,
+                  "std_ddof1": 0.002706272310836519
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 0.9207134817641754,
+                  "42": 1.0,
+                  "123": 0.9500385485522175,
+                  "2026": 0.9467314629309533,
+                  "3407": 0.9476044371017228
+                },
+                "positive_saving_feasible_seeds": 2
+              },
+              "targets": {
+                "denominator": 50,
+                "violation_count": 3,
+                "violation_count_by_seed": {
+                  "13": 1,
+                  "42": 0,
+                  "123": 0,
+                  "2026": 1,
+                  "3407": 1
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 2,
+                "total_seeds": 5,
+                "macro_f1": {
+                  "n": 5,
+                  "mean": 0.5881748057660569,
+                  "std_ddof1": 0.0032011170571505697
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 0.9207134817641754,
+                  "42": 1.0,
+                  "123": 0.9500385485522175,
+                  "2026": 0.9467314629309533,
+                  "3407": 0.9476044371017228
+                }
+              }
+            },
+            "span_multiset": {
+              "all_services": {
+                "denominator": 55,
+                "violation_count": 9,
+                "violation_count_by_seed": {
+                  "13": 2,
+                  "42": 1,
+                  "123": 2,
+                  "2026": 1,
+                  "3407": 3
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 0,
+                "total_seeds": 5,
+                "macro_f1": {
+                  "n": 5,
+                  "mean": 0.15477721447544693,
+                  "std_ddof1": 0.007236363566327698
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 0.7720897286993297,
+                  "42": 0.8809701450568568,
+                  "123": 0.7910605102255958,
+                  "2026": 0.830235556076409,
+                  "3407": 0.7519957885411084
+                },
+                "positive_saving_feasible_seeds": 0
+              },
+              "targets": {
+                "denominator": 50,
+                "violation_count": 9,
+                "violation_count_by_seed": {
+                  "13": 2,
+                  "42": 1,
+                  "123": 2,
+                  "2026": 1,
+                  "3407": 3
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 0,
+                "total_seeds": 5,
+                "macro_f1": {
+                  "n": 5,
+                  "mean": 0.1489490726131792,
+                  "std_ddof1": 0.006496278130275621
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 0.7720897286993297,
+                  "42": 0.8809701450568568,
+                  "123": 0.7910605102255958,
+                  "2026": 0.830235556076409,
+                  "3407": 0.7519957885411084
+                }
+              }
+            }
+          },
+          "storage": {
+            "payload_bytes": {
+              "n": 5,
+              "mean": 16360857.6,
+              "std_ddof1": 773133.7662350546
+            },
+            "package_bytes": {
+              "n": 5,
+              "mean": 16603338,
+              "std_ddof1": 766446.6122969688
+            },
+            "payload_savings": {
+              "n": 5,
+              "mean": 0.12710882867132867,
+              "std_ddof1": 0.041248549147121984
+            },
+            "package_savings": {
+              "n": 5,
+              "mean": 0.12415644763169464,
+              "std_ddof1": 0.040431145237691944
+            }
+          },
+          "selection": {
+            "schema_passed_targets": 50,
+            "shared_targets": 10,
+            "source_gate_failed_seeds": [],
+            "no_target_admitted_seeds": [],
+            "changed_scene_count_vs_P": 5,
+            "same_decision_as_by_seed": {
+              "13": "delta_0.03",
+              "42": "delta_0.03",
+              "123": "tau_0.10",
+              "2026": "delta_0.03",
+              "3407": "delta_0.03"
+            }
+          }
+        },
+        "delta_0.05": {
+          "metrics": {
+            "entity_set": {
+              "all_services": {
+                "denominator": 55,
+                "violation_count": 2,
+                "violation_count_by_seed": {
+                  "13": 1,
+                  "42": 0,
+                  "123": 1,
+                  "2026": 0,
+                  "3407": 0
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 3,
+                "total_seeds": 5,
+                "macro_f1": {
+                  "n": 5,
+                  "mean": 0.5966455823451937,
+                  "std_ddof1": 0.002818815113919905
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 0.9207134817641754,
+                  "42": 1.0,
+                  "123": 0.9324623881165492,
+                  "2026": 1.0,
+                  "3407": 0.9977769544275655
+                },
+                "positive_saving_feasible_seeds": 1
+              },
+              "targets": {
+                "denominator": 50,
+                "violation_count": 2,
+                "violation_count_by_seed": {
+                  "13": 1,
+                  "42": 0,
+                  "123": 1,
+                  "2026": 0,
+                  "3407": 0
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 3,
+                "total_seeds": 5,
+                "macro_f1": {
+                  "n": 5,
+                  "mean": 0.5890253200253365,
+                  "std_ddof1": 0.0030931741914454864
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 0.9207134817641754,
+                  "42": 1.0,
+                  "123": 0.9324623881165492,
+                  "2026": 1.0,
+                  "3407": 1.0
+                }
+              }
+            },
+            "span_multiset": {
+              "all_services": {
+                "denominator": 55,
+                "violation_count": 5,
+                "violation_count_by_seed": {
+                  "13": 2,
+                  "42": 0,
+                  "123": 2,
+                  "2026": 0,
+                  "3407": 1
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 2,
+                "total_seeds": 5,
+                "macro_f1": {
+                  "n": 5,
+                  "mean": 0.15697404213862187,
+                  "std_ddof1": 0.006275185964430811
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 0.7720897286993297,
+                  "42": 1.0,
+                  "123": 0.7618540775766253,
+                  "2026": 1.0,
+                  "3407": 0.8465281574630947
+                },
+                "positive_saving_feasible_seeds": 0
+              },
+              "targets": {
+                "denominator": 50,
+                "violation_count": 5,
+                "violation_count_by_seed": {
+                  "13": 2,
+                  "42": 0,
+                  "123": 2,
+                  "2026": 0,
+                  "3407": 1
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 2,
+                "total_seeds": 5,
+                "macro_f1": {
+                  "n": 5,
+                  "mean": 0.15142725112348335,
+                  "std_ddof1": 0.005813132172132663
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 0.7720897286993297,
+                  "42": 1.0,
+                  "123": 0.7618540775766253,
+                  "2026": 1.0,
+                  "3407": 0.8465281574630947
+                }
+              }
+            }
+          },
+          "storage": {
+            "payload_bytes": {
+              "n": 5,
+              "mean": 17722572.8,
+              "std_ddof1": 1109377.5640002822
+            },
+            "package_bytes": {
+              "n": 5,
+              "mean": 17951587.4,
+              "std_ddof1": 1095768.2160271395
+            },
+            "payload_savings": {
+              "n": 5,
+              "mean": 0.05445804195804196,
+              "std_ddof1": 0.05918796587325316
+            },
+            "package_savings": {
+              "n": 5,
+              "mean": 0.05303489442514311,
+              "std_ddof1": 0.05780272948995962
+            }
+          },
+          "selection": {
+            "schema_passed_targets": 50,
+            "shared_targets": 5,
+            "source_gate_failed_seeds": [],
+            "no_target_admitted_seeds": [
+              "42",
+              "2026"
+            ],
+            "changed_scene_count_vs_P": 13,
+            "same_decision_as_by_seed": {
+              "13": "delta_0.03",
+              "42": "delta_0.05",
+              "123": "delta_0.05",
+              "2026": "delta_0.05",
+              "3407": "delta_0.05"
+            }
+          }
+        },
+        "J": {
+          "metrics": {
+            "entity_set": {
+              "all_services": {
+                "denominator": 55,
+                "violation_count": 0,
+                "violation_count_by_seed": {
+                  "13": 0,
+                  "42": 0,
+                  "123": 0,
+                  "2026": 0,
+                  "3407": 0
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 5,
+                "total_seeds": 5,
+                "macro_f1": {
+                  "n": 5,
+                  "mean": 0.5988923286784449,
+                  "std_ddof1": 0.0018665827135040624
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 1.0,
+                  "42": 1.0,
+                  "123": 1.0,
+                  "2026": 0.9996278146516966,
+                  "3407": 1.0
+                },
+                "positive_saving_feasible_seeds": 3
+              },
+              "targets": {
+                "denominator": 50,
+                "violation_count": 0,
+                "violation_count_by_seed": {
+                  "13": 0,
+                  "42": 0,
+                  "123": 0,
+                  "2026": 0,
+                  "3407": 0
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 5,
+                "total_seeds": 5,
+                "macro_f1": {
+                  "n": 5,
+                  "mean": 0.5913573330515787,
+                  "std_ddof1": 0.0019897908070134205
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 1.0,
+                  "42": 1.0,
+                  "123": 1.0,
+                  "2026": 1.0,
+                  "3407": 1.0
+                }
+              }
+            },
+            "span_multiset": {
+              "all_services": {
+                "denominator": 55,
+                "violation_count": 3,
+                "violation_count_by_seed": {
+                  "13": 1,
+                  "42": 1,
+                  "123": 0,
+                  "2026": 1,
+                  "3407": 0
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 2,
+                "total_seeds": 5,
+                "macro_f1": {
+                  "n": 5,
+                  "mean": 0.15878913223354604,
+                  "std_ddof1": 0.006736528154569436
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 0.9374132354817165,
+                  "42": 0.9127594453886202,
+                  "123": 1.0,
+                  "2026": 0.830235556076409,
+                  "3407": 1.0
+                },
+                "positive_saving_feasible_seeds": 0
+              },
+              "targets": {
+                "denominator": 50,
+                "violation_count": 3,
+                "violation_count_by_seed": {
+                  "13": 1,
+                  "42": 1,
+                  "123": 0,
+                  "2026": 1,
+                  "3407": 0
+                },
+                "undefined_count": 0,
+                "feasible_seeds": 2,
+                "total_seeds": 5,
+                "macro_f1": {
+                  "n": 5,
+                  "mean": 0.1531176302782195,
+                  "std_ddof1": 0.0068554136318840315
+                },
+                "minimum_recovery_by_seed": {
+                  "13": 0.9374132354817165,
+                  "42": 0.9127594453886202,
+                  "123": 1.0,
+                  "2026": 0.830235556076409,
+                  "3407": 1.0
+                }
+              }
+            }
+          },
+          "storage": {
+            "payload_bytes": {
+              "n": 5,
+              "mean": 18148147.2,
+              "std_ddof1": 570449.0685654592
+            },
+            "package_bytes": {
+              "n": 5,
+              "mean": 18373277.6,
+              "std_ddof1": 560497.5076124781
+            },
+            "payload_savings": {
+              "n": 5,
+              "mean": 0.03175262237762235,
+              "std_ddof1": 0.03043483219629348
+            },
+            "package_savings": {
+              "n": 5,
+              "mean": 0.030790284975069814,
+              "std_ddof1": 0.029566722300960736
+            }
+          },
+          "selection": {
+            "schema_passed_targets": 50,
+            "shared_targets": 3,
+            "source_gate_failed_seeds": [],
+            "no_target_admitted_seeds": [
+              "123",
+              "3407"
+            ],
+            "changed_scene_count_vs_P": 14,
+            "same_decision_as_by_seed": {
+              "13": "J",
+              "42": "J",
+              "123": "J",
+              "2026": "tau_0.15",
+              "3407": "J"
+            }
+          }
+        }
+      }
+    }
+  },
+  "_record_export": {
+    "source": "artifacts/review_supplement_20261202_v1/statistics/counterfactuals.json",
+    "source_sha256": "630b59baa3a55573bcef0efd68710e663aa57f18748adc5382411addc62a5732",
+    "view": "selected aggregate/statistical fields; raw inputs and bulk hash/path inventories omitted",
+    "not_a_raw_reproducibility_archive": true
+  }
+}

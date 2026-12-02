@@ -1,0 +1,19 @@
+# Observed environment: Python 3.13.9. This is not a tested minimum-version range.
+# Install the torch 2.8.0 CPU/CUDA wheel appropriate for the host first.
+# pip's default torch wheel is not a guarantee of CUDA/driver compatibility.
+# Core versions match supplement_20261201_v1/environment_spec.json.
+torch==2.8.0
+transformers==4.57.3
+peft==0.18.0
+accelerate==1.12.0
+safetensors==0.7.0
+numpy==2.2.6
+
+# Additional versions observed in the experiment environment on 2026-12-02.
+scipy==1.17.0
+pyarrow==20.0.0
+matplotlib==3.10.8
+
+# CPU regression checks and the documented lint command.
+pytest==9.0.2
+ruff==0.14.13

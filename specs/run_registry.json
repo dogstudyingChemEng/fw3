@@ -1,0 +1,2295 @@
+{
+  "status": "append_only",
+  "runs": [
+    {
+      "run_id": "stage2_independent_seed13_conll2003",
+      "method": "independent_lora",
+      "scene_order": [
+        "conll2003"
+      ],
+      "seed": 13,
+      "data_version": "data_repaired/normalized@2026-11-03",
+      "prompt_version": "promptfree-span-v1",
+      "algorithm_version": "0A.1",
+      "dependency_closure": {
+        "span_data": "1.0.0",
+        "prompt": "1.0.0",
+        "generative_core": "1.0.0",
+        "span_metrics": "1.0.0",
+        "independent_lora": "1.0.0",
+        "evaluation_audit": "1.0.0"
+      },
+      "new_or_reuse": "new",
+      "upstream_run_ids": [],
+      "output_dir": "artifacts/final_scfc_lora_experiments/stage2_independent/seed13/conll2003",
+      "mode": "independent",
+      "enters_main_table": true,
+      "status": "started"
+    },
+    {
+      "run_id": "stage2_independent_seed42_conll2003",
+      "method": "independent_lora",
+      "scene_order": [
+        "conll2003"
+      ],
+      "seed": 42,
+      "data_version": "data_repaired/normalized@2026-11-03",
+      "prompt_version": "promptfree-span-v1",
+      "algorithm_version": "0A.1",
+      "dependency_closure": {
+        "span_data": "1.0.0",
+        "prompt": "1.0.0",
+        "generative_core": "1.0.0",
+        "span_metrics": "1.0.0",
+        "independent_lora": "1.0.0",
+        "evaluation_audit": "1.0.0"
+      },
+      "new_or_reuse": "new",
+      "upstream_run_ids": [],
+      "output_dir": "artifacts/final_scfc_lora_experiments/stage2_independent/seed42/conll2003",
+      "mode": "independent",
+      "enters_main_table": true,
+      "status": "started"
+    },
+    {
+      "run_id": "stage2_independent_seed123_conll2003",
+      "method": "independent_lora",
+      "scene_order": [
+        "conll2003"
+      ],
+      "seed": 123,
+      "data_version": "data_repaired/normalized@2026-11-03",
+      "prompt_version": "promptfree-span-v1",
+      "algorithm_version": "0A.1",
+      "dependency_closure": {
+        "span_data": "1.0.0",
+        "prompt": "1.0.0",
+        "generative_core": "1.0.0",
+        "span_metrics": "1.0.0",
+        "independent_lora": "1.0.0",
+        "evaluation_audit": "1.0.0"
+      },
+      "new_or_reuse": "new",
+      "upstream_run_ids": [],
+      "output_dir": "artifacts/final_scfc_lora_experiments/stage2_independent/seed123/conll2003",
+      "mode": "independent",
+      "enters_main_table": true,
+      "status": "started"
+    },
+    {
+      "run_id": "stage2_independent_seed13_scierc",
+      "method": "independent_lora",
+      "scene_order": [
+        "scierc"
+      ],
+      "seed": 13,
+      "data_version": "data_repaired/normalized@2026-11-03",
+      "prompt_version": "promptfree-span-v1",
+      "algorithm_version": "0A.1",
+      "dependency_closure": {
+        "span_data": "1.0.0",
+        "prompt": "1.0.0",
+        "generative_core": "1.0.0",
+        "span_metrics": "1.0.0",
+        "independent_lora": "1.0.0",
+        "evaluation_audit": "1.0.0"
+      },
+      "new_or_reuse": "new",
+      "upstream_run_ids": [],
+      "output_dir": "artifacts/final_scfc_lora_experiments/stage2_independent/seed13/scierc",
+      "mode": "independent",
+      "enters_main_table": true,
+      "status": "started"
+    },
+    {
+      "run_id": "stage2_independent_seed42_scierc",
+      "method": "independent_lora",
+      "scene_order": [
+        "scierc"
+      ],
+      "seed": 42,
+      "data_version": "data_repaired/normalized@2026-11-03",
+      "prompt_version": "promptfree-span-v1",
+      "algorithm_version": "0A.1",
+      "dependency_closure": {
+        "span_data": "1.0.0",
+        "prompt": "1.0.0",
+        "generative_core": "1.0.0",
+        "span_metrics": "1.0.0",
+        "independent_lora": "1.0.0",
+        "evaluation_audit": "1.0.0"
+      },
+      "new_or_reuse": "new",
+      "upstream_run_ids": [],
+      "output_dir": "artifacts/final_scfc_lora_experiments/stage2_independent/seed42/scierc",
+      "mode": "independent",
+      "enters_main_table": true,
+      "status": "started"
+    },
+    {
+      "run_id": "stage2_independent_seed123_scierc",
+      "method": "independent_lora",
+      "scene_order": [
+        "scierc"
+      ],
+      "seed": 123,
+      "data_version": "data_repaired/normalized@2026-11-03",
+      "prompt_version": "promptfree-span-v1",
+      "algorithm_version": "0A.1",
+      "dependency_closure": {
+        "span_data": "1.0.0",
+        "prompt": "1.0.0",
+        "generative_core": "1.0.0",
+        "span_metrics": "1.0.0",
+        "independent_lora": "1.0.0",
+        "evaluation_audit": "1.0.0"
+      },
+      "new_or_reuse": "new",
+      "upstream_run_ids": [],
+      "output_dir": "artifacts/final_scfc_lora_experiments/stage2_independent/seed123/scierc",
+      "mode": "independent",
+      "enters_main_table": true,
+      "status": "started"
+    },
+    {
+      "run_id": "stage2_independent_seed13_wnut17",
+      "method": "independent_lora",
+      "scene_order": [
+        "wnut17"
+      ],
+      "seed": 13,
+      "data_version": "data_repaired/normalized@2026-11-03",
+      "prompt_version": "promptfree-span-v1",
+      "algorithm_version": "0A.1",
+      "dependency_closure": {
+        "span_data": "1.0.0",
+        "prompt": "1.0.0",
+        "generative_core": "1.0.0",
+        "span_metrics": "1.0.0",
+        "independent_lora": "1.0.0",
+        "evaluation_audit": "1.0.0"
+      },
+      "new_or_reuse": "new",
+      "upstream_run_ids": [],
+      "output_dir": "artifacts/final_scfc_lora_experiments/stage2_independent/seed13/wnut17",
+      "mode": "independent",
+      "enters_main_table": true,
+      "status": "started"
+    },
+    {
+      "run_id": "stage2_independent_seed42_wnut17",
+      "method": "independent_lora",
+      "scene_order": [
+        "wnut17"
+      ],
+      "seed": 42,
+      "data_version": "data_repaired/normalized@2026-11-03",
+      "prompt_version": "promptfree-span-v1",
+      "algorithm_version": "0A.1",
+      "dependency_closure": {
+        "span_data": "1.0.0",
+        "prompt": "1.0.0",
+        "generative_core": "1.0.0",
+        "span_metrics": "1.0.0",
+        "independent_lora": "1.0.0",
+        "evaluation_audit": "1.0.0"
+      },
+      "new_or_reuse": "new",
+      "upstream_run_ids": [],
+      "output_dir": "artifacts/final_scfc_lora_experiments/stage2_independent/seed42/wnut17",
+      "mode": "independent",
+      "enters_main_table": true,
+      "status": "started"
+    },
+    {
+      "run_id": "stage2_independent_seed123_wnut17",
+      "method": "independent_lora",
+      "scene_order": [
+        "wnut17"
+      ],
+      "seed": 123,
+      "data_version": "data_repaired/normalized@2026-11-03",
+      "prompt_version": "promptfree-span-v1",
+      "algorithm_version": "0A.1",
+      "dependency_closure": {
+        "span_data": "1.0.0",
+        "prompt": "1.0.0",
+        "generative_core": "1.0.0",
+        "span_metrics": "1.0.0",
+        "independent_lora": "1.0.0",
+        "evaluation_audit": "1.0.0"
+      },
+      "new_or_reuse": "new",
+      "upstream_run_ids": [],
+      "output_dir": "artifacts/final_scfc_lora_experiments/stage2_independent/seed123/wnut17",
+      "mode": "independent",
+      "enters_main_table": true,
+      "status": "started"
+    },
+    {
+      "run_id": "stage2_independent_seed13_fewnerd",
+      "method": "independent_lora",
+      "scene_order": [
+        "fewnerd"
+      ],
+      "seed": 13,
+      "data_version": "data_repaired/normalized@2026-11-03",
+      "prompt_version": "promptfree-span-v1",
+      "algorithm_version": "0A.1",
+      "dependency_closure": {
+        "span_data": "1.0.0",
+        "prompt": "1.0.0",
+        "generative_core": "1.0.0",
+        "span_metrics": "1.0.0",
+        "independent_lora": "1.0.0",
+        "evaluation_audit": "1.0.0"
+      },
+      "new_or_reuse": "new",
+      "upstream_run_ids": [],
+      "output_dir": "artifacts/final_scfc_lora_experiments/stage2_independent/seed13/fewnerd",
+      "mode": "independent",
+      "enters_main_table": true,
+      "status": "started"
+    },
+    {
+      "run_id": "stage3_d003_static_seed13",
+      "method": "d003_static",
+      "scene_order": [
+        "conll2003",
+        "scierc",
+        "wnut17",
+        "fewnerd"
+      ],
+      "seed": 13,
+      "data_version": "data_repaired/normalized@2026-11-03",
+      "prompt_version": "promptfree-span-v1",
+      "algorithm_version": "0A.1",
+      "dependency_closure": {
+        "span_data": "1.0.0",
+        "prompt": "1.0.0",
+        "generative_core": "1.0.0",
+        "span_metrics": "1.0.0",
+        "independent_lora": "1.0.0",
+        "scene_router": "1.0.0",
+        "shared_baseline": "1.0.1",
+        "lora_composition": "1.0.1",
+        "composed_training": "1.0.1",
+        "evaluation_engine": "1.0.1",
+        "evaluation_audit": "1.0.0"
+      },
+      "new_or_reuse": "new",
+      "upstream_run_ids": [
+        "stage2_independent_seed13_conll2003",
+        "stage2_independent_seed13_scierc",
+        "stage2_independent_seed13_wnut17",
+        "stage2_independent_seed13_fewnerd"
+      ],
+      "output_dir": "artifacts/final_scfc_lora_experiments/stage3_static/seed13/d003_static",
+      "mode": "static_joint",
+      "enters_main_table": true,
+      "status": "started"
+    },
+    {
+      "run_id": "stage2_independent_seed42_fewnerd",
+      "method": "independent_lora",
+      "scene_order": [
+        "fewnerd"
+      ],
+      "seed": 42,
+      "data_version": "data_repaired/normalized@2026-11-03",
+      "prompt_version": "promptfree-span-v1",
+      "algorithm_version": "0A.1",
+      "dependency_closure": {
+        "span_data": "1.0.0",
+        "prompt": "1.0.0",
+        "generative_core": "1.0.0",
+        "span_metrics": "1.0.0",
+        "independent_lora": "1.0.0",
+        "evaluation_audit": "1.0.0"
+      },
+      "new_or_reuse": "new",
+      "upstream_run_ids": [],
+      "output_dir": "artifacts/final_scfc_lora_experiments/stage2_independent/seed42/fewnerd",
+      "mode": "independent",
+      "enters_main_table": true,
+      "status": "started"
+    },
+    {
+      "run_id": "stage3_sequential_static_seed13",
+      "method": "sequential_static",
+      "scene_order": [
+        "conll2003",
+        "scierc",
+        "wnut17",
+        "fewnerd"
+      ],
+      "seed": 13,
+      "data_version": "data_repaired/normalized@2026-11-03",
+      "prompt_version": "promptfree-span-v1",
+      "algorithm_version": "0A.1",
+      "dependency_closure": {
+        "span_data": "1.0.0",
+        "prompt": "1.0.0",
+        "generative_core": "1.0.0",
+        "span_metrics": "1.0.0",
+        "independent_lora": "1.0.0",
+        "scene_router": "1.0.0",
+        "shared_baseline": "1.0.1",
+        "lora_composition": "1.0.1",
+        "composed_training": "1.0.1",
+        "evaluation_engine": "1.0.1",
+        "evaluation_audit": "1.0.0"
+      },
+      "new_or_reuse": "new",
+      "upstream_run_ids": [
+        "stage2_independent_seed13_conll2003",
+        "stage2_independent_seed13_scierc",
+        "stage2_independent_seed13_wnut17",
+        "stage2_independent_seed13_fewnerd"
+      ],
+      "output_dir": "artifacts/final_scfc_lora_experiments/stage3_static/seed13/sequential_static",
+      "mode": "static_joint",
+      "enters_main_table": true,
+      "status": "started"
+    },
+    {
+      "run_id": "stage3_kmerge_static_seed13",
+      "method": "kmerge_static",
+      "scene_order": [
+        "conll2003",
+        "scierc",
+        "wnut17",
+        "fewnerd"
+      ],
+      "seed": 13,
+      "data_version": "data_repaired/normalized@2026-11-03",
+      "prompt_version": "promptfree-span-v1",
+      "algorithm_version": "0A.1",
+      "dependency_closure": {
+        "span_data": "1.0.0",
+        "prompt": "1.0.0",
+        "generative_core": "1.0.0",
+        "span_metrics": "1.0.0",
+        "independent_lora": "1.0.0",
+        "scene_router": "1.0.0",
+        "shared_baseline": "1.0.1",
+        "lora_composition": "1.0.1",
+        "composed_training": "1.0.1",
+        "evaluation_engine": "1.0.1",
+        "evaluation_audit": "1.0.0"
+      },
+      "new_or_reuse": "reuses_stage2_adapters",
+      "upstream_run_ids": [
+        "stage2_independent_seed13_conll2003",
+        "stage2_independent_seed13_scierc",
+        "stage2_independent_seed13_wnut17",
+        "stage2_independent_seed13_fewnerd"
+      ],
+      "output_dir": "artifacts/final_scfc_lora_experiments/stage3_static/seed13/kmerge_static",
+      "mode": "static_offline",
+      "enters_main_table": true,
+      "status": "started"
+    },
+    {
+      "run_id": "stage5_residual_ablation_seed13",
+      "method": "scfc_residual_ablation",
+      "scene_order": [
+        "conll2003",
+        "scierc",
+        "wnut17",
+        "fewnerd"
+      ],
+      "seed": 13,
+      "data_version": "data_repaired/normalized@2026-11-03",
+      "prompt_version": "promptfree-span-v1",
+      "algorithm_version": "0A.1",
+      "dependency_closure": {
+        "span_data": "1.0.0",
+        "prompt": "1.0.0",
+        "generative_core": "1.0.0",
+        "span_metrics": "1.0.0",
+        "independent_lora": "1.0.0",
+        "lora_composition": "1.0.1",
+        "function_signature": "1.0.1",
+        "scfc_projection": "1.0.1",
+        "scfc_residual": "1.0.1",
+        "evaluation_engine": "1.0.1",
+        "evaluation_audit": "1.0.0"
+      },
+      "new_or_reuse": "reuses_stage2_adapters",
+      "upstream_run_ids": [
+        "stage2_independent_seed13_conll2003",
+        "stage2_independent_seed13_scierc",
+        "stage2_independent_seed13_wnut17",
+        "stage2_independent_seed13_fewnerd"
+      ],
+      "output_dir": "artifacts/final_scfc_lora_experiments/stage5_residual_ablation/seed13",
+      "mode": "scene_flow_analysis",
+      "enters_main_table": true,
+      "status": "started"
+    },
+    {
+      "run_id": "stage2_independent_seed123_fewnerd",
+      "method": "independent_lora",
+      "scene_order": [
+        "fewnerd"
+      ],
+      "seed": 123,
+      "data_version": "data_repaired/normalized@2026-11-03",
+      "prompt_version": "promptfree-span-v1",
+      "algorithm_version": "0A.1",
+      "dependency_closure": {
+        "span_data": "1.0.0",
+        "prompt": "1.0.0",
+        "generative_core": "1.0.0",
+        "span_metrics": "1.0.0",
+        "independent_lora": "1.0.0",
+        "evaluation_audit": "1.0.0"
+      },
+      "new_or_reuse": "new",
+      "upstream_run_ids": [],
+      "output_dir": "artifacts/final_scfc_lora_experiments/stage2_independent/seed123/fewnerd",
+      "mode": "independent",
+      "enters_main_table": true,
+      "status": "started"
+    },
+    {
+      "run_id": "stage3_share_static_seed13",
+      "method": "share_static",
+      "scene_order": [
+        "conll2003",
+        "scierc",
+        "wnut17",
+        "fewnerd"
+      ],
+      "seed": 13,
+      "data_version": "data_repaired/normalized@2026-11-03",
+      "prompt_version": "promptfree-span-v1",
+      "algorithm_version": "0A.1",
+      "dependency_closure": {
+        "span_data": "1.0.0",
+        "prompt": "1.0.0",
+        "generative_core": "1.0.0",
+        "span_metrics": "1.0.0",
+        "independent_lora": "1.0.0",
+        "scene_router": "1.0.0",
+        "shared_baseline": "1.0.1",
+        "lora_composition": "1.0.1",
+        "composed_training": "1.0.1",
+        "evaluation_engine": "1.0.1",
+        "evaluation_audit": "1.0.0"
+      },
+      "new_or_reuse": "reuses_stage2_adapters",
+      "upstream_run_ids": [
+        "stage2_independent_seed13_conll2003",
+        "stage2_independent_seed13_scierc",
+        "stage2_independent_seed13_wnut17",
+        "stage2_independent_seed13_fewnerd"
+      ],
+      "output_dir": "artifacts/final_scfc_lora_experiments/stage3_static/seed13/share_static",
+      "mode": "static_offline",
+      "enters_main_table": true,
+      "status": "started"
+    },
+    {
+      "run_id": "stage3_d002_static_seed13",
+      "method": "d002_static",
+      "scene_order": [
+        "conll2003",
+        "scierc",
+        "wnut17",
+        "fewnerd"
+      ],
+      "seed": 13,
+      "data_version": "data_repaired/normalized@2026-11-03",
+      "prompt_version": "promptfree-span-v1",
+      "algorithm_version": "0A.1",
+      "dependency_closure": {
+        "span_data": "1.0.0",
+        "prompt": "1.0.0",
+        "generative_core": "1.0.0",
+        "span_metrics": "1.0.0",
+        "independent_lora": "1.0.0",
+        "scene_router": "1.0.0",
+        "shared_baseline": "1.0.1",
+        "lora_composition": "1.0.1",
+        "composed_training": "1.0.1",
+        "evaluation_engine": "1.0.1",
+        "evaluation_audit": "1.0.0"
+      },
+      "new_or_reuse": "new",
+      "upstream_run_ids": [
+        "stage2_independent_seed13_conll2003",
+        "stage2_independent_seed13_scierc",
+        "stage2_independent_seed13_wnut17",
+        "stage2_independent_seed13_fewnerd"
+      ],
+      "output_dir": "artifacts/final_scfc_lora_experiments/stage3_static/seed13/d002_static",
+      "mode": "static_joint",
+      "enters_main_table": true,
+      "status": "started"
+    },
+    {
+      "run_id": "stage4_compatibility_seed13",
+      "method": "compatibility_signal_analysis",
+      "scene_order": [
+        "conll2003",
+        "scierc",
+        "wnut17",
+        "fewnerd"
+      ],
+      "seed": 13,
+      "data_version": "data_repaired/normalized@2026-11-03",
+      "prompt_version": "promptfree-span-v1",
+      "algorithm_version": "0A.1",
+      "dependency_closure": {
+        "span_data": "1.0.0",
+        "prompt": "1.0.0",
+        "generative_core": "1.0.0",
+        "span_metrics": "1.0.0",
+        "independent_lora": "1.0.0",
+        "scene_router": "1.0.0",
+        "lora_composition": "1.0.1",
+        "function_signature": "1.0.1",
+        "scfc_projection": "1.0.1",
+        "evaluation_engine": "1.0.1",
+        "evaluation_audit": "1.0.0"
+      },
+      "new_or_reuse": "reuses_stage2_adapters",
+      "upstream_run_ids": [
+        "stage2_independent_seed13_conll2003",
+        "stage2_independent_seed13_scierc",
+        "stage2_independent_seed13_wnut17",
+        "stage2_independent_seed13_fewnerd"
+      ],
+      "output_dir": "artifacts/final_scfc_lora_experiments/stage4_compatibility/seed13",
+      "mode": "analysis",
+      "enters_main_table": false,
+      "status": "started"
+    },
+    {
+      "run_id": "stage7_share_stream_orderB_seed13",
+      "method": "share_stream",
+      "scene_order": [
+        "fewnerd",
+        "wnut17",
+        "scierc",
+        "conll2003"
+      ],
+      "seed": 13,
+      "data_version": "data_repaired/normalized@2026-11-03",
+      "prompt_version": "promptfree-span-v1",
+      "algorithm_version": "0A.1",
+      "dependency_closure": {
+        "span_data": "1.0.0",
+        "prompt": "1.0.0",
+        "generative_core": "1.0.0",
+        "span_metrics": "1.0.0",
+        "independent_lora": "1.0.0",
+        "scene_router": "1.0.0",
+        "lora_composition": "1.0.1",
+        "evaluation_engine": "1.0.1",
+        "evaluation_audit": "1.0.0",
+        "shared_baseline": "1.0.1"
+      },
+      "new_or_reuse": "new",
+      "upstream_run_ids": [
+        "stage2_independent_seed13_fewnerd",
+        "stage2_independent_seed13_wnut17",
+        "stage2_independent_seed13_scierc",
+        "stage2_independent_seed13_conll2003"
+      ],
+      "output_dir": "artifacts/final_scfc_lora_experiments/stage7_scene_flow/share_stream/orderB/seed13",
+      "mode": "scene_flow",
+      "enters_main_table": true,
+      "status": "started"
+    },
+    {
+      "run_id": "stage7_kmerge_stream_orderB_seed13",
+      "method": "kmerge_stream",
+      "scene_order": [
+        "fewnerd",
+        "wnut17",
+        "scierc",
+        "conll2003"
+      ],
+      "seed": 13,
+      "data_version": "data_repaired/normalized@2026-11-03",
+      "prompt_version": "promptfree-span-v1",
+      "algorithm_version": "0A.1",
+      "dependency_closure": {
+        "span_data": "1.0.0",
+        "prompt": "1.0.0",
+        "generative_core": "1.0.0",
+        "span_metrics": "1.0.0",
+        "independent_lora": "1.0.0",
+        "scene_router": "1.0.0",
+        "lora_composition": "1.0.1",
+        "evaluation_engine": "1.0.1",
+        "evaluation_audit": "1.0.0",
+        "shared_baseline": "1.0.1"
+      },
+      "new_or_reuse": "new",
+      "upstream_run_ids": [
+        "stage2_independent_seed13_fewnerd",
+        "stage2_independent_seed13_wnut17",
+        "stage2_independent_seed13_scierc",
+        "stage2_independent_seed13_conll2003"
+      ],
+      "output_dir": "artifacts/final_scfc_lora_experiments/stage7_scene_flow/kmerge_stream/orderB/seed13",
+      "mode": "scene_flow",
+      "enters_main_table": true,
+      "status": "started"
+    },
+    {
+      "run_id": "stage7_share_stream_orderA_seed13",
+      "method": "share_stream",
+      "scene_order": [
+        "conll2003",
+        "scierc",
+        "wnut17",
+        "fewnerd"
+      ],
+      "seed": 13,
+      "data_version": "data_repaired/normalized@2026-11-03",
+      "prompt_version": "promptfree-span-v1",
+      "algorithm_version": "0A.1",
+      "dependency_closure": {
+        "span_data": "1.0.0",
+        "prompt": "1.0.0",
+        "generative_core": "1.0.0",
+        "span_metrics": "1.0.0",
+        "independent_lora": "1.0.0",
+        "scene_router": "1.0.0",
+        "lora_composition": "1.0.1",
+        "evaluation_engine": "1.0.1",
+        "evaluation_audit": "1.0.0",
+        "shared_baseline": "1.0.1"
+      },
+      "new_or_reuse": "new",
+      "upstream_run_ids": [
+        "stage2_independent_seed13_conll2003",
+        "stage2_independent_seed13_scierc",
+        "stage2_independent_seed13_wnut17",
+        "stage2_independent_seed13_fewnerd"
+      ],
+      "output_dir": "artifacts/final_scfc_lora_experiments/stage7_scene_flow/share_stream/orderA/seed13",
+      "mode": "scene_flow",
+      "enters_main_table": true,
+      "status": "started"
+    },
+    {
+      "run_id": "stage7_independent_orderA_seed13",
+      "method": "independent",
+      "scene_order": [
+        "conll2003",
+        "scierc",
+        "wnut17",
+        "fewnerd"
+      ],
+      "seed": 13,
+      "data_version": "data_repaired/normalized@2026-11-03",
+      "prompt_version": "promptfree-span-v1",
+      "algorithm_version": "0A.1",
+      "dependency_closure": {
+        "span_data": "1.0.0",
+        "prompt": "1.0.0",
+        "generative_core": "1.0.0",
+        "span_metrics": "1.0.0",
+        "independent_lora": "1.0.0",
+        "scene_router": "1.0.0",
+        "lora_composition": "1.0.1",
+        "evaluation_engine": "1.0.1",
+        "evaluation_audit": "1.0.0"
+      },
+      "new_or_reuse": "reuse_adapter_new_evaluation",
+      "upstream_run_ids": [
+        "stage2_independent_seed13_conll2003",
+        "stage2_independent_seed13_scierc",
+        "stage2_independent_seed13_wnut17",
+        "stage2_independent_seed13_fewnerd"
+      ],
+      "output_dir": "artifacts/final_scfc_lora_experiments/stage7_scene_flow/independent/orderA/seed13",
+      "mode": "scene_flow",
+      "enters_main_table": true,
+      "status": "started"
+    },
+    {
+      "run_id": "stage7_independent_orderB_seed13",
+      "method": "independent",
+      "scene_order": [
+        "fewnerd",
+        "wnut17",
+        "scierc",
+        "conll2003"
+      ],
+      "seed": 13,
+      "data_version": "data_repaired/normalized@2026-11-03",
+      "prompt_version": "promptfree-span-v1",
+      "algorithm_version": "0A.1",
+      "dependency_closure": {
+        "span_data": "1.0.0",
+        "prompt": "1.0.0",
+        "generative_core": "1.0.0",
+        "span_metrics": "1.0.0",
+        "independent_lora": "1.0.0",
+        "scene_router": "1.0.0",
+        "lora_composition": "1.0.1",
+        "evaluation_engine": "1.0.1",
+        "evaluation_audit": "1.0.0"
+      },
+      "new_or_reuse": "reuse_adapter_new_evaluation",
+      "upstream_run_ids": [
+        "stage2_independent_seed13_fewnerd",
+        "stage2_independent_seed13_wnut17",
+        "stage2_independent_seed13_scierc",
+        "stage2_independent_seed13_conll2003"
+      ],
+      "output_dir": "artifacts/final_scfc_lora_experiments/stage7_scene_flow/independent/orderB/seed13",
+      "mode": "scene_flow",
+      "enters_main_table": true,
+      "status": "started"
+    },
+    {
+      "run_id": "stage7_kmerge_stream_orderA_seed13",
+      "method": "kmerge_stream",
+      "scene_order": [
+        "conll2003",
+        "scierc",
+        "wnut17",
+        "fewnerd"
+      ],
+      "seed": 13,
+      "data_version": "data_repaired/normalized@2026-11-03",
+      "prompt_version": "promptfree-span-v1",
+      "algorithm_version": "0A.1",
+      "dependency_closure": {
+        "span_data": "1.0.0",
+        "prompt": "1.0.0",
+        "generative_core": "1.0.0",
+        "span_metrics": "1.0.0",
+        "independent_lora": "1.0.0",
+        "scene_router": "1.0.0",
+        "lora_composition": "1.0.1",
+        "evaluation_engine": "1.0.1",
+        "evaluation_audit": "1.0.0",
+        "shared_baseline": "1.0.1"
+      },
+      "new_or_reuse": "new",
+      "upstream_run_ids": [
+        "stage2_independent_seed13_conll2003",
+        "stage2_independent_seed13_scierc",
+        "stage2_independent_seed13_wnut17",
+        "stage2_independent_seed13_fewnerd"
+      ],
+      "output_dir": "artifacts/final_scfc_lora_experiments/stage7_scene_flow/kmerge_stream/orderA/seed13",
+      "mode": "scene_flow",
+      "enters_main_table": true,
+      "status": "started"
+    },
+    {
+      "run_id": "stage7_sequential_stream_orderA_seed13",
+      "method": "sequential_stream",
+      "scene_order": [
+        "conll2003",
+        "scierc",
+        "wnut17",
+        "fewnerd"
+      ],
+      "seed": 13,
+      "data_version": "data_repaired/normalized@2026-11-03",
+      "prompt_version": "promptfree-span-v1",
+      "algorithm_version": "0A.1",
+      "dependency_closure": {
+        "span_data": "1.0.0",
+        "prompt": "1.0.0",
+        "generative_core": "1.0.0",
+        "span_metrics": "1.0.0",
+        "independent_lora": "1.0.0",
+        "scene_router": "1.0.0",
+        "lora_composition": "1.0.1",
+        "evaluation_engine": "1.0.1",
+        "evaluation_audit": "1.0.0",
+        "shared_baseline": "1.0.1",
+        "composed_training": "1.0.1"
+      },
+      "new_or_reuse": "new",
+      "upstream_run_ids": [
+        "stage2_independent_seed13_conll2003",
+        "stage2_independent_seed13_scierc",
+        "stage2_independent_seed13_wnut17",
+        "stage2_independent_seed13_fewnerd"
+      ],
+      "output_dir": "artifacts/final_scfc_lora_experiments/stage7_scene_flow/sequential_stream/orderA/seed13",
+      "mode": "scene_flow",
+      "enters_main_table": true,
+      "status": "started"
+    },
+    {
+      "run_id": "stage7_d002_stream_orderA_seed13",
+      "method": "d002_stream",
+      "scene_order": [
+        "conll2003",
+        "scierc",
+        "wnut17",
+        "fewnerd"
+      ],
+      "seed": 13,
+      "data_version": "data_repaired/normalized@2026-11-03",
+      "prompt_version": "promptfree-span-v1",
+      "algorithm_version": "0A.1",
+      "dependency_closure": {
+        "span_data": "1.0.0",
+        "prompt": "1.0.0",
+        "generative_core": "1.0.0",
+        "span_metrics": "1.0.0",
+        "independent_lora": "1.0.0",
+        "scene_router": "1.0.0",
+        "lora_composition": "1.0.1",
+        "evaluation_engine": "1.0.1",
+        "evaluation_audit": "1.0.0",
+        "shared_baseline": "1.0.1",
+        "composed_training": "1.0.1"
+      },
+      "new_or_reuse": "new",
+      "upstream_run_ids": [
+        "stage2_independent_seed13_conll2003",
+        "stage2_independent_seed13_scierc",
+        "stage2_independent_seed13_wnut17",
+        "stage2_independent_seed13_fewnerd"
+      ],
+      "output_dir": "artifacts/final_scfc_lora_experiments/stage7_scene_flow/d002_stream/orderA/seed13",
+      "mode": "scene_flow",
+      "enters_main_table": true,
+      "status": "started"
+    },
+    {
+      "run_id": "stage7_sequential_stream_orderB_seed13",
+      "method": "sequential_stream",
+      "scene_order": [
+        "fewnerd",
+        "wnut17",
+        "scierc",
+        "conll2003"
+      ],
+      "seed": 13,
+      "data_version": "data_repaired/normalized@2026-11-03",
+      "prompt_version": "promptfree-span-v1",
+      "algorithm_version": "0A.1",
+      "dependency_closure": {
+        "span_data": "1.0.0",
+        "prompt": "1.0.0",
+        "generative_core": "1.0.0",
+        "span_metrics": "1.0.0",
+        "independent_lora": "1.0.0",
+        "scene_router": "1.0.0",
+        "lora_composition": "1.0.1",
+        "evaluation_engine": "1.0.1",
+        "evaluation_audit": "1.0.0",
+        "shared_baseline": "1.0.1",
+        "composed_training": "1.0.1"
+      },
+      "new_or_reuse": "new",
+      "upstream_run_ids": [
+        "stage2_independent_seed13_fewnerd",
+        "stage2_independent_seed13_wnut17",
+        "stage2_independent_seed13_scierc",
+        "stage2_independent_seed13_conll2003"
+      ],
+      "output_dir": "artifacts/final_scfc_lora_experiments/stage7_scene_flow/sequential_stream/orderB/seed13",
+      "mode": "scene_flow",
+      "enters_main_table": true,
+      "status": "started"
+    },
+    {
+      "run_id": "stage7_d003_stream_orderA_seed13",
+      "method": "d003_stream",
+      "scene_order": [
+        "conll2003",
+        "scierc",
+        "wnut17",
+        "fewnerd"
+      ],
+      "seed": 13,
+      "data_version": "data_repaired/normalized@2026-11-03",
+      "prompt_version": "promptfree-span-v1",
+      "algorithm_version": "0A.1",
+      "dependency_closure": {
+        "span_data": "1.0.0",
+        "prompt": "1.0.0",
+        "generative_core": "1.0.0",
+        "span_metrics": "1.0.0",
+        "independent_lora": "1.0.0",
+        "scene_router": "1.0.0",
+        "lora_composition": "1.0.1",
+        "evaluation_engine": "1.0.1",
+        "evaluation_audit": "1.0.0",
+        "shared_baseline": "1.0.1",
+        "composed_training": "1.0.1"
+      },
+      "new_or_reuse": "new",
+      "upstream_run_ids": [
+        "stage2_independent_seed13_conll2003",
+        "stage2_independent_seed13_scierc",
+        "stage2_independent_seed13_wnut17",
+        "stage2_independent_seed13_fewnerd"
+      ],
+      "output_dir": "artifacts/final_scfc_lora_experiments/stage7_scene_flow/d003_stream/orderA/seed13",
+      "mode": "scene_flow",
+      "enters_main_table": true,
+      "status": "started"
+    },
+    {
+      "run_id": "stage7_scfc_coefficient_only_orderB_seed13",
+      "method": "scfc_coefficient_only",
+      "scene_order": [
+        "fewnerd",
+        "wnut17",
+        "scierc",
+        "conll2003"
+      ],
+      "seed": 13,
+      "data_version": "data_repaired/normalized@2026-11-03",
+      "prompt_version": "promptfree-span-v1",
+      "algorithm_version": "0A.1",
+      "dependency_closure": {
+        "span_data": "1.0.0",
+        "prompt": "1.0.0",
+        "generative_core": "1.0.0",
+        "span_metrics": "1.0.0",
+        "independent_lora": "1.0.0",
+        "scene_router": "1.0.0",
+        "lora_composition": "1.0.1",
+        "evaluation_engine": "1.0.1",
+        "evaluation_audit": "1.0.0",
+        "function_signature": "1.0.1",
+        "scfc_projection": "1.0.1",
+        "scfc_residual": "1.0.1"
+      },
+      "new_or_reuse": "new",
+      "upstream_run_ids": [
+        "stage2_independent_seed13_fewnerd",
+        "stage2_independent_seed13_wnut17",
+        "stage2_independent_seed13_scierc",
+        "stage2_independent_seed13_conll2003"
+      ],
+      "output_dir": "artifacts/final_scfc_lora_experiments/stage7_scene_flow/scfc_coefficient_only/orderB/seed13",
+      "mode": "scene_flow",
+      "enters_main_table": true,
+      "status": "started"
+    },
+    {
+      "run_id": "stage7_scfc_adaptive_orderB_seed13",
+      "method": "scfc_adaptive",
+      "scene_order": [
+        "fewnerd",
+        "wnut17",
+        "scierc",
+        "conll2003"
+      ],
+      "seed": 13,
+      "data_version": "data_repaired/normalized@2026-11-03",
+      "prompt_version": "promptfree-span-v1",
+      "algorithm_version": "0A.1",
+      "dependency_closure": {
+        "span_data": "1.0.0",
+        "prompt": "1.0.0",
+        "generative_core": "1.0.0",
+        "span_metrics": "1.0.0",
+        "independent_lora": "1.0.0",
+        "scene_router": "1.0.0",
+        "lora_composition": "1.0.1",
+        "evaluation_engine": "1.0.1",
+        "evaluation_audit": "1.0.0",
+        "function_signature": "1.0.1",
+        "scfc_projection": "1.0.1",
+        "scfc_residual": "1.0.1"
+      },
+      "new_or_reuse": "new",
+      "upstream_run_ids": [
+        "stage2_independent_seed13_fewnerd",
+        "stage2_independent_seed13_wnut17",
+        "stage2_independent_seed13_scierc",
+        "stage2_independent_seed13_conll2003"
+      ],
+      "output_dir": "artifacts/final_scfc_lora_experiments/stage7_scene_flow/scfc_adaptive/orderB/seed13",
+      "mode": "scene_flow",
+      "enters_main_table": true,
+      "status": "started"
+    },
+    {
+      "run_id": "stage7_scfc_fixed_rank_orderB_seed13",
+      "method": "scfc_fixed_rank",
+      "scene_order": [
+        "fewnerd",
+        "wnut17",
+        "scierc",
+        "conll2003"
+      ],
+      "seed": 13,
+      "data_version": "data_repaired/normalized@2026-11-03",
+      "prompt_version": "promptfree-span-v1",
+      "algorithm_version": "0A.1",
+      "dependency_closure": {
+        "span_data": "1.0.0",
+        "prompt": "1.0.0",
+        "generative_core": "1.0.0",
+        "span_metrics": "1.0.0",
+        "independent_lora": "1.0.0",
+        "scene_router": "1.0.0",
+        "lora_composition": "1.0.1",
+        "evaluation_engine": "1.0.1",
+        "evaluation_audit": "1.0.0",
+        "function_signature": "1.0.1",
+        "scfc_projection": "1.0.1",
+        "scfc_residual": "1.0.1"
+      },
+      "new_or_reuse": "new",
+      "upstream_run_ids": [
+        "stage2_independent_seed13_fewnerd",
+        "stage2_independent_seed13_wnut17",
+        "stage2_independent_seed13_scierc",
+        "stage2_independent_seed13_conll2003"
+      ],
+      "output_dir": "artifacts/final_scfc_lora_experiments/stage7_scene_flow/scfc_fixed_rank/orderB/seed13",
+      "mode": "scene_flow",
+      "enters_main_table": true,
+      "status": "started"
+    },
+    {
+      "run_id": "stage4_reference_seed13_conll2003",
+      "method": "independent_reference_evaluation",
+      "scene_order": [
+        "conll2003"
+      ],
+      "seed": 13,
+      "data_version": "data_repaired/normalized@2026-11-03",
+      "prompt_version": "promptfree-span-v1",
+      "algorithm_version": "0A.1",
+      "dependency_closure": {
+        "span_data": "1.0.0",
+        "prompt": "1.0.0",
+        "generative_core": "1.0.0",
+        "span_metrics": "1.0.0",
+        "independent_lora": "1.0.0",
+        "scene_router": "1.0.0",
+        "lora_composition": "1.0.1",
+        "function_signature": "1.0.1",
+        "scfc_projection": "1.0.1",
+        "evaluation_engine": "1.0.1",
+        "evaluation_audit": "1.0.0"
+      },
+      "new_or_reuse": "reuse_adapter_new_evaluation",
+      "upstream_run_ids": [
+        "stage2_independent_seed13_conll2003"
+      ],
+      "output_dir": "artifacts/final_scfc_lora_experiments/stage4_compatibility/seed13/references/conll2003.jsonl",
+      "mode": "evaluation_only",
+      "enters_main_table": false,
+      "status": "completed"
+    },
+    {
+      "run_id": "stage4_reference_seed13_scierc",
+      "method": "independent_reference_evaluation",
+      "scene_order": [
+        "scierc"
+      ],
+      "seed": 13,
+      "data_version": "data_repaired/normalized@2026-11-03",
+      "prompt_version": "promptfree-span-v1",
+      "algorithm_version": "0A.1",
+      "dependency_closure": {
+        "span_data": "1.0.0",
+        "prompt": "1.0.0",
+        "generative_core": "1.0.0",
+        "span_metrics": "1.0.0",
+        "independent_lora": "1.0.0",
+        "scene_router": "1.0.0",
+        "lora_composition": "1.0.1",
+        "function_signature": "1.0.1",
+        "scfc_projection": "1.0.1",
+        "evaluation_engine": "1.0.1",
+        "evaluation_audit": "1.0.0"
+      },
+      "new_or_reuse": "reuse_adapter_new_evaluation",
+      "upstream_run_ids": [
+        "stage2_independent_seed13_scierc"
+      ],
+      "output_dir": "artifacts/final_scfc_lora_experiments/stage4_compatibility/seed13/references/scierc.jsonl",
+      "mode": "evaluation_only",
+      "enters_main_table": false,
+      "status": "completed"
+    },
+    {
+      "run_id": "stage4_reference_seed13_wnut17",
+      "method": "independent_reference_evaluation",
+      "scene_order": [
+        "wnut17"
+      ],
+      "seed": 13,
+      "data_version": "data_repaired/normalized@2026-11-03",
+      "prompt_version": "promptfree-span-v1",
+      "algorithm_version": "0A.1",
+      "dependency_closure": {
+        "span_data": "1.0.0",
+        "prompt": "1.0.0",
+        "generative_core": "1.0.0",
+        "span_metrics": "1.0.0",
+        "independent_lora": "1.0.0",
+        "scene_router": "1.0.0",
+        "lora_composition": "1.0.1",
+        "function_signature": "1.0.1",
+        "scfc_projection": "1.0.1",
+        "evaluation_engine": "1.0.1",
+        "evaluation_audit": "1.0.0"
+      },
+      "new_or_reuse": "reuse_adapter_new_evaluation",
+      "upstream_run_ids": [
+        "stage2_independent_seed13_wnut17"
+      ],
+      "output_dir": "artifacts/final_scfc_lora_experiments/stage4_compatibility/seed13/references/wnut17.jsonl",
+      "mode": "evaluation_only",
+      "enters_main_table": false,
+      "status": "completed"
+    },
+    {
+      "run_id": "stage5_reference_seed13_conll2003",
+      "method": "independent_reference_evaluation",
+      "scene_order": [
+        "conll2003"
+      ],
+      "seed": 13,
+      "data_version": "data_repaired/normalized@2026-11-03",
+      "prompt_version": "promptfree-span-v1",
+      "algorithm_version": "0A.1",
+      "dependency_closure": {
+        "span_data": "1.0.0",
+        "prompt": "1.0.0",
+        "generative_core": "1.0.0",
+        "span_metrics": "1.0.0",
+        "independent_lora": "1.0.0",
+        "lora_composition": "1.0.1",
+        "function_signature": "1.0.1",
+        "scfc_projection": "1.0.1",
+        "scfc_residual": "1.0.1",
+        "evaluation_engine": "1.0.1",
+        "evaluation_audit": "1.0.0"
+      },
+      "new_or_reuse": "reuse_adapter_new_evaluation",
+      "upstream_run_ids": [
+        "stage2_independent_seed13_conll2003"
+      ],
+      "output_dir": "artifacts/final_scfc_lora_experiments/stage5_residual_ablation/seed13/references/conll2003.json",
+      "mode": "evaluation_only",
+      "enters_main_table": false,
+      "status": "completed"
+    },
+    {
+      "run_id": "stage5_reference_seed13_scierc",
+      "method": "independent_reference_evaluation",
+      "scene_order": [
+        "scierc"
+      ],
+      "seed": 13,
+      "data_version": "data_repaired/normalized@2026-11-03",
+      "prompt_version": "promptfree-span-v1",
+      "algorithm_version": "0A.1",
+      "dependency_closure": {
+        "span_data": "1.0.0",
+        "prompt": "1.0.0",
+        "generative_core": "1.0.0",
+        "span_metrics": "1.0.0",
+        "independent_lora": "1.0.0",
+        "lora_composition": "1.0.1",
+        "function_signature": "1.0.1",
+        "scfc_projection": "1.0.1",
+        "scfc_residual": "1.0.1",
+        "evaluation_engine": "1.0.1",
+        "evaluation_audit": "1.0.0"
+      },
+      "new_or_reuse": "reuse_adapter_new_evaluation",
+      "upstream_run_ids": [
+        "stage2_independent_seed13_scierc"
+      ],
+      "output_dir": "artifacts/final_scfc_lora_experiments/stage5_residual_ablation/seed13/references/scierc.json",
+      "mode": "evaluation_only",
+      "enters_main_table": false,
+      "status": "completed"
+    },
+    {
+      "run_id": "stage5_reference_seed13_wnut17",
+      "method": "independent_reference_evaluation",
+      "scene_order": [
+        "wnut17"
+      ],
+      "seed": 13,
+      "data_version": "data_repaired/normalized@2026-11-03",
+      "prompt_version": "promptfree-span-v1",
+      "algorithm_version": "0A.1",
+      "dependency_closure": {
+        "span_data": "1.0.0",
+        "prompt": "1.0.0",
+        "generative_core": "1.0.0",
+        "span_metrics": "1.0.0",
+        "independent_lora": "1.0.0",
+        "lora_composition": "1.0.1",
+        "function_signature": "1.0.1",
+        "scfc_projection": "1.0.1",
+        "scfc_residual": "1.0.1",
+        "evaluation_engine": "1.0.1",
+        "evaluation_audit": "1.0.0"
+      },
+      "new_or_reuse": "reuse_adapter_new_evaluation",
+      "upstream_run_ids": [
+        "stage2_independent_seed13_wnut17"
+      ],
+      "output_dir": "artifacts/final_scfc_lora_experiments/stage5_residual_ablation/seed13/references/wnut17.json",
+      "mode": "evaluation_only",
+      "enters_main_table": false,
+      "status": "completed"
+    },
+    {
+      "run_id": "stage7_scfc_fixed_rank_orderB_seed13_restart",
+      "method": "scfc_fixed_rank",
+      "scene_order": [
+        "fewnerd",
+        "wnut17",
+        "scierc",
+        "conll2003"
+      ],
+      "seed": 13,
+      "data_version": "data_repaired/normalized@2026-11-03",
+      "prompt_version": "promptfree-span-v1",
+      "algorithm_version": "0A.1",
+      "dependency_closure": {
+        "span_data": "1.0.0",
+        "prompt": "1.0.0",
+        "generative_core": "1.0.0",
+        "span_metrics": "1.0.0",
+        "independent_lora": "1.0.0",
+        "scene_router": "1.0.0",
+        "lora_composition": "1.0.1",
+        "evaluation_engine": "1.0.1",
+        "evaluation_audit": "1.0.0",
+        "function_signature": "1.0.1",
+        "scfc_projection": "1.0.1",
+        "scfc_residual": "1.0.1"
+      },
+      "new_or_reuse": "new",
+      "upstream_run_ids": [
+        "stage2_independent_seed13_fewnerd",
+        "stage2_independent_seed13_wnut17",
+        "stage2_independent_seed13_scierc",
+        "stage2_independent_seed13_conll2003"
+      ],
+      "output_dir": "artifacts/final_scfc_lora_experiments/stage7_scene_flow/scfc_fixed_rank/orderB/seed13",
+      "mode": "scene_flow",
+      "enters_main_table": true,
+      "status": "started"
+    },
+    {
+      "run_id": "stage7_scfc_adaptive_orderB_seed13_restart",
+      "method": "scfc_adaptive",
+      "scene_order": [
+        "fewnerd",
+        "wnut17",
+        "scierc",
+        "conll2003"
+      ],
+      "seed": 13,
+      "data_version": "data_repaired/normalized@2026-11-03",
+      "prompt_version": "promptfree-span-v1",
+      "algorithm_version": "0A.1",
+      "dependency_closure": {
+        "span_data": "1.0.0",
+        "prompt": "1.0.0",
+        "generative_core": "1.0.0",
+        "span_metrics": "1.0.0",
+        "independent_lora": "1.0.0",
+        "scene_router": "1.0.0",
+        "lora_composition": "1.0.1",
+        "evaluation_engine": "1.0.1",
+        "evaluation_audit": "1.0.0",
+        "function_signature": "1.0.1",
+        "scfc_projection": "1.0.1",
+        "scfc_residual": "1.0.1"
+      },
+      "new_or_reuse": "new",
+      "upstream_run_ids": [
+        "stage2_independent_seed13_fewnerd",
+        "stage2_independent_seed13_wnut17",
+        "stage2_independent_seed13_scierc",
+        "stage2_independent_seed13_conll2003"
+      ],
+      "output_dir": "artifacts/final_scfc_lora_experiments/stage7_scene_flow/scfc_adaptive/orderB/seed13",
+      "mode": "scene_flow",
+      "enters_main_table": true,
+      "status": "started"
+    },
+    {
+      "run_id": "stage7_scfc_coefficient_only_orderB_seed13_restart",
+      "method": "scfc_coefficient_only",
+      "scene_order": [
+        "fewnerd",
+        "wnut17",
+        "scierc",
+        "conll2003"
+      ],
+      "seed": 13,
+      "data_version": "data_repaired/normalized@2026-11-03",
+      "prompt_version": "promptfree-span-v1",
+      "algorithm_version": "0A.1",
+      "dependency_closure": {
+        "span_data": "1.0.0",
+        "prompt": "1.0.0",
+        "generative_core": "1.0.0",
+        "span_metrics": "1.0.0",
+        "independent_lora": "1.0.0",
+        "scene_router": "1.0.0",
+        "lora_composition": "1.0.1",
+        "evaluation_engine": "1.0.1",
+        "evaluation_audit": "1.0.0",
+        "function_signature": "1.0.1",
+        "scfc_projection": "1.0.1",
+        "scfc_residual": "1.0.1"
+      },
+      "new_or_reuse": "new",
+      "upstream_run_ids": [
+        "stage2_independent_seed13_fewnerd",
+        "stage2_independent_seed13_wnut17",
+        "stage2_independent_seed13_scierc",
+        "stage2_independent_seed13_conll2003"
+      ],
+      "output_dir": "artifacts/final_scfc_lora_experiments/stage7_scene_flow/scfc_coefficient_only/orderB/seed13",
+      "mode": "scene_flow",
+      "enters_main_table": true,
+      "status": "started"
+    },
+    {
+      "run_id": "stage7_sequential_stream_orderA_seed13_restart",
+      "method": "sequential_stream",
+      "scene_order": [
+        "conll2003",
+        "scierc",
+        "wnut17",
+        "fewnerd"
+      ],
+      "seed": 13,
+      "data_version": "data_repaired/normalized@2026-11-03",
+      "prompt_version": "promptfree-span-v1",
+      "algorithm_version": "0A.1",
+      "dependency_closure": {
+        "span_data": "1.0.0",
+        "prompt": "1.0.0",
+        "generative_core": "1.0.0",
+        "span_metrics": "1.0.0",
+        "independent_lora": "1.0.0",
+        "scene_router": "1.0.0",
+        "lora_composition": "1.0.1",
+        "evaluation_engine": "1.0.1",
+        "evaluation_audit": "1.0.0",
+        "shared_baseline": "1.0.1",
+        "composed_training": "1.0.1"
+      },
+      "new_or_reuse": "new",
+      "upstream_run_ids": [
+        "stage2_independent_seed13_conll2003",
+        "stage2_independent_seed13_scierc",
+        "stage2_independent_seed13_wnut17",
+        "stage2_independent_seed13_fewnerd"
+      ],
+      "output_dir": "artifacts/final_scfc_lora_experiments/stage7_scene_flow/sequential_stream/orderA/seed13",
+      "mode": "scene_flow",
+      "enters_main_table": true,
+      "status": "started"
+    },
+    {
+      "run_id": "stage4_reference_seed13_fewnerd",
+      "method": "independent_reference_evaluation",
+      "scene_order": [
+        "fewnerd"
+      ],
+      "seed": 13,
+      "data_version": "data_repaired/normalized@2026-11-03",
+      "prompt_version": "promptfree-span-v1",
+      "algorithm_version": "0A.1",
+      "dependency_closure": {
+        "span_data": "1.0.0",
+        "prompt": "1.0.0",
+        "generative_core": "1.0.0",
+        "span_metrics": "1.0.0",
+        "independent_lora": "1.0.0",
+        "scene_router": "1.0.0",
+        "lora_composition": "1.0.1",
+        "function_signature": "1.0.1",
+        "scfc_projection": "1.0.1",
+        "evaluation_engine": "1.0.1",
+        "evaluation_audit": "1.0.0"
+      },
+      "new_or_reuse": "reuse_adapter_new_evaluation",
+      "upstream_run_ids": [
+        "stage2_independent_seed13_fewnerd"
+      ],
+      "output_dir": "artifacts/final_scfc_lora_experiments/stage4_compatibility/seed13/references/fewnerd.jsonl",
+      "mode": "evaluation_only",
+      "enters_main_table": false,
+      "status": "completed"
+    },
+    {
+      "run_id": "stage5_reference_seed13_fewnerd",
+      "method": "independent_reference_evaluation",
+      "scene_order": [
+        "fewnerd"
+      ],
+      "seed": 13,
+      "data_version": "data_repaired/normalized@2026-11-03",
+      "prompt_version": "promptfree-span-v1",
+      "algorithm_version": "0A.1",
+      "dependency_closure": {
+        "span_data": "1.0.0",
+        "prompt": "1.0.0",
+        "generative_core": "1.0.0",
+        "span_metrics": "1.0.0",
+        "independent_lora": "1.0.0",
+        "lora_composition": "1.0.1",
+        "function_signature": "1.0.1",
+        "scfc_projection": "1.0.1",
+        "scfc_residual": "1.0.1",
+        "evaluation_engine": "1.0.1",
+        "evaluation_audit": "1.0.0"
+      },
+      "new_or_reuse": "reuse_adapter_new_evaluation",
+      "upstream_run_ids": [
+        "stage2_independent_seed13_fewnerd"
+      ],
+      "output_dir": "artifacts/final_scfc_lora_experiments/stage5_residual_ablation/seed13/references/fewnerd.json",
+      "mode": "evaluation_only",
+      "enters_main_table": false,
+      "status": "completed"
+    },
+    {
+      "run_id": "stage7_d002_stream_orderA_seed13_restart2",
+      "method": "d002_stream",
+      "scene_order": [
+        "conll2003",
+        "scierc",
+        "wnut17",
+        "fewnerd"
+      ],
+      "seed": 13,
+      "data_version": "data_repaired/normalized@2026-11-03",
+      "prompt_version": "promptfree-span-v1",
+      "algorithm_version": "0A.1",
+      "dependency_closure": {
+        "span_data": "1.0.0",
+        "prompt": "1.0.0",
+        "generative_core": "1.0.0",
+        "span_metrics": "1.0.0",
+        "independent_lora": "1.0.0",
+        "scene_router": "1.0.0",
+        "lora_composition": "1.0.1",
+        "evaluation_engine": "1.0.1",
+        "evaluation_audit": "1.0.0",
+        "shared_baseline": "1.0.1",
+        "composed_training": "1.0.1"
+      },
+      "new_or_reuse": "new",
+      "upstream_run_ids": [
+        "stage2_independent_seed13_conll2003",
+        "stage2_independent_seed13_scierc",
+        "stage2_independent_seed13_wnut17",
+        "stage2_independent_seed13_fewnerd"
+      ],
+      "output_dir": "artifacts/final_scfc_lora_experiments/stage7_scene_flow/d002_stream/orderA/seed13",
+      "mode": "scene_flow",
+      "enters_main_table": true,
+      "status": "started"
+    },
+    {
+      "run_id": "stage7_d003_stream_orderA_seed13_restart2",
+      "method": "d003_stream",
+      "scene_order": [
+        "conll2003",
+        "scierc",
+        "wnut17",
+        "fewnerd"
+      ],
+      "seed": 13,
+      "data_version": "data_repaired/normalized@2026-11-03",
+      "prompt_version": "promptfree-span-v1",
+      "algorithm_version": "0A.1",
+      "dependency_closure": {
+        "span_data": "1.0.0",
+        "prompt": "1.0.0",
+        "generative_core": "1.0.0",
+        "span_metrics": "1.0.0",
+        "independent_lora": "1.0.0",
+        "scene_router": "1.0.0",
+        "lora_composition": "1.0.1",
+        "evaluation_engine": "1.0.1",
+        "evaluation_audit": "1.0.0",
+        "shared_baseline": "1.0.1",
+        "composed_training": "1.0.1"
+      },
+      "new_or_reuse": "new",
+      "upstream_run_ids": [
+        "stage2_independent_seed13_conll2003",
+        "stage2_independent_seed13_scierc",
+        "stage2_independent_seed13_wnut17",
+        "stage2_independent_seed13_fewnerd"
+      ],
+      "output_dir": "artifacts/final_scfc_lora_experiments/stage7_scene_flow/d003_stream/orderA/seed13",
+      "mode": "scene_flow",
+      "enters_main_table": true,
+      "status": "started"
+    },
+    {
+      "run_id": "stage7_sequential_stream_orderB_seed13_restart2",
+      "method": "sequential_stream",
+      "scene_order": [
+        "fewnerd",
+        "wnut17",
+        "scierc",
+        "conll2003"
+      ],
+      "seed": 13,
+      "data_version": "data_repaired/normalized@2026-11-03",
+      "prompt_version": "promptfree-span-v1",
+      "algorithm_version": "0A.1",
+      "dependency_closure": {
+        "span_data": "1.0.0",
+        "prompt": "1.0.0",
+        "generative_core": "1.0.0",
+        "span_metrics": "1.0.0",
+        "independent_lora": "1.0.0",
+        "scene_router": "1.0.0",
+        "lora_composition": "1.0.1",
+        "evaluation_engine": "1.0.1",
+        "evaluation_audit": "1.0.0",
+        "shared_baseline": "1.0.1",
+        "composed_training": "1.0.1"
+      },
+      "new_or_reuse": "new",
+      "upstream_run_ids": [
+        "stage2_independent_seed13_fewnerd",
+        "stage2_independent_seed13_wnut17",
+        "stage2_independent_seed13_scierc",
+        "stage2_independent_seed13_conll2003"
+      ],
+      "output_dir": "artifacts/final_scfc_lora_experiments/stage7_scene_flow/sequential_stream/orderB/seed13",
+      "mode": "scene_flow",
+      "enters_main_table": true,
+      "status": "started"
+    },
+    {
+      "run_id": "stage8_share_stream_orderA_seed42",
+      "method": "share_stream",
+      "scene_order": [
+        "conll2003",
+        "scierc",
+        "wnut17",
+        "fewnerd"
+      ],
+      "seed": 42,
+      "data_version": "data_repaired/normalized@2026-11-03",
+      "prompt_version": "promptfree-span-v1",
+      "algorithm_version": "0A.1",
+      "dependency_closure": {
+        "span_data": "1.0.0",
+        "prompt": "1.0.0",
+        "generative_core": "1.0.0",
+        "span_metrics": "1.0.0",
+        "independent_lora": "1.0.0",
+        "scene_router": "1.0.0",
+        "lora_composition": "1.0.1",
+        "evaluation_engine": "1.0.1",
+        "evaluation_audit": "1.0.0",
+        "shared_baseline": "1.0.1"
+      },
+      "new_or_reuse": "new",
+      "upstream_run_ids": [
+        "stage2_independent_seed42_conll2003",
+        "stage2_independent_seed42_scierc",
+        "stage2_independent_seed42_wnut17",
+        "stage2_independent_seed42_fewnerd"
+      ],
+      "output_dir": "artifacts/final_scfc_lora_experiments/stage8_multiseed/share_stream/seed42",
+      "mode": "scene_flow",
+      "enters_main_table": true,
+      "status": "started"
+    },
+    {
+      "run_id": "stage8_scfc_adaptive_orderA_seed42",
+      "method": "scfc_adaptive",
+      "scene_order": [
+        "conll2003",
+        "scierc",
+        "wnut17",
+        "fewnerd"
+      ],
+      "seed": 42,
+      "data_version": "data_repaired/normalized@2026-11-03",
+      "prompt_version": "promptfree-span-v1",
+      "algorithm_version": "0A.1",
+      "dependency_closure": {
+        "span_data": "1.0.0",
+        "prompt": "1.0.0",
+        "generative_core": "1.0.0",
+        "span_metrics": "1.0.0",
+        "independent_lora": "1.0.0",
+        "scene_router": "1.0.0",
+        "lora_composition": "1.0.1",
+        "evaluation_engine": "1.0.1",
+        "evaluation_audit": "1.0.0",
+        "function_signature": "1.0.1",
+        "scfc_projection": "1.0.1",
+        "scfc_residual": "1.0.1"
+      },
+      "new_or_reuse": "new",
+      "upstream_run_ids": [
+        "stage2_independent_seed42_conll2003",
+        "stage2_independent_seed42_scierc",
+        "stage2_independent_seed42_wnut17",
+        "stage2_independent_seed42_fewnerd"
+      ],
+      "output_dir": "artifacts/final_scfc_lora_experiments/stage8_multiseed/scfc_adaptive/seed42",
+      "mode": "scene_flow",
+      "enters_main_table": true,
+      "status": "started"
+    },
+    {
+      "run_id": "stage8_kmerge_stream_orderA_seed123",
+      "method": "kmerge_stream",
+      "scene_order": [
+        "conll2003",
+        "scierc",
+        "wnut17",
+        "fewnerd"
+      ],
+      "seed": 123,
+      "data_version": "data_repaired/normalized@2026-11-03",
+      "prompt_version": "promptfree-span-v1",
+      "algorithm_version": "0A.1",
+      "dependency_closure": {
+        "span_data": "1.0.0",
+        "prompt": "1.0.0",
+        "generative_core": "1.0.0",
+        "span_metrics": "1.0.0",
+        "independent_lora": "1.0.0",
+        "scene_router": "1.0.0",
+        "lora_composition": "1.0.1",
+        "evaluation_engine": "1.0.1",
+        "evaluation_audit": "1.0.0",
+        "shared_baseline": "1.0.1"
+      },
+      "new_or_reuse": "new",
+      "upstream_run_ids": [
+        "stage2_independent_seed123_conll2003",
+        "stage2_independent_seed123_scierc",
+        "stage2_independent_seed123_wnut17",
+        "stage2_independent_seed123_fewnerd"
+      ],
+      "output_dir": "artifacts/final_scfc_lora_experiments/stage8_multiseed/kmerge_stream/seed123",
+      "mode": "scene_flow",
+      "enters_main_table": true,
+      "status": "started"
+    },
+    {
+      "run_id": "stage8_share_stream_orderA_seed123",
+      "method": "share_stream",
+      "scene_order": [
+        "conll2003",
+        "scierc",
+        "wnut17",
+        "fewnerd"
+      ],
+      "seed": 123,
+      "data_version": "data_repaired/normalized@2026-11-03",
+      "prompt_version": "promptfree-span-v1",
+      "algorithm_version": "0A.1",
+      "dependency_closure": {
+        "span_data": "1.0.0",
+        "prompt": "1.0.0",
+        "generative_core": "1.0.0",
+        "span_metrics": "1.0.0",
+        "independent_lora": "1.0.0",
+        "scene_router": "1.0.0",
+        "lora_composition": "1.0.1",
+        "evaluation_engine": "1.0.1",
+        "evaluation_audit": "1.0.0",
+        "shared_baseline": "1.0.1"
+      },
+      "new_or_reuse": "new",
+      "upstream_run_ids": [
+        "stage2_independent_seed123_conll2003",
+        "stage2_independent_seed123_scierc",
+        "stage2_independent_seed123_wnut17",
+        "stage2_independent_seed123_fewnerd"
+      ],
+      "output_dir": "artifacts/final_scfc_lora_experiments/stage8_multiseed/share_stream/seed123",
+      "mode": "scene_flow",
+      "enters_main_table": true,
+      "status": "started"
+    },
+    {
+      "run_id": "stage8_kmerge_stream_orderA_seed42",
+      "method": "kmerge_stream",
+      "scene_order": [
+        "conll2003",
+        "scierc",
+        "wnut17",
+        "fewnerd"
+      ],
+      "seed": 42,
+      "data_version": "data_repaired/normalized@2026-11-03",
+      "prompt_version": "promptfree-span-v1",
+      "algorithm_version": "0A.1",
+      "dependency_closure": {
+        "span_data": "1.0.0",
+        "prompt": "1.0.0",
+        "generative_core": "1.0.0",
+        "span_metrics": "1.0.0",
+        "independent_lora": "1.0.0",
+        "scene_router": "1.0.0",
+        "lora_composition": "1.0.1",
+        "evaluation_engine": "1.0.1",
+        "evaluation_audit": "1.0.0",
+        "shared_baseline": "1.0.1"
+      },
+      "new_or_reuse": "new",
+      "upstream_run_ids": [
+        "stage2_independent_seed42_conll2003",
+        "stage2_independent_seed42_scierc",
+        "stage2_independent_seed42_wnut17",
+        "stage2_independent_seed42_fewnerd"
+      ],
+      "output_dir": "artifacts/final_scfc_lora_experiments/stage8_multiseed/kmerge_stream/seed42",
+      "mode": "scene_flow",
+      "enters_main_table": true,
+      "status": "started"
+    },
+    {
+      "run_id": "stage8_scfc_adaptive_orderA_seed123",
+      "method": "scfc_adaptive",
+      "scene_order": [
+        "conll2003",
+        "scierc",
+        "wnut17",
+        "fewnerd"
+      ],
+      "seed": 123,
+      "data_version": "data_repaired/normalized@2026-11-03",
+      "prompt_version": "promptfree-span-v1",
+      "algorithm_version": "0A.1",
+      "dependency_closure": {
+        "span_data": "1.0.0",
+        "prompt": "1.0.0",
+        "generative_core": "1.0.0",
+        "span_metrics": "1.0.0",
+        "independent_lora": "1.0.0",
+        "scene_router": "1.0.0",
+        "lora_composition": "1.0.1",
+        "evaluation_engine": "1.0.1",
+        "evaluation_audit": "1.0.0",
+        "function_signature": "1.0.1",
+        "scfc_projection": "1.0.1",
+        "scfc_residual": "1.0.1"
+      },
+      "new_or_reuse": "new",
+      "upstream_run_ids": [
+        "stage2_independent_seed123_conll2003",
+        "stage2_independent_seed123_scierc",
+        "stage2_independent_seed123_wnut17",
+        "stage2_independent_seed123_fewnerd"
+      ],
+      "output_dir": "artifacts/final_scfc_lora_experiments/stage8_multiseed/scfc_adaptive/seed123",
+      "mode": "scene_flow",
+      "enters_main_table": true,
+      "status": "started"
+    },
+    {
+      "run_id": "stage7_kmerge_stream_orderA_seed13_restart2",
+      "method": "kmerge_stream",
+      "scene_order": [
+        "conll2003",
+        "scierc",
+        "wnut17",
+        "fewnerd"
+      ],
+      "seed": 13,
+      "data_version": "data_repaired/normalized@2026-11-03",
+      "prompt_version": "promptfree-span-v1",
+      "algorithm_version": "0A.1",
+      "dependency_closure": {
+        "span_data": "1.0.0",
+        "prompt": "1.0.0",
+        "generative_core": "1.0.0",
+        "span_metrics": "1.0.0",
+        "independent_lora": "1.0.0",
+        "scene_router": "1.0.0",
+        "lora_composition": "1.0.1",
+        "evaluation_engine": "1.0.1",
+        "evaluation_audit": "1.0.0",
+        "shared_baseline": "1.0.1"
+      },
+      "new_or_reuse": "new",
+      "upstream_run_ids": [
+        "stage2_independent_seed13_conll2003",
+        "stage2_independent_seed13_scierc",
+        "stage2_independent_seed13_wnut17",
+        "stage2_independent_seed13_fewnerd"
+      ],
+      "output_dir": "artifacts/final_scfc_lora_experiments/stage7_scene_flow/kmerge_stream/orderA/seed13",
+      "mode": "scene_flow",
+      "enters_main_table": true,
+      "status": "started"
+    },
+    {
+      "run_id": "stage5_residual_ablation_seed13_restart",
+      "method": "scfc_residual_ablation",
+      "scene_order": [
+        "conll2003",
+        "scierc",
+        "wnut17",
+        "fewnerd"
+      ],
+      "seed": 13,
+      "data_version": "data_repaired/normalized@2026-11-03",
+      "prompt_version": "promptfree-span-v1",
+      "algorithm_version": "0A.1",
+      "dependency_closure": {
+        "span_data": "1.0.0",
+        "prompt": "1.0.0",
+        "generative_core": "1.0.0",
+        "span_metrics": "1.0.0",
+        "independent_lora": "1.0.0",
+        "lora_composition": "1.0.1",
+        "function_signature": "1.0.1",
+        "scfc_projection": "1.0.1",
+        "scfc_residual": "1.0.1",
+        "evaluation_engine": "1.0.1",
+        "evaluation_audit": "1.0.0"
+      },
+      "new_or_reuse": "reuses_stage2_adapters",
+      "upstream_run_ids": [
+        "stage2_independent_seed13_conll2003",
+        "stage2_independent_seed13_scierc",
+        "stage2_independent_seed13_wnut17",
+        "stage2_independent_seed13_fewnerd"
+      ],
+      "output_dir": "artifacts/final_scfc_lora_experiments/stage5_residual_ablation/seed13",
+      "mode": "scene_flow_analysis",
+      "enters_main_table": true,
+      "status": "started"
+    },
+    {
+      "run_id": "stage7_share_stream_orderA_seed13_restart2",
+      "method": "share_stream",
+      "scene_order": [
+        "conll2003",
+        "scierc",
+        "wnut17",
+        "fewnerd"
+      ],
+      "seed": 13,
+      "data_version": "data_repaired/normalized@2026-11-03",
+      "prompt_version": "promptfree-span-v1",
+      "algorithm_version": "0A.1",
+      "dependency_closure": {
+        "span_data": "1.0.0",
+        "prompt": "1.0.0",
+        "generative_core": "1.0.0",
+        "span_metrics": "1.0.0",
+        "independent_lora": "1.0.0",
+        "scene_router": "1.0.0",
+        "lora_composition": "1.0.1",
+        "evaluation_engine": "1.0.1",
+        "evaluation_audit": "1.0.0",
+        "shared_baseline": "1.0.1"
+      },
+      "new_or_reuse": "new",
+      "upstream_run_ids": [
+        "stage2_independent_seed13_conll2003",
+        "stage2_independent_seed13_scierc",
+        "stage2_independent_seed13_wnut17",
+        "stage2_independent_seed13_fewnerd"
+      ],
+      "output_dir": "artifacts/final_scfc_lora_experiments/stage7_scene_flow/share_stream/orderA/seed13",
+      "mode": "scene_flow",
+      "enters_main_table": true,
+      "status": "started"
+    },
+    {
+      "run_id": "stage5_residual_ablation_seed13_restart2",
+      "method": "scfc_residual_ablation",
+      "scene_order": [
+        "conll2003",
+        "scierc",
+        "wnut17",
+        "fewnerd"
+      ],
+      "seed": 13,
+      "data_version": "data_repaired/normalized@2026-11-03",
+      "prompt_version": "promptfree-span-v1",
+      "algorithm_version": "0A.1",
+      "dependency_closure": {
+        "span_data": "1.0.0",
+        "prompt": "1.0.0",
+        "generative_core": "1.0.0",
+        "span_metrics": "1.0.0",
+        "independent_lora": "1.0.0",
+        "lora_composition": "1.0.1",
+        "function_signature": "1.0.1",
+        "scfc_projection": "1.0.1",
+        "scfc_residual": "1.0.1",
+        "evaluation_engine": "1.0.1",
+        "evaluation_audit": "1.0.0"
+      },
+      "new_or_reuse": "reuses_stage2_adapters",
+      "upstream_run_ids": [
+        "stage2_independent_seed13_conll2003",
+        "stage2_independent_seed13_scierc",
+        "stage2_independent_seed13_wnut17",
+        "stage2_independent_seed13_fewnerd"
+      ],
+      "output_dir": "artifacts/final_scfc_lora_experiments/stage5_residual_ablation/seed13",
+      "mode": "scene_flow_analysis",
+      "enters_main_table": true,
+      "status": "started"
+    },
+    {
+      "run_id": "stage5ref_restart2_seed13_conll2003",
+      "method": "independent_reference_evaluation",
+      "scene_order": [
+        "conll2003"
+      ],
+      "seed": 13,
+      "data_version": "data_repaired/normalized@2026-11-03",
+      "prompt_version": "promptfree-span-v1",
+      "algorithm_version": "0A.1",
+      "dependency_closure": {
+        "span_data": "1.0.0",
+        "prompt": "1.0.0",
+        "generative_core": "1.0.0",
+        "span_metrics": "1.0.0",
+        "independent_lora": "1.0.0",
+        "lora_composition": "1.0.1",
+        "function_signature": "1.0.1",
+        "scfc_projection": "1.0.1",
+        "scfc_residual": "1.0.1",
+        "evaluation_engine": "1.0.1",
+        "evaluation_audit": "1.0.0"
+      },
+      "new_or_reuse": "reuse_adapter_new_evaluation",
+      "upstream_run_ids": [
+        "stage2_independent_seed13_conll2003"
+      ],
+      "output_dir": "artifacts/final_scfc_lora_experiments/stage5_residual_ablation/seed13/references/conll2003.json",
+      "mode": "evaluation_only",
+      "enters_main_table": false,
+      "status": "completed"
+    },
+    {
+      "run_id": "stage5ref_restart2_seed13_scierc",
+      "method": "independent_reference_evaluation",
+      "scene_order": [
+        "scierc"
+      ],
+      "seed": 13,
+      "data_version": "data_repaired/normalized@2026-11-03",
+      "prompt_version": "promptfree-span-v1",
+      "algorithm_version": "0A.1",
+      "dependency_closure": {
+        "span_data": "1.0.0",
+        "prompt": "1.0.0",
+        "generative_core": "1.0.0",
+        "span_metrics": "1.0.0",
+        "independent_lora": "1.0.0",
+        "lora_composition": "1.0.1",
+        "function_signature": "1.0.1",
+        "scfc_projection": "1.0.1",
+        "scfc_residual": "1.0.1",
+        "evaluation_engine": "1.0.1",
+        "evaluation_audit": "1.0.0"
+      },
+      "new_or_reuse": "reuse_adapter_new_evaluation",
+      "upstream_run_ids": [
+        "stage2_independent_seed13_scierc"
+      ],
+      "output_dir": "artifacts/final_scfc_lora_experiments/stage5_residual_ablation/seed13/references/scierc.json",
+      "mode": "evaluation_only",
+      "enters_main_table": false,
+      "status": "completed"
+    },
+    {
+      "run_id": "stage5ref_restart2_seed13_wnut17",
+      "method": "independent_reference_evaluation",
+      "scene_order": [
+        "wnut17"
+      ],
+      "seed": 13,
+      "data_version": "data_repaired/normalized@2026-11-03",
+      "prompt_version": "promptfree-span-v1",
+      "algorithm_version": "0A.1",
+      "dependency_closure": {
+        "span_data": "1.0.0",
+        "prompt": "1.0.0",
+        "generative_core": "1.0.0",
+        "span_metrics": "1.0.0",
+        "independent_lora": "1.0.0",
+        "lora_composition": "1.0.1",
+        "function_signature": "1.0.1",
+        "scfc_projection": "1.0.1",
+        "scfc_residual": "1.0.1",
+        "evaluation_engine": "1.0.1",
+        "evaluation_audit": "1.0.0"
+      },
+      "new_or_reuse": "reuse_adapter_new_evaluation",
+      "upstream_run_ids": [
+        "stage2_independent_seed13_wnut17"
+      ],
+      "output_dir": "artifacts/final_scfc_lora_experiments/stage5_residual_ablation/seed13/references/wnut17.json",
+      "mode": "evaluation_only",
+      "enters_main_table": false,
+      "status": "completed"
+    }
+  ],
+  "status_events": [
+    {
+      "run_id": "stage2_independent_seed13_conll2003",
+      "status": "completed",
+      "timestamp": "2026-11-04T20:44:53",
+      "output_dir": "artifacts/final_scfc_lora_experiments/stage2_independent/seed13/conll2003",
+      "dev_f1": 0.7986776299059082,
+      "test_f1": 0.7856063971568192,
+      "best_epoch": 8,
+      "epochs_run": 8
+    },
+    {
+      "run_id": "stage4_compatibility_seed13",
+      "status": "completed",
+      "timestamp": "2026-11-04T22:08:08",
+      "output_dir": "artifacts/validation_real/stage4b",
+      "harmful_share_rate": 1.0
+    },
+    {
+      "run_id": "stage2_independent_seed42_conll2003",
+      "status": "completed",
+      "timestamp": "2026-11-04T22:43:12",
+      "output_dir": "artifacts/final_scfc_lora_experiments/stage2_independent/seed42/conll2003",
+      "dev_f1": 0.8130468020045868,
+      "test_f1": 0.7942908117752007,
+      "best_epoch": 5,
+      "epochs_run": 7
+    },
+    {
+      "run_id": "stage2_independent_seed123_conll2003",
+      "status": "completed",
+      "timestamp": "2026-11-05T00:42:13",
+      "output_dir": "artifacts/final_scfc_lora_experiments/stage2_independent/seed123/conll2003",
+      "dev_f1": 0.791705302200118,
+      "test_f1": 0.7764497565294378,
+      "best_epoch": 7,
+      "epochs_run": 8
+    },
+    {
+      "run_id": "stage2_independent_seed13_scierc",
+      "status": "completed",
+      "timestamp": "2026-11-05T00:59:51",
+      "output_dir": "artifacts/final_scfc_lora_experiments/stage2_independent/seed13/scierc",
+      "dev_f1": 0.38196915776986945,
+      "test_f1": 0.3633778788740404,
+      "best_epoch": 8,
+      "epochs_run": 8
+    },
+    {
+      "run_id": "stage2_independent_seed42_scierc",
+      "status": "completed",
+      "timestamp": "2026-11-05T01:18:10",
+      "output_dir": "artifacts/final_scfc_lora_experiments/stage2_independent/seed42/scierc",
+      "dev_f1": 0.3801955990220049,
+      "test_f1": 0.3775147928994083,
+      "best_epoch": 8,
+      "epochs_run": 8
+    },
+    {
+      "run_id": "stage2_independent_seed123_scierc",
+      "status": "completed",
+      "timestamp": "2026-11-05T01:36:37",
+      "output_dir": "artifacts/final_scfc_lora_experiments/stage2_independent/seed123/scierc",
+      "dev_f1": 0.35151515151515156,
+      "test_f1": 0.34234234234234234,
+      "best_epoch": 8,
+      "epochs_run": 8
+    },
+    {
+      "run_id": "stage2_independent_seed13_wnut17",
+      "status": "completed",
+      "timestamp": "2026-11-05T01:59:18",
+      "output_dir": "artifacts/final_scfc_lora_experiments/stage2_independent/seed13/wnut17",
+      "dev_f1": 0.40979381443298973,
+      "test_f1": 0.2247065399664617,
+      "best_epoch": 7,
+      "epochs_run": 8
+    },
+    {
+      "run_id": "stage2_independent_seed42_wnut17",
+      "status": "completed",
+      "timestamp": "2026-11-05T02:13:52",
+      "output_dir": "artifacts/final_scfc_lora_experiments/stage2_independent/seed42/wnut17",
+      "dev_f1": 0.29963636363636365,
+      "test_f1": 0.17816813048933502,
+      "best_epoch": 3,
+      "epochs_run": 5
+    },
+    {
+      "run_id": "stage2_independent_seed123_wnut17",
+      "status": "completed",
+      "timestamp": "2026-11-05T02:29:54",
+      "output_dir": "artifacts/final_scfc_lora_experiments/stage2_independent/seed123/wnut17",
+      "dev_f1": 0.33804713804713804,
+      "test_f1": 0.193149915777653,
+      "best_epoch": 4,
+      "epochs_run": 6
+    },
+    {
+      "run_id": "stage7_sequential_stream_orderB_seed13",
+      "status": "failed",
+      "timestamp": "2026-11-05T16:29:41",
+      "error": "OutOfMemoryError: CUDA out of memory. Tried to allocate 1.94 GiB. GPU 0 has a total capacity of 39.49 GiB of which 994.00 MiB is free. Process 3227364 has 3.92 GiB memory in use. Process 3227358 has 16.22 GiB memory in use. Process 3260012 has 4.12 GiB memory in use. Including non-PyTorch memory, this process has 10.33 GiB memory in use. Process 3414682 has 3.90 GiB memory in use. Of the allocated memory 9.67 GiB is allocated by PyTorch, and 123.19 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)"
+    },
+    {
+      "run_id": "stage7_d003_stream_orderA_seed13",
+      "status": "failed",
+      "timestamp": "2026-11-05T17:18:09",
+      "error": "OutOfMemoryError: CUDA out of memory. Tried to allocate 1.15 GiB. GPU 0 has a total capacity of 39.49 GiB of which 1.04 GiB is free. Process 3227365 has 3.90 GiB memory in use. Process 3227359 has 16.24 GiB memory in use. Process 3260007 has 3.92 GiB memory in use. Process 3260008 has 3.91 GiB memory in use. Including non-PyTorch memory, this process has 6.55 GiB memory in use. Process 3414683 has 3.90 GiB memory in use. Of the allocated memory 5.95 GiB is allocated by PyTorch, and 69.77 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)"
+    },
+    {
+      "run_id": "stage7_scfc_coefficient_only_orderB_seed13",
+      "status": "aborted_for_cached_restart",
+      "timestamp": "2026-11-05T17:23:02",
+      "reason": "reference evaluation restarted from shared reference cache; partial dir preserved"
+    },
+    {
+      "run_id": "stage7_scfc_fixed_rank_orderB_seed13",
+      "status": "aborted_for_cached_restart",
+      "timestamp": "2026-11-05T17:23:02",
+      "reason": "reference evaluation restarted from shared reference cache; partial dir preserved"
+    },
+    {
+      "run_id": "stage7_scfc_adaptive_orderB_seed13",
+      "status": "aborted_for_cached_restart",
+      "timestamp": "2026-11-05T17:23:02",
+      "reason": "reference evaluation restarted from shared reference cache; partial dir preserved"
+    },
+    {
+      "run_id": "stage7_sequential_stream_orderA_seed13",
+      "status": "aborted_for_cached_restart",
+      "timestamp": "2026-11-05T17:23:22",
+      "reason": "reference eval restart from cache / OOM retry; partial dir preserved"
+    },
+    {
+      "run_id": "stage7_d002_stream_orderA_seed13",
+      "status": "aborted_for_cached_restart",
+      "timestamp": "2026-11-05T17:23:22",
+      "reason": "reference eval restart from cache / OOM retry; partial dir preserved"
+    },
+    {
+      "run_id": "stage7_d003_stream_orderA_seed13",
+      "status": "aborted_for_cached_restart",
+      "timestamp": "2026-11-05T17:23:22",
+      "reason": "reference eval restart from cache / OOM retry; partial dir preserved"
+    },
+    {
+      "run_id": "stage7_sequential_stream_orderB_seed13",
+      "status": "aborted_for_cached_restart",
+      "timestamp": "2026-11-05T17:23:22",
+      "reason": "reference eval restart from cache / OOM retry; partial dir preserved"
+    },
+    {
+      "run_id": "stage2_independent_seed13_fewnerd",
+      "status": "completed",
+      "timestamp": "2026-11-05T19:27:50",
+      "output_dir": "artifacts/final_scfc_lora_experiments/stage2_independent/seed13/fewnerd",
+      "dev_f1": 0.7271326786058154,
+      "test_f1": 0.7280235868032039,
+      "best_epoch": 3,
+      "epochs_run": 4
+    },
+    {
+      "run_id": "stage3_kmerge_static_seed13",
+      "status": "completed",
+      "timestamp": "2026-11-06T04:53:50",
+      "output_dir": "artifacts/final_scfc_lora_experiments/stage3_static/seed13/kmerge_static",
+      "dev_macro": 0.30544697813007216,
+      "dev_micro": 0.37092100511718434,
+      "test_macro": 0.25085177759457716,
+      "test_micro": 0.3881583883553421,
+      "deployment_bytes": 13761314
+    },
+    {
+      "run_id": "stage3_share_static_seed13",
+      "status": "completed",
+      "timestamp": "2026-11-06T05:43:00",
+      "output_dir": "artifacts/final_scfc_lora_experiments/stage3_static/seed13/share_static",
+      "dev_macro": 0.24392639872659033,
+      "dev_micro": 0.6271045262822104,
+      "test_macro": 0.24593471326253852,
+      "test_micro": 0.6503701462621373,
+      "deployment_bytes": 7623059
+    },
+    {
+      "run_id": "stage7_independent_orderA_seed13",
+      "status": "completed",
+      "timestamp": "2026-11-06T09:13:45",
+      "output_dir": "artifacts/final_scfc_lora_experiments/stage7_scene_flow/independent/orderA/seed13"
+    },
+    {
+      "run_id": "stage7_independent_orderB_seed13",
+      "status": "completed",
+      "timestamp": "2026-11-06T09:15:07",
+      "output_dir": "artifacts/final_scfc_lora_experiments/stage7_scene_flow/independent/orderB/seed13"
+    },
+    {
+      "run_id": "stage7_scfc_coefficient_only_orderB_seed13_restart",
+      "status": "completed",
+      "timestamp": "2026-11-06T09:39:05",
+      "output_dir": "artifacts/final_scfc_lora_experiments/stage7_scene_flow/scfc_coefficient_only/orderB/seed13"
+    },
+    {
+      "run_id": "stage7_share_stream_orderA_seed13_restart2",
+      "status": "failed",
+      "timestamp": "2026-11-06T10:06:18",
+      "error": "OutOfMemoryError: CUDA out of memory. Tried to allocate 32.00 MiB. GPU 0 has a total capacity of 39.49 GiB of which 31.69 MiB is free. Process 3227358 has 3.77 GiB memory in use. Process 3260012 has 4.97 GiB memory in use. Process 319639 has 5.05 GiB memory in use. Process 1205196 has 3.54 GiB memory in use. Process 1232355 has 11.83 GiB memory in use. Process 1237006 has 2.71 GiB memory in use. Process 1237005 has 2.71 GiB memory in use. Process 1254088 has 2.44 GiB memory in use. Including non-PyTorch memory, this process has 2.40 GiB memory in use. Of the allocated memory 1.98 GiB is allocated by PyTorch, and 12.90 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)"
+    },
+    {
+      "run_id": "stage5_residual_ablation_seed13_restart",
+      "status": "failed",
+      "timestamp": "2026-11-06T10:06:18",
+      "error": "OutOfMemoryError: CUDA out of memory. Tried to allocate 32.00 MiB. GPU 0 has a total capacity of 39.49 GiB of which 11.69 MiB is free. Process 3227358 has 3.77 GiB memory in use. Process 3260012 has 4.97 GiB memory in use. Process 319639 has 5.05 GiB memory in use. Process 1205196 has 3.54 GiB memory in use. Process 1232355 has 11.83 GiB memory in use. Process 1237006 has 2.71 GiB memory in use. Process 1237005 has 2.71 GiB memory in use. Including non-PyTorch memory, this process has 2.44 GiB memory in use. Process 1254090 has 2.40 GiB memory in use. Of the allocated memory 2.01 GiB is allocated by PyTorch, and 20.90 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)"
+    }
+  ],
+  "corrections": [
+    {
+      "action": "removed_synthetic_test_records",
+      "count": 5,
+      "run_ids": [
+        "stage5_residual_ablation_seed13",
+        "stage5_reference_seed13_conll2003",
+        "stage5_reference_seed13_scierc",
+        "stage5_reference_seed13_wnut17",
+        "stage5_reference_seed13_fewnerd"
+      ],
+      "reason": "tiny-model synthetic validation accidentally registered; not an experiment"
+    },
+    {
+      "action": "removed_synthetic_status_events",
+      "count": 2,
+      "run_ids": [
+        "stage5_residual_ablation_seed13",
+        "stage6_consolidation_seed13"
+      ],
+      "reason": "status events from validation-only runs that were never registered"
+    }
+  ]
+}

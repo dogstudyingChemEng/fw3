@@ -1,0 +1,362 @@
+{
+  "created_at_local": "2026-12-02T18:42:39+08:00",
+  "status": "passed",
+  "scope": "Planning arithmetic, old result regression, input identity, weights/val availability, and document links only; no new GPU experiments",
+  "checks": [
+    {
+      "name": "EXPERIMENT_PLAN_version_identical",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "EXPERIMENT_TRACKER_version_identical",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "core_budget",
+      "passed": true,
+      "detail": {
+        "models": 155,
+        "steps": 42000,
+        "dev_rows": 152712,
+        "test_rows": 103608,
+        "total_rows": 256320
+      }
+    },
+    {
+      "name": "full_mode_budget",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "candidate_weight_2026_L3",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "candidate_val_2026_L3",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "candidate_weight_3407_L3",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "candidate_val_3407_L3",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "candidate_weight_123_H1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "candidate_val_123_H1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "candidate_weight_123_L3",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "candidate_val_123_L3",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "candidate_weight_3407_H1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "candidate_val_3407_H1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "candidate_weight_13_H1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "candidate_val_13_H1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "candidate_weight_42_H1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "candidate_val_42_H1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "old_violation_regression_F2",
+      "passed": true,
+      "detail": [
+        29,
+        43
+      ]
+    },
+    {
+      "name": "old_violation_regression_F2-src0",
+      "passed": true,
+      "detail": [
+        29,
+        43
+      ]
+    },
+    {
+      "name": "old_violation_regression_V",
+      "passed": true,
+      "detail": [
+        5,
+        17
+      ]
+    },
+    {
+      "name": "old_violation_regression_V2",
+      "passed": true,
+      "detail": [
+        3,
+        14
+      ]
+    },
+    {
+      "name": "old_violation_regression_P",
+      "passed": true,
+      "detail": [
+        2,
+        12
+      ]
+    },
+    {
+      "name": "old_violation_regression_O-P",
+      "passed": true,
+      "detail": [
+        0,
+        8
+      ]
+    },
+    {
+      "name": "old_violation_regression_I3",
+      "passed": true,
+      "detail": [
+        0,
+        21
+      ]
+    },
+    {
+      "name": "local_link:EXPERIMENT_TRACKER_20261202_183134.md:EXPERIMENT_PLAN_20261202_183134.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "local_link:EXPERIMENT_TRACKER.md:EXPERIMENT_PLAN_20261202_183134.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "local_link:README.md:EXPERIMENT_PLAN.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "local_link:README.md:EXPERIMENT_TRACKER.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "local_link:README.md:PLAN_REVIEW.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "local_link:README.md:../../artifacts/supplement_20261201_v1/FINAL_EXPERIMENT_REPORT.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "input_unchanged:peer_review_report.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "input_unchanged:codex-clipboard-2bcf7061-773b-4fa2-90f6-2ea634025274.png",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "input_unchanged:codex-clipboard-1063ba50-d79f-4419-b8cd-5e0296c87458.png",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "input_unchanged:codex-clipboard-c4183959-3bfe-4fc0-97b8-9c2cec3eeb7c.png",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "input_unchanged:codex-clipboard-b3ca746c-761f-4165-97f3-f561c963a12b.png",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "input_unchanged:codex-clipboard-f11e7faa-ab97-458d-8e16-1aaf2383d520.png",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "input_unchanged:codex-clipboard-e1b22515-66eb-4bb3-8ade-caf2797c0b8d.png",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "input_unchanged:codex-clipboard-87075712-75fb-4f31-8ff3-5bbce1754bd9.png",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "input_unchanged:codex-clipboard-b659e7ff-d69f-44d4-997c-3fafbb68bb9b.png",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "input_unchanged:codex-clipboard-3228c9e6-18ab-49f3-952b-b0cf19b6e440.png",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "input_unchanged:codex-clipboard-b98ecaf3-c13f-4d41-af15-d77c51ac33a5.png",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "input_unchanged:protocol.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "input_unchanged:m0_frozen.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "input_unchanged:crossner_manifest.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "input_unchanged:fewnerd_manifest.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "input_unchanged:test_freeze.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "input_unchanged:test_freeze.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "input_unchanged:summary.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "input_unchanged:summary.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "input_unchanged:cost_ledger.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "input_unchanged:FINAL_EXPERIMENT_REPORT.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "input_unchanged:FINAL_AUDIT_STATUS.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "input_unchanged:EXPERIMENT_PLAN_20261201_182352.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "input_unchanged:EXPERIMENT_PLAN_20261201_224259.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "input_unchanged:EXPERIMENT_PLAN.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "input_unchanged:EXPERIMENT_TRACKER.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "input_unchanged:decisions.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "input_unchanged:merges.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "input_unchanged:span_metrics.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "input_unchanged:论文初稿_模式重叠感知的增量实体抽取参数管理.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "input_unchanged:实验总结报告_给导师_20261201.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "audited_paper_unchanged:论文初稿_模式重叠感知的增量实体抽取参数管理.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "audited_paper_unchanged:实验总结报告_给导师_20261201.md",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "document_sha256": {
+    "EXPERIMENT_PLAN_20261202_183134.md": "4e6de2d356935d11a2dfeeea866ba53b861bb95c3da96b3e06cc1b4ec1063610",
+    "PLAN_REVIEW.md": "2bbce82a825e49ab54d56f7bc56e03fd4c58e8409633f47f5df3f43b38a73e23",
+    "EXPERIMENT_TRACKER_20261202_183134.md": "b704d5f0ac5f7d24324eaeeb0605e97d19f50c498c8e9fbac334e690ef439d2b",
+    "EXPERIMENT_PLAN.md": "4e6de2d356935d11a2dfeeea866ba53b861bb95c3da96b3e06cc1b4ec1063610",
+    "EXPERIMENT_TRACKER.md": "b704d5f0ac5f7d24324eaeeb0605e97d19f50c498c8e9fbac334e690ef439d2b",
+    "README.md": "4fa8bb7a73429060d0868bd61c4fcc254d0d868181c6ee51ef366fe474783c3d"
+  }
+}

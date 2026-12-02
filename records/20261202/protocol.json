@@ -1,0 +1,128 @@
+{
+  "model_path": "<LOCAL_MODEL_DIR>/Llama-3.2-1B",
+  "alpha": 16.0,
+  "dropout": 0.05,
+  "lr": 0.0002,
+  "train_batch": 8,
+  "max_length": 384,
+  "max_new_tokens": 160,
+  "eval_batch": 256,
+  "crossner_steps": 200,
+  "fewnerd_steps": 300,
+  "residual_steps": 150,
+  "crossner_seeds": [
+    13,
+    42,
+    123
+  ],
+  "fewnerd_seeds": [
+    13,
+    42,
+    123,
+    2026,
+    3407
+  ],
+  "data_seed": 20261201,
+  "b1_mode": "matched_only",
+  "allowed_gpus": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "epsilon": 0.05,
+  "delta": 0.02,
+  "source_val_threshold": 0.97,
+  "plan_version": "20261202_184912",
+  "status": "m0_frozen",
+  "b1_gpu_hour_limit": null,
+  "fewnerd_dedup": "exclude_all_cross_split_normalized_text_groups; within_split_keep_first; preserve_tokens",
+  "generation_metric_source": "scfc_lora/span_metrics.py",
+  "package_format": 1,
+  "inference_batch_candidates": [
+    256
+  ],
+  "parallelism_policy": "All physical GPUs 0–3, including busy GPUs and co-located workers, admitted by remaining memory and measured peaks; preserve existing processes",
+  "resource_authorization": "User explicitly authorized all GPUs and maximizing memory utilization",
+  "source_svd_method": "thin_qr_fp32",
+  "resource_admission": "current_free >= observed_peak + margin; shared busy GPUs and multiple workers allowed",
+  "generation_batch_note": "Original formal batch256 retained; new smoke used only to check engineering throughput",
+  "attention_backend": "sdpa",
+  "worker_peak_mib": 15360,
+  "worker_margin_mib": 1024,
+  "old_campaign": "artifacts/supplement_20261201_v1",
+  "rank_sweep": {
+    "crossner": [
+      2,
+      4,
+      5
+    ],
+    "fewnerd": [
+      2,
+      4
+    ]
+  },
+  "dare_drop_rates": [
+    0.1,
+    0.3,
+    0.5,
+    0.7
+  ],
+  "dare_lambdas": [
+    0.5,
+    1,
+    2
+  ],
+  "dare_output_ranks": [
+    8,
+    16,
+    18
+  ],
+  "dare_r8_fixed": {
+    "drop_rate": 0.5,
+    "lambda": 1
+  },
+  "delta_grid": [
+    0,
+    0.01,
+    0.02,
+    0.03,
+    0.05
+  ],
+  "tau_grid": [
+    0.1,
+    0.15,
+    0.2,
+    0.25,
+    0.3,
+    0.4
+  ],
+  "bootstrap_reps": 10000,
+  "bootstrap_seed": 20261202,
+  "extensions_excluded": [
+    "X1",
+    "X2",
+    "X3"
+  ],
+  "expected_new_training_models": 155,
+  "expected_new_training_steps": 42000,
+  "expected_new_dev_rows": 152712,
+  "expected_new_test_rows": 103608,
+  "execution_authorization": "User active goal 完成新的实验计划; all physical GPUs 0-3 including busy/co-located workers if memory fits; preserve external processes",
+  "retry_rule": "same numerical protocol; archive failed unit before whole-unit regeneration on another GPU; no mixing partial output paths",
+  "stage_peak_mib": {
+    "rank-train": 12288,
+    "rank-test": 15360,
+    "dare-build": 2048,
+    "dare-dev": 15360,
+    "dare-test": 15360,
+    "gap-test": 15360
+  },
+  "svd_driver": "gesvd",
+  "_record_export": {
+    "source": "artifacts/review_supplement_20261202_v1/protocol.json",
+    "source_sha256": "4dbf51dc9b15d7567376211ab81e2e5af05de9ee319d6593a56d3ff4e7995872",
+    "view": "selected aggregate/statistical fields; raw inputs and bulk hash/path inventories omitted",
+    "not_a_raw_reproducibility_archive": true
+  }
+}
