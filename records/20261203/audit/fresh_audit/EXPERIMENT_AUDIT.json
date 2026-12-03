@@ -1,0 +1,273 @@
+{
+  "audit_skill": "experiment-audit",
+  "verdict": "WARN",
+  "overall_verdict": "WARN",
+  "integrity_status": "warn",
+  "deterministic_evidence_checks": "PASS",
+  "reason_code": "qualified_postreview_scope_and_precision_confound",
+  "summary": "Requested terminal audit complete. No GT fabrication, self-normalization, phantom results or numeric mismatches found. Retain exposed-test/n=3/dense precision limits and provisional native-Codex assurance.",
+  "review_scope_complete": true,
+  "reviewer_call_completed": true,
+  "review_completed": true,
+  "review_positive": false,
+  "review_status": "completed",
+  "scope_status": "complete",
+  "scope_definition": "Both registered followup experiments, cited historical raw comparisons, final report/CSV/figures, failure/resource records and corrected cost summary.",
+  "generated_at": "2026-12-02T19:49:15.599279+00:00",
+  "date": "2026-12-03",
+  "timezone": "Asia/Shanghai",
+  "auditor": "fresh native Codex; requested gpt-6-astra/ultra, actual backend identity unreported",
+  "agent_task": "/root/followup_integrity_audit",
+  "agent_id": null,
+  "verdict_id": "/root/followup_integrity_audit/terminal",
+  "reviewer_backend": "codex",
+  "reviewer_tool": "collaboration.spawn_agent with same-session continuations",
+  "requested_model": "gpt-6-astra",
+  "requested_effort": "ultra",
+  "requested_reviewer_model": "gpt-6-astra",
+  "reviewer_model": null,
+  "reported_reviewer_model": null,
+  "actual_model": null,
+  "actual_effort": null,
+  "reviewer_reasoning": null,
+  "reviewer_model_source": "unknown; native transport exposed task names, not verified backend identity",
+  "executor_model": null,
+  "executor_family": null,
+  "reviewer_family": null,
+  "review_independence": "same-family",
+  "review_independence_basis": "Conservative assurance class for the host default Codex route; actual backend identity not independently verified.",
+  "independence_verified": false,
+  "acceptance_status": "provisional",
+  "helper_status": "unavailable",
+  "trace_location_reason": "Authorized write boundary is this auditor directory.",
+  "evaluation_type": "real_gt",
+  "checks": {
+    "gt_provenance": {
+      "status": "PASS",
+      "evaluation_type": "real_gt",
+      "details": "15 original BIO files/5327 examples/31187 entities match frozen manifest. All 180 referenced evaluation cells/82131 rows independently checked for GT, raw JSON parsing and both principal metrics; full per-type/auxiliary checks cover formal 65 and historical I8/same-rank 45 cells.",
+      "evidence": [
+        "scfc_lora/supplement/data.py:50",
+        "scfc_lora/supplement/data.py:91",
+        "scfc_lora/supplement/runtime.py:370",
+        "data_metric/final_results.json",
+        "old_same_rank_raw_final.json",
+        "dense_comparisons_partial_final.json"
+      ]
+    },
+    "score_normalization": {
+      "status": "PASS",
+      "details": "Same-seed, same-domain I8 denominator, raw F1 retained, no own-max scaling or clipping above one; all 150 method/seed/domain/metric rows and eight n=3 paired t summaries independently agree.",
+      "evidence": [
+        "scfc_lora/review_supplement/analysis.py:52",
+        "scfc_lora/review_supplement/reporting.py:242",
+        "scfc_lora/review_followup/reporting.py:26",
+        "final_summary_checks.json"
+      ]
+    },
+    "result_existence": {
+      "status": "PASS",
+      "details": "30 complete independent models/6000 steps, 65 complete evaluation cells/29883 formal generations, 18 successful registered jobs. Source/candidate/freeze/package/metric identities and CSV/report/figure figures agree. Frozen file sets 38/1005/87 all match.",
+      "evidence": [
+        "scfc_lora/review_followup/alpha.py:90",
+        "scfc_lora/review_followup/dense.py:470",
+        "training_checks_partial_final.json",
+        "final_disclosure_checks.json"
+      ]
+    },
+    "dead_code": {
+      "status": "PASS",
+      "details": "Worker reaches actual serialized deployment evaluation, generate and compute_span_metrics; raw-output independent counts agree.",
+      "evidence": [
+        "scfc_lora/review_followup/worker.py:77",
+        "scfc_lora/review_followup/alpha.py:178",
+        "scfc_lora/review_followup/dense.py:456",
+        "scfc_lora/supplement/runtime.py:387"
+      ]
+    },
+    "scope": {
+      "status": "WARN",
+      "details": "Complete audit of qualified post-review experiments; historically exposed test and n=3 descriptive pairing, dev-selected dense candidates, simultaneous rank/precision/arithmetic changes. No new-holdout, universal-rank, equivalence or unique-cause conclusion.",
+      "evidence": [
+        "artifacts/followup_20261203_v1/FINAL_REPORT.md:7",
+        "artifacts/followup_20261203_v1/FINAL_REPORT.md:71",
+        "scfc_lora/review_followup/dense.py:37"
+      ]
+    },
+    "eval_type": "real_gt",
+    "evaluation_type": {
+      "status": "PASS",
+      "type": "real_gt",
+      "details": "Custom generative JSON entity_set/span_multiset, explicitly not the official BIO scorer. Dense split=val, alpha split=test; engineering isolated. Numerical p0 witness is not a dataset performance evaluation.",
+      "evidence": [
+        "scfc_lora/span_metrics.py:16",
+        "scfc_lora/span_metrics.py:20",
+        "artifacts/followup_20261203_v1/FINAL_REPORT.md:13"
+      ]
+    }
+  },
+  "coverage": {
+    "formal_models": 30,
+    "formal_training_steps": 6000,
+    "formal_dense_dev_units": 35,
+    "formal_dense_dev_rows": 14847,
+    "formal_alpha_test_units": 30,
+    "formal_alpha_test_rows": 15036,
+    "formal_total_generated_rows": 29883,
+    "historical_i8_test_units": 15,
+    "historical_same_rank_test_units": 30,
+    "historical_dense_comparison_dev_units": 70,
+    "unique_raw_cells_independently_checked": 180,
+    "unique_raw_rows_independently_checked": 82131,
+    "fp32_i8_sources": 15,
+    "saved_dense_packages_cpu_rebuilt": 7,
+    "dense_modules_cpu_rebuilt": 224,
+    "registered_dense_svd_calls": 96,
+    "registered_truncated_comparisons": 864,
+    "alpha_csv_rows": 150,
+    "dense_csv_rows": 28,
+    "p0_module_csv_rows": 96,
+    "figure_scalar_points_checked": 66,
+    "frozen_file_counts": [
+      38,
+      1005,
+      87
+    ]
+  },
+  "costs": {
+    "formal_worker_seconds": 8310.0142,
+    "failed_worker_seconds": 309.740774,
+    "engineering_worker_seconds": 72.43994,
+    "engineering_models": 3,
+    "engineering_completed_training_steps": 204,
+    "engineering_generated_rows": 350,
+    "failed_attempts": 6,
+    "recorded_completed_optimizer_steps_in_failed_records": 5,
+    "allocator_probe_worker_seconds_included_in_engineering": 44.536294,
+    "allocator_probe_inner_seconds_not_additive": 36.269455,
+    "environment_witness_seconds_outside_job_receipts": 8.33043,
+    "dense_svd_calls": 96,
+    "dense_svd_seconds_nested_in_build_time": 29.579070575768128,
+    "thin_qr_small_core_svd_calls_from_bound_code": 192,
+    "time_definition": "Per-worker wall time on shared GPUs; not exclusive device compute time, billable GPU-hours or campaign elapsed time."
+  },
+  "resolved_findings": [
+    {
+      "id": "R1",
+      "detail": "Final Markdown explicitly states historical test exposure and custom real_gt metrics, not official BIO scorer.",
+      "status": "resolved"
+    },
+    {
+      "id": "R2",
+      "detail": "Added independently checked formal/engineering/failure accounting and outside-receipt environment witness.",
+      "status": "resolved"
+    },
+    {
+      "id": "R3",
+      "detail": "Corrected allocator timing disclosure: inner timer is included in its wrapper receipt and must not be added again.",
+      "status": "resolved"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "claim": "Registered actual p=0 effective updates agree with TA within frozen tolerances.",
+      "impact": "supported"
+    },
+    {
+      "id": "C2",
+      "claim": "Registered untruncated dense dev diagnostics do not show marked recovery.",
+      "impact": "needs_qualifier",
+      "qualifier": "Historical dev-selected candidates and different precision/arithmetic paths; not pure causal attribution."
+    },
+    {
+      "id": "C3",
+      "claim": "Fixed-alpha/r I2/I4 here still do not achieve entity-set all-domain success for all three seeds.",
+      "impact": "needs_qualifier",
+      "qualifier": "These ranks, data, model, training protocol and exposed historical test only."
+    },
+    {
+      "id": "C4",
+      "claim": "Fresh confirmation, universal low-rank impossibility, equivalence or unique truncation/failure mechanism.",
+      "impact": "unsupported",
+      "asserted_by_final_author_report": false
+    }
+  ],
+  "remaining_action_items": [],
+  "limitations": [
+    "No GPU training/inference or full dense SVD rerun by auditor.",
+    "No independent token-ID decoding or tokenizer-length replay.",
+    "No remote-upstream raw-data byte certification or independent runtime base-weight identity attestation.",
+    "Native semantic assurance stays provisional with unreported actual backend identity.",
+    "Declared exposed-test/n=3 and dense precision/arithmetic confounds remain."
+  ],
+  "visual_review": {
+    "completed": true,
+    "opened_png_files": [
+      "alpha_minimum_recovery.png",
+      "dense_dev_comparison.png"
+    ],
+    "findings": "Labels, legends, thresholds, pairing, visible points and numeric plot-data mapping agree; no material clipping or deceptive conflation observed. PNG/PDF/SVG hashes and source-script provenance match."
+  },
+  "audit_artifact_hashes": {
+    "001-preflight.request.json": "fe78ea7778f5ce4ff1ea4bb16f4d840d53c006e042ad24a0c68d495905041545",
+    "verify_training_terminal.py": "b3a9bb4f28d7009e2cbfa12f23fd25b04f48b10b5102ac001ea89898f891b706",
+    "compute_cost_ledger.py": "dd4435d40fb4468ace04d5dd3d056a7cd2e60ce06f31f8562f45810da89f2540",
+    "003-data_metric.request.json": "39dfdcac9bdea85dc2e172e4b00b801ffd3ce12a0a364d38960aacb96cad3521",
+    "old_same_rank_raw_final.json": "a8d27a8716e3d2e89e759b9a67d2e144c3cce41f164d0e4ed3f1cee8e792ee0b",
+    "001-preflight.response.md": "ec302a144efa196ea88f12c03b40ed23557def1488fd4f44a4ee250c4aeae73b",
+    "final_disclosure_checks.json": "bf39d5e3c723ea8842d8c6359ef971a083591c33d3eb48beda4ce696d00dd5ac",
+    "compute_cost_ledger_preflight.json": "56fab85852f8d2c7d27c5efc9d4cf13954ef7689cbb00869bae7c7177fc39c04",
+    "verify_final_disclosures.py": "bc126b5c095ff8fe21f746573e6d8d6743421ba6d5b7954212a6eb8d921342e4",
+    "verify_old_same_rank_raw.py": "077caa527ebe4b8b7a27485b3484d63eb67339e6b35915c418fd4d7ea7246802",
+    "run.meta.json": "f7851f92c88d6d11ae8415206c29951d9394c4630538f5abf61f747dbac2b821",
+    "003-data_metric.meta.json": "12ae6a4bbfb2f64eabcd3133ee2cc34523e73d8155f2b7f28ace9241881df973",
+    "003-data_metric.response.md": "27e770a6baf4cfdff86531a5b1b1761f2a80f05ca7ff29a106eafc44ef7a3732",
+    "compute_cost_ledger_final.json": "79654d4b15839aefc124f23a8b90c8cad6d3d9948f5fb99c5c651a865aff4422",
+    "002-reporting.request.json": "22f62033703d3eb8f10a96f6913195f6e20b57eca0b03a35efb8a0ee786cf219",
+    "EXPERIMENT_AUDIT.md": "75779c0ab7d17187e3a2380164edfdfe66c80f00d27da1e7cd8aac8c598347bf",
+    "training_checks_partial_final.json": "000dd2dee30e04a152ed4330036d1346d7d23855112c3c30e4652db9819754e2",
+    "verify_final_summaries.py": "74d48d2fc87a13159a5cafd09fb6d378d346bb0043c9584a89f368415f5d1c8c",
+    "dense_comparisons_partial_final.json": "4047b949b4737a5027632a042b394bac3b13f03933d3079cbd9a01e412b09c0e",
+    "verify_dense_comparisons.py": "9016b43300124d96f06b1a89dda6df87b65b189e6fe450391f60d83203f25cbf",
+    "independent_preflight_checks.py": "d30ff15416a092c0c93d5efc0295ed272930f6a43b7753c4bc750d04d7e9bade",
+    "002-reporting.meta.json": "1280e0c8d53da420337dfbf974924196d5b688aebc5125911ea571e3a5114ae2",
+    "final_summary_checks.json": "fde26eb9e1b9dbcaa18bf8a22bf94c5ceb499abdb513b3b7e1c59351ee89b071",
+    "002-reporting.response.md": "6524e257d6d1ae882dc699e8afdf221a8cd5a8f559cb2b00fde3eee13fa3e2ef",
+    "PREFLIGHT_REVIEW.md": "ec302a144efa196ea88f12c03b40ed23557def1488fd4f44a4ee250c4aeae73b",
+    "001-preflight.meta.json": "dce77b0df9aa7fc667a2c112d5e6aa839d847ea9304f92c1d7e499e285720306",
+    "independent_preflight_checks.json": "19b6253f4df69d556a83c0efbd5655776591e8b7d385b6ea68c695cb07fcd4b3",
+    "reporting/cost_continuation_results.json": "99a72721838478c975c25b09d32aec10f0efa28b4790b919bf6fc9364988df14",
+    "reporting/reviewer_metadata.json": "df5dfcce6c354b465204bd180a2c3523ae788772e88ce73eb69e11c406e4fbfd",
+    "reporting/cost_final_before_disclosure_fix.json": "24a1d99f36322def0b6c0a279c93bf27707c724c88f4cd0384e0b4bb455c98a4",
+    "reporting/FINAL_COST_REVIEW.md": "7541a071bc9c01da1fb80b6bec39e304df2f0ad3149f42a4fb3a11a73de1aa02",
+    "reporting/cost_final_results.json": "af1e4db00da9c1d10ebd2b98f10fbf731aaeb8665d24a03e672c439337de145b",
+    "reporting/recompute_cost_continuation.py": "d8eaa02ce42a229eff32cc6f90ce53c613919b700ab98a57ed0f5284362c0724",
+    "reporting/recomputation.json": "2da326b4ecfd72af5b889ff8f8117b5ee23b3232d19dd912279eeed222e26f6b",
+    "reporting/recompute_reporting.py": "06bd7d6b06d210abde2eaadc8080ca28efed48c3b9037d3af8a96fc3474e5721",
+    "reporting/REVIEW.md": "6524e257d6d1ae882dc699e8afdf221a8cd5a8f559cb2b00fde3eee13fa3e2ef",
+    "data_metric/preflight_recompute.py": "1c953b20bda734f586035d7e17811de6414e8ba0d7e03edfff2123949be0c883",
+    "data_metric/partial_final_snapshot_continuity.json": "7a382cbc7bb1f7ff45d48fc26a1a82ab7b7eedc0a885c6c83e28150d22fd5578",
+    "data_metric/preflight_metadata.json": "d48596fbb386ec073c64386ee7d4199cfbecd8c8b01a376c36c109e548b2a018",
+    "data_metric/final_results.json": "9b03f017b7b8f7b1882dc5a330319de2a01412c6d61a5dc667c65cd2a59654bb",
+    "data_metric/independent_recompute.py": "0e3fb04f30e9896f1e58c1ef1b033f290c66fe9346c1631edcc95090b5f815e1",
+    "data_metric/independent_results.json": "9079aca3b8bc34d8e7f9b6f374cbff001a9dc11e25bff61f8611909e1a3bf948",
+    "data_metric/FINAL_REVIEW.md": "d8526cad9b28be20c112155c35e236fcf05031f3ab8e34748af9a95a70b13e28",
+    "data_metric/preflight_results.json": "9079aca3b8bc34d8e7f9b6f374cbff001a9dc11e25bff61f8611909e1a3bf948",
+    "data_metric/metadata.json": "d44b0988961ce14ae83557f93177966e701dfb9a55270cbf989b217e9bbcecd5",
+    "data_metric/preflight_REVIEW.md": "27e770a6baf4cfdff86531a5b1b1761f2a80f05ca7ff29a106eafc44ef7a3732",
+    "data_metric/partial_final_metadata.json": "a32474215d71314103b66099f31d423877e68f9ccff33f289276a47c0da894ad",
+    "data_metric/PARTIAL_FINAL_REVIEW.md": "073b8c0e75031e9d5d9e6fbb5f8d4642a40b7251d67850ed28554d7108e4ffbf",
+    "data_metric/final_snapshot_continuity.json": "a77287b714c7882bfe9f7e01bd2823bd14209b020ab16d3648e8ef733ea139c5",
+    "data_metric/partial_final_results.json": "d9b152902eb1f1468941b2c61a718135df8d2f87a732aabb7e5fb0a98b62745e",
+    "data_metric/final_recompute.py": "37bbec22ed7b602e1a930ee9c18a626df80d6fdd464e5c8c7d8af7ac40783dee",
+    "data_metric/final_metadata.json": "d44b0988961ce14ae83557f93177966e701dfb9a55270cbf989b217e9bbcecd5",
+    "data_metric/REVIEW.md": "d8526cad9b28be20c112155c35e236fcf05031f3ab8e34748af9a95a70b13e28"
+  },
+  "_record_export": {
+    "source": "artifacts/followup_20261203_v1/audit/fresh_audit/EXPERIMENT_AUDIT.json",
+    "source_sha256": "2325af583243b0da08579043aef3f71dde2e6e7db6c461ca4e55fb192145385d",
+    "view": "selected aggregate/statistical fields; raw inputs and bulk hash/path inventories omitted",
+    "not_a_raw_reproducibility_archive": true
+  }
+}

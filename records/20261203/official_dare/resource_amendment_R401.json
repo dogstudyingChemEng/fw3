@@ -1,0 +1,19 @@
+{
+  "id": "R401",
+  "reason": "GPU2 context/non-PyTorch overhead makes runtime free+own_reserved smaller than outer nvidia-smi admission; no inference row generated",
+  "old_peak_mib": 12800,
+  "new_peak_mib": 12288,
+  "margin_mib": 1024,
+  "batch_size": 256,
+  "numerical_changes": false,
+  "failed_attempt": "dev_42_p0_attempt1",
+  "replacement_attempt": "dev_42_p0_attempt2",
+  "gpu": 2,
+  "observed_prior_peak_reserved_mib": 11696,
+  "_record_export": {
+    "source": "artifacts/official_dare_20261203_v1/resource_amendment_R401.json",
+    "source_sha256": "81002081d6bef37589328ed0cf79f006fb8479333af197f7c310552d944e41f4",
+    "view": "explicit aggregate field projection",
+    "not_a_raw_reproducibility_archive": true
+  }
+}

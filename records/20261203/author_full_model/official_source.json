@@ -1,0 +1,15 @@
+{
+  "commit": "6d49ad96fd69c92013654b837041b868aa806564",
+  "file_sha256": {
+    "utils/utils.py": "a983ee6d7c7e878e0cbcd232c8b2fd726e1ff97f60dd76aa055595d264f51752",
+    "model_merging_methods/task_vector.py": "20a1d2786481784e5d8ea06dcbd78ff4db4adb5320f2909b3cea66d1ccd7b658",
+    "model_merging_methods/mask_weights_utils.py": "244900c53b932d6e64c595878cbfc604a81c6d4ff335dfc511b2544d043b8fcf",
+    "model_merging_methods/merging_methods.py": "52514c89240395712b2b3f3b0cbc2cbc8c127ff1a1704120ffe97a03d0d7063d"
+  },
+  "_record_export": {
+    "source": "artifacts/author_full_model_20261203_v1/official_source.json",
+    "source_sha256": "db54da9be57c89ca3433b2298dacff388b85860979b189082fdc178332a23df2",
+    "view": "explicit aggregate field projection",
+    "not_a_raw_reproducibility_archive": true
+  }
+}

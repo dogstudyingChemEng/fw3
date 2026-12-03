@@ -1,0 +1,30 @@
+{
+  "status": "complete",
+  "formal_candidates": 15,
+  "formal_eval_units": 75,
+  "formal_generated_rows": 31815,
+  "discarded_generated_rows": 512,
+  "training_steps": 0,
+  "upstream_commit": "6d49ad96fd69c92013654b837041b868aa806564",
+  "gpu_ids_used": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "gpu_worker_elapsed_seconds_sum": 4466.169071,
+  "wall_clock_seconds": 939.265319,
+  "peak_allocated_mib": 8066.14306640625,
+  "peak_reserved_mib": 11696.0,
+  "interpretation": "Wall clock covers GPU-worker stage only, excluding CPU merge preparation. Worker elapsed sum includes resource waits and terminated attempts; co-located busy GPUs make it different from exclusive GPU-hours. No new training or SVD was performed.",
+  "worker_attempts": {
+    "completed": 15,
+    "failed": 3
+  },
+  "_record_export": {
+    "source": "artifacts/official_dare_20261203_v1/cost_summary.json",
+    "source_sha256": "026e5a18837a41ba5639593c3c83b9b5fe9d2b19a6f192563b27cda9335fed1c",
+    "view": "explicit aggregate field projection",
+    "not_a_raw_reproducibility_archive": true
+  }
+}

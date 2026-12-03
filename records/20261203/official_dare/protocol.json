@@ -1,0 +1,147 @@
+{
+  "experiment_id": "official_dare_20261203_v1",
+  "seeds": [
+    13,
+    42,
+    123
+  ],
+  "scene_order": [
+    "ai",
+    "literature",
+    "music",
+    "politics",
+    "science"
+  ],
+  "candidates": {
+    "13": [
+      {
+        "name": "p0",
+        "drop_rate": 0.0,
+        "lambda_mean": 1.0,
+        "official_scaling": 0.2
+      },
+      {
+        "name": "p0p01",
+        "drop_rate": 0.01,
+        "lambda_mean": 1.0,
+        "official_scaling": 0.2
+      },
+      {
+        "name": "p0p05",
+        "drop_rate": 0.05,
+        "lambda_mean": 1.0,
+        "official_scaling": 0.2
+      },
+      {
+        "name": "p0p1",
+        "drop_rate": 0.1,
+        "lambda_mean": 1.0,
+        "official_scaling": 0.2
+      },
+      {
+        "name": "p0p5",
+        "drop_rate": 0.5,
+        "lambda_mean": 1.0,
+        "official_scaling": 0.2
+      }
+    ],
+    "42": [
+      {
+        "name": "p0",
+        "drop_rate": 0.0,
+        "lambda_mean": 1.0,
+        "official_scaling": 0.2
+      },
+      {
+        "name": "p0p01",
+        "drop_rate": 0.01,
+        "lambda_mean": 1.0,
+        "official_scaling": 0.2
+      },
+      {
+        "name": "p0p05",
+        "drop_rate": 0.05,
+        "lambda_mean": 1.0,
+        "official_scaling": 0.2
+      },
+      {
+        "name": "p0p1",
+        "drop_rate": 0.1,
+        "lambda_mean": 1.0,
+        "official_scaling": 0.2
+      },
+      {
+        "name": "p0p3",
+        "drop_rate": 0.3,
+        "lambda_mean": 1.0,
+        "official_scaling": 0.2
+      }
+    ],
+    "123": [
+      {
+        "name": "p0",
+        "drop_rate": 0.0,
+        "lambda_mean": 1.0,
+        "official_scaling": 0.2
+      },
+      {
+        "name": "p0p01",
+        "drop_rate": 0.01,
+        "lambda_mean": 1.0,
+        "official_scaling": 0.2
+      },
+      {
+        "name": "p0p05",
+        "drop_rate": 0.05,
+        "lambda_mean": 1.0,
+        "official_scaling": 0.2
+      },
+      {
+        "name": "p0p1",
+        "drop_rate": 0.1,
+        "lambda_mean": 1.0,
+        "official_scaling": 0.2
+      },
+      {
+        "name": "p0p3",
+        "drop_rate": 0.3,
+        "lambda_mean": 1.0,
+        "official_scaling": 0.2
+      }
+    ]
+  },
+  "upstream_commit": "6d49ad96fd69c92013654b837041b868aa806564",
+  "mask_seed": 0,
+  "merge_device": "cpu",
+  "merge_dtype": "float32",
+  "eval_batch": 256,
+  "max_length": 384,
+  "max_new_tokens": 160,
+  "expected_dev_rows": 31815,
+  "expected_evaluation_units": 75,
+  "expected_candidates": 15,
+  "training_steps": 0,
+  "worker_peak_mib": 12800,
+  "worker_margin_mib": 1024,
+  "allowed_gpus": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "resource_policy": "busy cards and concurrent jobs allowed if memory fits; preserve external processes",
+  "statistical_status": "postreview_full_dev_diagnostic; no_test_evaluation_or_new_selection",
+  "representation": "zero_reference_full_32_parameter_carriers; FP32 CPU effective LoRA deltas",
+  "forward": "untruncated FP32 additive dense update on BF16 base; no base fusion",
+  "randomness": "author native CPU Bernoulli; seed0 reset per candidate; source then sorted module order",
+  "selection": "fixed common small-p grid plus union of historical r16/r18 selected p; lambda_mean1 fixed",
+  "created_at_utc": "2026-12-03T03:02:02.774607+00:00",
+  "base_model_name": "Llama-3.2-1B",
+  "resource_amendment": "resource_amendment_R401.json and resource_amendment_R402.json; resource caps and occupancy-based rescheduling only, numerical protocol unchanged",
+  "_record_export": {
+    "source": "artifacts/official_dare_20261203_v1/protocol.json",
+    "source_sha256": "01cbc4d3954677bc4217c0d91240634eef9759107e1f9fcd770af396886000db",
+    "view": "explicit aggregate field projection",
+    "not_a_raw_reproducibility_archive": true
+  }
+}

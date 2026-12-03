@@ -1,6 +1,7 @@
 """Export an explicit, data-free review bundle from local experiment artifacts.
 
 Run from any directory: python scripts/export_review_records.py [--output records]
+Add --include-followup only after the December 3 summaries, figures and audit finish.
 This does not train, infer, access the network, or modify source artifacts.
 JSON exports are documented summary views, not copies of the raw audit archive.
 """
@@ -21,6 +22,7 @@ from urllib.parse import unquote
 ROOT = Path(__file__).resolve().parents[1]
 OLD = Path("artifacts/supplement_20261201_v1")
 NEW = Path("artifacts/review_supplement_20261202_v1")
+FOLLOWUP = Path("artifacts/followup_20261203_v1")
 PLAN = Path("refine-logs/peer_review_20261202")
 DATA_KEYS = {
     "tokens",
@@ -32,6 +34,10 @@ DATA_KEYS = {
     "parsed_predictions",
     "example_id",
     "raw_text",
+}
+FOLLOWUP_DATA_KEYS = DATA_KEYS | {
+    "text", "gold_entities", "parsed_prediction", "example_ids", "sample_id", "sample_ids",
+    "train_examples", "val_examples", "test_examples", "generated_text", "predictions",
 }
 HEAVY_KEYS = {
     "input_sha256",
@@ -57,15 +63,15 @@ def select(value, keys):
     return {key: value[key] for key in keys if key in value}
 
 
-def assert_no_examples(value, trail=""):
+def assert_no_examples(value, trail="", *, forbidden=DATA_KEYS):
     if isinstance(value, dict):
         for key, item in value.items():
-            if key in DATA_KEYS:
+            if key in forbidden:
                 raise ValueError(f"Dataset/sample field in export: {trail}/{key}")
-            assert_no_examples(item, f"{trail}/{key}")
+            assert_no_examples(item, f"{trail}/{key}", forbidden=forbidden)
     elif isinstance(value, list):
         for item in value:
-            assert_no_examples(item, trail)
+            assert_no_examples(item, trail, forbidden=forbidden)
 
 
 def scrub(value):
@@ -89,6 +95,43 @@ def scrub(value):
 
 
 def summary_view(kind, value):
+    if kind == "followup_alpha":
+        result = select(value, ("kind", "status", "split", "threshold", "seeds", "scenes",
+                                "methods", "new_models", "new_training_steps", "new_generated_rows",
+                                "aggregate", "paired_descriptive_comparisons", "interpretation"))
+        result["per_seed"] = {
+            seed: {method: select(row, ("status", "origin", "training_protocol", "metrics"))
+                   for method, row in methods.items()}
+            for seed, methods in value["per_seed"].items()
+        }
+        return result
+    if kind == "followup_dense":
+        result = select(value, ("kind", "status", "split", "seeds", "scenes",
+                                "dense_candidate_seed_units", "new_generated_rows",
+                                "p0_numerical_witness_passed", "precision_caveat", "scope"))
+        result["per_seed"] = {}
+        for seed, group in value["per_seed"].items():
+            candidates = {}
+            for name, row in group["candidates"].items():
+                record = select(row, ("config", "macro_f1", "diagnostic_file_bytes",
+                                      "diagnostic_payload_bytes"))
+                record["per_scene"] = {scene: select(unit, ("samples", "metrics"))
+                                       for scene, unit in row["per_scene"].items()}
+                record["low_rank_comparisons"] = {
+                    rank: select(comparison, ("candidate", "macro_f1", "dense_minus_low_rank_macro_f1",
+                                               "dense_minus_low_rank_per_scene"))
+                    for rank, comparison in row["low_rank_comparisons"].items()
+                }
+                candidates[name] = record
+            result["per_seed"][seed] = {"candidates": candidates,
+                                         "numerical": group["numerical"], "samples": group["samples"]}
+        return result
+    if kind == "followup_cost":
+        return select(value, ("status", "expected_formal", "formal", "engineering", "preserved_failures",
+                              "completed_worker_elapsed_seconds", "timing_definition", "receipt_states"))
+    if kind == "followup_figure":
+        return select(value, ("schema_version", "seeds", "scenes", "threshold", "alpha", "dense",
+                              "alpha_sampling_unit", "dense_sampling_unit", "scope"))
     if kind == "rank":
         result = select(value, ("kind", "status", "threshold", "split", "limitations"))
         result["datasets"] = {
@@ -224,7 +267,90 @@ def summary_view(kind, value):
     return value
 
 
-def sources():
+def followup_sources():
+    """Explicit December 3 allowlist; never discover files by walking artifacts."""
+    files = {}
+
+    def add(name, kind):
+        files[FOLLOWUP / name] = (Path("20261203") / name, kind)
+
+    for name in ("FINAL_REPORT.md", "EXPERIMENT_PLAN.md", "EXPERIMENT_TRACKER.md"):
+        add(name, "markdown")
+    add("cost_summary.json", "followup_cost")
+    add("protocol.json", "json")
+    add("summary/alpha_control.json", "followup_alpha")
+    add("summary/dense_diagnostics.json", "followup_dense")
+    for name in ("alpha_scenes.csv", "dense_comparisons.csv", "p0_numerical_modules.csv"):
+        add(f"summary/{name}", "csv")
+    for stem in ("alpha_minimum_recovery", "dense_dev_comparison"):
+        for extension in ("pdf", "svg", "png"):
+            add(f"figures/{stem}.{extension}", "binary")
+    add("figures/followup_captions.md", "markdown")
+    add("figures/followup_plot_data.json", "followup_figure")
+    for extension, kind in (("md", "markdown"), ("json", "json")):
+        add(f"audit/fresh_audit/EXPERIMENT_AUDIT.{extension}", kind)
+    return files
+
+
+def validate_followup():
+    """Reject an unfinished bundle before creating or changing its output path."""
+    missing = [str(path) for path in followup_sources() if not (ROOT / path).is_file()]
+    if missing:
+        raise ValueError("Follow-up bundle is incomplete; missing required files: " + ", ".join(missing))
+    campaign = ROOT / FOLLOWUP
+    alpha = read(campaign / "summary/alpha_control.json")
+    dense = read(campaign / "summary/dense_diagnostics.json")
+    cost = read(campaign / "cost_summary.json")
+    protocol = read(campaign / "protocol.json")
+    for name, value in (("alpha_control", alpha), ("dense_diagnostics", dense), ("cost_summary", cost)):
+        if value.get("status") != "complete":
+            raise ValueError(f"Follow-up bundle is incomplete: {name}.status must be complete")
+    if (alpha.get("kind") != "followup_fixed_scaling_control" or alpha.get("split") != "test"
+            or dense.get("kind") != "postreview_dense_merge_diagnostic" or dense.get("split") != "val"
+            or protocol.get("experiment_id") != "followup_20261203_v1"):
+        raise ValueError("Follow-up summaries have different experiment/split identities")
+    expected = (protocol["expected_training_models"], protocol["expected_training_steps"],
+                protocol["expected_alpha_test_rows"] + protocol["expected_dense_dev_rows"])
+    observed = (cost["formal"]["completed_models"], cost["formal"]["completed_training_steps"],
+                cost["formal"]["completed_generated_rows"])
+    reported = (alpha["new_models"], alpha["new_training_steps"],
+                alpha["new_generated_rows"] + dense["new_generated_rows"])
+    if observed != expected or reported != expected:
+        raise ValueError("Follow-up completion counts disagree between protocol, costs and summaries")
+    audit = read(campaign / "audit/fresh_audit/EXPERIMENT_AUDIT.json")
+    if audit.get("review_scope_complete") is not True or audit.get("reviewer_call_completed") is not True:
+        raise ValueError("Follow-up audit must declare review_scope_complete=true and reviewer_call_completed=true")
+    verdict = audit.get("verdict", audit.get("overall_verdict", ""))
+    if not isinstance(verdict, str) or verdict.upper() not in {"PASS", "WARN", "FAIL"}:
+        raise ValueError("Follow-up terminal audit lacks an explicit PASS/WARN/FAIL verdict")
+    # Completion is not acceptance: preserve WARN/FAIL and scope exclusions verbatim.
+    manifest_path = campaign / "figures/followup_figures_manifest.json"
+    if not manifest_path.is_file():
+        raise ValueError(f"Follow-up figure provenance is missing: {manifest_path}")
+    manifest = read(manifest_path)
+    if manifest.get("status") != "complete":
+        raise ValueError("Follow-up figure manifest is incomplete")
+    for name in ("alpha_control", "dense_diagnostics"):
+        path = campaign / "summary" / f"{name}.json"
+        if manifest["provenance"]["summary_sha256"].get(str(path.resolve())) != sha(path.read_bytes()):
+            raise ValueError(f"Follow-up figures use a stale summary: {name}")
+    for source in followup_sources():
+        if source.parent == FOLLOWUP / "figures":
+            path = ROOT / source
+            if manifest["outputs_sha256"].get(path.name) != sha(path.read_bytes()):
+                raise ValueError(f"Follow-up figure output hash mismatch: {path.name}")
+    # Check every JSON view for forbidden sample fields before writing any old or new file.
+    for source, (_, kind) in followup_sources().items():
+        if source.suffix == ".json":
+            assert_no_examples(scrub(summary_view(kind, read(ROOT / source))), forbidden=FOLLOWUP_DATA_KEYS)
+        elif kind == "csv":
+            rows = csv.DictReader(io.StringIO((ROOT / source).read_text()))
+            assert_no_examples({key: None for key in rows.fieldnames or []}, forbidden=FOLLOWUP_DATA_KEYS)
+            if any("/home/" in str(row) for row in rows):
+                raise ValueError(f"Absolute path in follow-up numerical CSV: {source}")
+
+
+def sources(*, include_followup=False):
     files = {}
 
     def add(source, destination, kind):
@@ -314,10 +440,50 @@ def sources():
         "20261202/figures/VISUAL_REVIEW.md",
         "markdown",
     )
+    if include_followup:
+        files.update(followup_sources())
     return files
 
 
-def build(output):
+def followup_readme():
+    return """# 导师检查用实验记录
+
+这里是已完成实验的精选阅读与数值记录，**不含数据集、逐句文本/gold/预测、模型权重或完整输入清单**。最新入口为20261203的两项补充实验；20261202与20261201完整保留各自的历史身份。审计完成不等于PASS，原有WARN、FAIL及科学范围限制均保留。
+
+## 建议阅读顺序
+
+1. [最新补充实验报告](20261203/FINAL_REPORT.md)：固定有效缩放的独立I2/I4控制，以及DARE p=0数值核对和稠密开发集诊断。
+2. [冻结计划](20261203/EXPERIMENT_PLAN.md)、[最终跟踪表](20261203/EXPERIMENT_TRACKER.md)、[协议配置](20261203/protocol.json)。
+3. [补充数值表目录](20261203/summary)、[补充图注](20261203/figures/followup_captions.md)、[逐种子恢复率图](20261203/figures/alpha_minimum_recovery.pdf)、[稠密开发集诊断图](20261203/figures/dense_dev_comparison.pdf)。
+4. [补充终态审计](20261203/audit/fresh_audit/EXPERIMENT_AUDIT.md)与[成本摘要](20261203/cost_summary.json)。
+5. 此前的[20261202完成报告](20261202/FINAL_REPORT.md)、[主张边界](20261202/claim_evidence.md)、[论文修订稿](20261202/writing/PAPER_DRAFT_completed.md)、[审稿逐项映射](20261202/review_response_map.md)及[终态审计](20261202/audit/EXPERIMENT_AUDIT.md)。
+6. [20261201历史报告](20261201/FINAL_EXPERIMENT_REPORT.md)，以及20261202的[冻结计划](20261202/EXPERIMENT_PLAN.md)、[最终跟踪表](20261202/EXPERIMENT_TRACKER.md)、[数值表](20261202/tables)、[统计目录](20261202/statistics)、[图注](20261202/figures/captions.md)与[成本摘要](20261202/cost_summary.json)。
+
+## 包内与包外
+
+- JSON是白名单导出的聚合/统计视图，不是同名本地原件的逐字节副本；逐域、逐种子指标保留在JSON与CSV中。完整原始输入、预测与权重仍在作者环境。
+- `PROVENANCE.json`逐文件记录仓库相对源路径、原SHA、导出SHA及转换类型。CSV与PDF/SVG/PNG原样保存；Markdown加阅读说明并重写链接；JSON进行明确字段投影和路径脱敏。SHA不能重建未提交的工件。
+- 无法随仓库提供的证据链接改到[本地证据索引](LOCAL_EVIDENCE.md)。原审计中的旧SHA仍指本地原件；此阅读包的身份以PROVENANCE为准。
+- 20261203的缩放控制使用历史已见测试集；稠密诊断只使用开发集。三种子描述性比较不构成等价证明，稠密与低秩包并非等字节且数值精度路径不同。补充实验不会自动替换历史冻结主表。
+- 成本摘要保留正式、工程与失败尝试的区分。共享GPU上各worker墙钟时长之和不等于独占卡时，也不等于整轮实验耗时。
+- 审计结论和适用范围见原报告；下载此仓库不代表重新训练或重新审计成功。
+
+## 重新导出与验证
+
+在保留完整本地artifacts的作者环境执行：
+
+```bash
+python scripts/export_review_records.py --include-followup --output /tmp/scfc-review-records-followup
+python scripts/export_review_records.py --verify records
+```
+
+不加`--include-followup`时保持原20261201/20261202白名单。启用时要求补充汇总与成本完整、终态审计范围完成、全部白名单文件存在，且图表绑定当前汇总。`--verify`只核对已导出包的SHA、禁止文件类型/样本字段及Markdown本地链接；不需要数据集，也不证明原实验重新运行。数据准备与运行方法见仓库主README及docs/USAGE.md。
+"""
+
+
+def build(output, *, include_followup=False):
+    if include_followup:
+        validate_followup()
     if output == ROOT or any(
         output.is_relative_to(ROOT / name)
         for name in ("artifacts", "data", "data_repaired", ".git")
@@ -331,7 +497,7 @@ def build(output):
         if not (output / "PROVENANCE.json").is_file():
             raise ValueError("Nonempty destination is not a review-record bundle")
         verify(output)
-    entries = sources()
+    entries = sources(include_followup=include_followup)
     mapping = {
         (ROOT / source).resolve(): output / destination
         for source, (destination, _) in entries.items()
@@ -389,8 +555,17 @@ def build(output):
             index = os.path.relpath(output / "LOCAL_EVIDENCE.md", dest.parent)
             return f"[{label}（原始证据未打包）]({index}#{tag})"
 
-        text = re.sub(r"\[([^\]]+)\]\(([^)]+)\)", replace, text)
-        text = scrub(text)
+        # A relative link from /tmp may contain the repository's absolute-path
+        # suffix. Scrubbing that rewritten target would silently break the link.
+        links = []
+
+        def protect(match):
+            links.append(replace(match))
+            return f"\x00RECORD_LINK_{len(links) - 1}\x00"
+
+        text = scrub(re.sub(r"\[([^\]]+)\]\(([^)]+)\)", protect, text))
+        for index, link in enumerate(links):
+            text = text.replace(f"\x00RECORD_LINK_{index}\x00", link)
         note = (
             "> 仓库阅读副本：内容来自已完成的本地实验；路径已转换。JSON为精选统计视图，"
             "逐句数据、预测、权重与完整审计输入未提交，详见 "
@@ -480,7 +655,7 @@ python scripts/export_review_records.py --verify records
 
 `--verify`只核对已导出包的SHA、禁止扩展名/样本字段及Markdown本地链接，不需要数据集，也不证明原实验重新运行。导出采用显式白名单，不遍历复制artifacts。数据下载和实验运行方法见仓库主README与docs/USAGE.md。
 """
-    (output / "README.md").write_text(intro)
+    (output / "README.md").write_text(followup_readme() if include_followup else intro)
     generated = {
         name: sha((output / name).read_bytes())
         for name in ("README.md", "LOCAL_EVIDENCE.md")
@@ -526,7 +701,8 @@ def verify(output):
         }:
             raise ValueError(f"Forbidden artifact type: {name}")
         if path.suffix == ".json":
-            assert_no_examples(read(path))
+            forbidden = FOLLOWUP_DATA_KEYS if Path(name).parts[0] == "20261203" else DATA_KEYS
+            assert_no_examples(read(path), forbidden=forbidden)
         if path.suffix == ".md":
             for target in re.findall(r"\]\(([^)]+)\)", path.read_text()):
                 if target.startswith(("https://", "http://", "mailto:", "#")):
@@ -548,9 +724,16 @@ def main():
     parser.add_argument(
         "--verify", type=Path, help="Verify an existing exported bundle only"
     )
+    parser.add_argument("--include-followup", action="store_true",
+                        help="Include the completed December 3 follow-up allowlist and latest README")
     args = parser.parse_args()
+    if args.verify and args.include_followup:
+        parser.error("--include-followup is an export option and cannot be combined with --verify")
     output = (args.verify or args.output).resolve()
-    result = verify(output) if args.verify else build(output)
+    try:
+        result = verify(output) if args.verify else build(output, include_followup=args.include_followup)
+    except (ValueError, KeyError, OSError) as error:
+        parser.exit(2, f"Review-record export refused: {error}\n")
     print(json.dumps(result, ensure_ascii=False))
 
 

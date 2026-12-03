@@ -1,0 +1,491 @@
+{
+  "schema_version": 1,
+  "seeds": [
+    "13",
+    "42",
+    "123"
+  ],
+  "scenes": [
+    "ai",
+    "literature",
+    "music",
+    "politics",
+    "science"
+  ],
+  "threshold": 0.95,
+  "alpha": [
+    {
+      "seed": "13",
+      "method": "I2-alpha16",
+      "rank": 2,
+      "alpha": 16,
+      "metrics": {
+        "entity_set": {
+          "minimum_recovery": 0.837103612632668,
+          "per_scene": {
+            "ai": 0.9737944092737808,
+            "literature": 1.0990916482534323,
+            "music": 1.0520420522036389,
+            "politics": 1.0492858524503292,
+            "science": 0.837103612632668
+          }
+        },
+        "span_multiset": {
+          "minimum_recovery": 0.7405820339212488,
+          "per_scene": {
+            "ai": 0.8580787292016928,
+            "literature": 1.3843282041400573,
+            "music": 0.8447035030697004,
+            "politics": 1.1730041448909712,
+            "science": 0.7405820339212488
+          }
+        }
+      }
+    },
+    {
+      "seed": "13",
+      "method": "I2-alpha2r",
+      "rank": 2,
+      "alpha": 4,
+      "metrics": {
+        "entity_set": {
+          "minimum_recovery": 0.868216178798111,
+          "per_scene": {
+            "ai": 0.868216178798111,
+            "literature": 0.9111246392831539,
+            "music": 1.054964749739184,
+            "politics": 1.0239977729241885,
+            "science": 0.9509942460530478
+          }
+        },
+        "span_multiset": {
+          "minimum_recovery": 0.8206742923588475,
+          "per_scene": {
+            "ai": 0.8206742923588475,
+            "literature": 0.8902358476563661,
+            "music": 0.8591305519945166,
+            "politics": 1.215234432349449,
+            "science": 1.0587476405125924
+          }
+        }
+      }
+    },
+    {
+      "seed": "13",
+      "method": "I4-alpha16",
+      "rank": 4,
+      "alpha": 16,
+      "metrics": {
+        "entity_set": {
+          "minimum_recovery": 0.8960268724085446,
+          "per_scene": {
+            "ai": 0.9604188132348046,
+            "literature": 1.0275038962247949,
+            "music": 1.0590372777655286,
+            "politics": 1.0260079928022932,
+            "science": 0.8960268724085446
+          }
+        },
+        "span_multiset": {
+          "minimum_recovery": 0.868331508135169,
+          "per_scene": {
+            "ai": 0.868331508135169,
+            "literature": 1.5328290715999604,
+            "music": 1.06634084914193,
+            "politics": 1.2967124727664228,
+            "science": 1.3363881401617248
+          }
+        }
+      }
+    },
+    {
+      "seed": "13",
+      "method": "I4-alpha2r",
+      "rank": 4,
+      "alpha": 8,
+      "metrics": {
+        "entity_set": {
+          "minimum_recovery": 0.8812374198556423,
+          "per_scene": {
+            "ai": 0.9297220897213854,
+            "literature": 1.0394857361946501,
+            "music": 1.0429761905517687,
+            "politics": 1.0325463530201566,
+            "science": 0.8812374198556423
+          }
+        },
+        "span_multiset": {
+          "minimum_recovery": 0.6853155437960001,
+          "per_scene": {
+            "ai": 0.8429338548377603,
+            "literature": 1.210889657118668,
+            "music": 0.6853155437960001,
+            "politics": 1.2472404066028446,
+            "science": 1.0658671268137443
+          }
+        }
+      }
+    },
+    {
+      "seed": "42",
+      "method": "I2-alpha16",
+      "rank": 2,
+      "alpha": 16,
+      "metrics": {
+        "entity_set": {
+          "minimum_recovery": 1.0253982646057584,
+          "per_scene": {
+            "ai": 1.0277390006739193,
+            "literature": 1.0445753424657533,
+            "music": 1.0327082186207173,
+            "politics": 1.0311502805155122,
+            "science": 1.0253982646057584
+          }
+        },
+        "span_multiset": {
+          "minimum_recovery": 0.8957956822759966,
+          "per_scene": {
+            "ai": 1.662930824750628,
+            "literature": 1.7449474212044793,
+            "music": 0.9824401956479689,
+            "politics": 0.8957956822759966,
+            "science": 1.0897391179916467
+          }
+        }
+      }
+    },
+    {
+      "seed": "42",
+      "method": "I2-alpha2r",
+      "rank": 2,
+      "alpha": 4,
+      "metrics": {
+        "entity_set": {
+          "minimum_recovery": 0.9155316132690671,
+          "per_scene": {
+            "ai": 0.9329843840370156,
+            "literature": 0.9155316132690671,
+            "music": 0.9834141074856044,
+            "politics": 1.0095328062313242,
+            "science": 1.069790965488384
+          }
+        },
+        "span_multiset": {
+          "minimum_recovery": 0.7439602630675148,
+          "per_scene": {
+            "ai": 1.1124999999999998,
+            "literature": 1.3012696556789733,
+            "music": 0.9673557346955066,
+            "politics": 0.7439602630675148,
+            "science": 0.9502010735734406
+          }
+        }
+      }
+    },
+    {
+      "seed": "42",
+      "method": "I4-alpha16",
+      "rank": 4,
+      "alpha": 16,
+      "metrics": {
+        "entity_set": {
+          "minimum_recovery": 0.9953596887863937,
+          "per_scene": {
+            "ai": 1.002324297537905,
+            "literature": 1.099020032485111,
+            "music": 0.9998745787569273,
+            "politics": 0.9953596887863937,
+            "science": 1.1089120203105163
+          }
+        },
+        "span_multiset": {
+          "minimum_recovery": 0.9715520723176108,
+          "per_scene": {
+            "ai": 1.2259800533228005,
+            "literature": 1.485366344027343,
+            "music": 0.9715520723176108,
+            "politics": 1.0530013738775212,
+            "science": 1.2015375932133816
+          }
+        }
+      }
+    },
+    {
+      "seed": "42",
+      "method": "I4-alpha2r",
+      "rank": 4,
+      "alpha": 8,
+      "metrics": {
+        "entity_set": {
+          "minimum_recovery": 0.9642609003899326,
+          "per_scene": {
+            "ai": 0.9642609003899326,
+            "literature": 0.9927916552292068,
+            "music": 1.0202895781023391,
+            "politics": 1.006731035209505,
+            "science": 1.101329876729049
+          }
+        },
+        "span_multiset": {
+          "minimum_recovery": 0.8768459130011856,
+          "per_scene": {
+            "ai": 1.5941498168681951,
+            "literature": 1.5456854269455238,
+            "music": 0.8768459130011856,
+            "politics": 0.919603905189193,
+            "science": 1.0733228920813718
+          }
+        }
+      }
+    },
+    {
+      "seed": "123",
+      "method": "I2-alpha16",
+      "rank": 2,
+      "alpha": 16,
+      "metrics": {
+        "entity_set": {
+          "minimum_recovery": 0.943405963009061,
+          "per_scene": {
+            "ai": 0.943405963009061,
+            "literature": 1.0184451641284205,
+            "music": 1.0041505214639048,
+            "politics": 1.019444201707481,
+            "science": 1.0333953594860732
+          }
+        },
+        "span_multiset": {
+          "minimum_recovery": 0.8197452229299366,
+          "per_scene": {
+            "ai": 0.8197452229299366,
+            "literature": 1.0217135729544509,
+            "music": 1.086700858691608,
+            "politics": 0.8375093537741278,
+            "science": 1.1763463286806783
+          }
+        }
+      }
+    },
+    {
+      "seed": "123",
+      "method": "I2-alpha2r",
+      "rank": 2,
+      "alpha": 4,
+      "metrics": {
+        "entity_set": {
+          "minimum_recovery": 0.9091965435924212,
+          "per_scene": {
+            "ai": 0.9523599367057312,
+            "literature": 1.0132455878879796,
+            "music": 0.9091965435924212,
+            "politics": 1.0293720911243571,
+            "science": 0.9887427254392456
+          }
+        },
+        "span_multiset": {
+          "minimum_recovery": 0.583282114320836,
+          "per_scene": {
+            "ai": 0.583282114320836,
+            "literature": 1.3255475825352279,
+            "music": 0.8004832211705577,
+            "politics": 0.7810707011757492,
+            "science": 1.1096018249688928
+          }
+        }
+      }
+    },
+    {
+      "seed": "123",
+      "method": "I4-alpha16",
+      "rank": 4,
+      "alpha": 16,
+      "metrics": {
+        "entity_set": {
+          "minimum_recovery": 0.8270457079837675,
+          "per_scene": {
+            "ai": 0.9617428641818887,
+            "literature": 0.9983360273528301,
+            "music": 1.0009860332248561,
+            "politics": 0.9909753134116089,
+            "science": 0.8270457079837675
+          }
+        },
+        "span_multiset": {
+          "minimum_recovery": 0.894308943089431,
+          "per_scene": {
+            "ai": 0.894308943089431,
+            "literature": 0.9994600431965442,
+            "music": 1.0924377328534187,
+            "politics": 0.9908803614468762,
+            "science": 0.9768073811931244
+          }
+        }
+      }
+    },
+    {
+      "seed": "123",
+      "method": "I4-alpha2r",
+      "rank": 4,
+      "alpha": 8,
+      "metrics": {
+        "entity_set": {
+          "minimum_recovery": 0.9602122068364136,
+          "per_scene": {
+            "ai": 0.9835190241324644,
+            "literature": 0.9602122068364136,
+            "music": 0.971311813583517,
+            "politics": 1.0421531900809264,
+            "science": 1.0066040694978589
+          }
+        },
+        "span_multiset": {
+          "minimum_recovery": 0.5946754433560842,
+          "per_scene": {
+            "ai": 0.7037712895377131,
+            "literature": 0.5946754433560842,
+            "music": 0.7106051659704624,
+            "politics": 1.0440007677652343,
+            "science": 1.313024547232915
+          }
+        }
+      }
+    }
+  ],
+  "dense": [
+    {
+      "seed": "13",
+      "candidate": "ta_l1_dense",
+      "drop_rate": 0.0,
+      "lambda_value": 1.0,
+      "metrics": {
+        "entity_set": {
+          "dense": 0.24292584430338646,
+          "r16": 0.23927169833207976,
+          "r18": 0.24173215600376144
+        },
+        "span_multiset": {
+          "dense": 0.02877697998479354,
+          "r16": 0.029350433245226015,
+          "r18": 0.03017801889454973
+        }
+      }
+    },
+    {
+      "seed": "13",
+      "candidate": "dare_p0p5_l1_dense",
+      "drop_rate": 0.5,
+      "lambda_value": 1.0,
+      "metrics": {
+        "entity_set": {
+          "dense": 0.24271935379883727,
+          "r16": 0.24230114570202863,
+          "r18": 0.24195639054954113
+        },
+        "span_multiset": {
+          "dense": 0.029172087130221434,
+          "r16": 0.02833390462007284,
+          "r18": 0.029263234545860908
+        }
+      }
+    },
+    {
+      "seed": "42",
+      "candidate": "ta_l1_dense",
+      "drop_rate": 0.0,
+      "lambda_value": 1.0,
+      "metrics": {
+        "entity_set": {
+          "dense": 0.24912920165580005,
+          "r16": 0.2480349948515814,
+          "r18": 0.2498660095953178
+        },
+        "span_multiset": {
+          "dense": 0.02923287487174547,
+          "r16": 0.029852328152524924,
+          "r18": 0.028348626465102143
+        }
+      }
+    },
+    {
+      "seed": "42",
+      "candidate": "dare_p0p3_l1_dense",
+      "drop_rate": 0.3,
+      "lambda_value": 1.0,
+      "metrics": {
+        "entity_set": {
+          "dense": 0.24901121481217964,
+          "r16": 0.24992872742392735,
+          "r18": 0.2506239127719509
+        },
+        "span_multiset": {
+          "dense": 0.027469475172422163,
+          "r16": 0.027835402844826426,
+          "r18": 0.026862925756872612
+        }
+      }
+    },
+    {
+      "seed": "123",
+      "candidate": "ta_l1_dense",
+      "drop_rate": 0.0,
+      "lambda_value": 1.0,
+      "metrics": {
+        "entity_set": {
+          "dense": 0.2523412475534664,
+          "r16": 0.2542035282852188,
+          "r18": 0.2542624362605149
+        },
+        "span_multiset": {
+          "dense": 0.03114135691313688,
+          "r16": 0.03184855898649548,
+          "r18": 0.0303237160592047
+        }
+      }
+    },
+    {
+      "seed": "123",
+      "candidate": "dare_p0p1_l1_dense",
+      "drop_rate": 0.1,
+      "lambda_value": 1.0,
+      "metrics": {
+        "entity_set": {
+          "dense": 0.2549811888599314,
+          "r16": 0.25548466816886384,
+          "r18": 0.25403192561715726
+        },
+        "span_multiset": {
+          "dense": 0.030546707533660372,
+          "r16": 0.03178138602381723,
+          "r18": 0.030527519371002763
+        }
+      }
+    },
+    {
+      "seed": "123",
+      "candidate": "dare_p0p3_l1_dense",
+      "drop_rate": 0.3,
+      "lambda_value": 1.0,
+      "metrics": {
+        "entity_set": {
+          "dense": 0.25512690119821263,
+          "r16": 0.25442402524424707,
+          "r18": 0.2559479272195718
+        },
+        "span_multiset": {
+          "dense": 0.03370606910329313,
+          "r16": 0.03177006700152243,
+          "r18": 0.03270730285848971
+        }
+      }
+    }
+  ],
+  "alpha_sampling_unit": "seed; minimum over five domains; three paired seeds",
+  "dense_sampling_unit": "separate candidate-by-seed diagnostic; five-domain dev macro F1",
+  "scope": "Post-review descriptive figures; no hypothesis test, new tuning or rank selection",
+  "_record_export": {
+    "source": "artifacts/followup_20261203_v1/figures/followup_plot_data.json",
+    "source_sha256": "7d633e976024f310445f99277f084b04b1fd53371258213117a9059d3353bd75",
+    "view": "selected aggregate/statistical fields; raw inputs and bulk hash/path inventories omitted",
+    "not_a_raw_reproducibility_archive": true
+  }
+}

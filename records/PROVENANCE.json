@@ -3,7 +3,7 @@
   "purpose": "advisor review; no datasets, model weights or per-example outputs",
   "sources_are_local_and_not_redistributed": true,
   "exporter": "scripts/export_review_records.py",
-  "exporter_sha256": "9f6cfbec6885acc55d2bf26735d8c05baaff3e2139e863cabc0efc37b5730cc5",
+  "exporter_sha256": "ae050be3797881a01133ed427e365aec045bf44899e728e311e6f88924185e97",
   "files": [
     {
       "source": "artifacts/supplement_20261201_v1/FINAL_EXPERIMENT_REPORT.md",
@@ -380,10 +380,343 @@
       "export_sha256": "1232977748e5a174d34e37542c02d806ba775a7a4ce264956688f779355cea82",
       "bytes": 5032,
       "transform": "markdown"
+    },
+    {
+      "source": "artifacts/followup_20261203_v1/FINAL_REPORT.md",
+      "source_sha256": "baa99b4a62733f3bd4285442024d03d6c08981b52103daec9445b34d9aa61180",
+      "export": "20261203/FINAL_REPORT.md",
+      "export_sha256": "ee3e2fde5b2f13ec78c9c42c1b17431e385402265c971fce54a9915feaf6b991",
+      "bytes": 8727,
+      "transform": "markdown"
+    },
+    {
+      "source": "artifacts/followup_20261203_v1/EXPERIMENT_PLAN.md",
+      "source_sha256": "8104132aca69415e18567755d327281d8642f09b252afe06c717a243f8d4bc48",
+      "export": "20261203/EXPERIMENT_PLAN.md",
+      "export_sha256": "eae17e065e3293d124f72ea453544d10d2dc5b1c103f191a9535dddad83bf317",
+      "bytes": 4694,
+      "transform": "markdown"
+    },
+    {
+      "source": "artifacts/followup_20261203_v1/EXPERIMENT_TRACKER.md",
+      "source_sha256": "e299d53ec40aaab0ad5118c5142c9d9c130ec9fe1126322bb1e27852aa93a59e",
+      "export": "20261203/EXPERIMENT_TRACKER.md",
+      "export_sha256": "354ace15b34e89266d4e0ec7d5dd7708810d2602220dafc246783b325c5512a3",
+      "bytes": 1864,
+      "transform": "markdown"
+    },
+    {
+      "source": "artifacts/followup_20261203_v1/cost_summary.json",
+      "source_sha256": "41330f1c0a0fb9898023d33402aabec2d765611ac60bd1a5bcb2e5907a854a5f",
+      "export": "20261203/cost_summary.json",
+      "export_sha256": "17ca073617064f1e4115006d4109fd22e06eafeea81ff2661c2c41822f6b893b",
+      "bytes": 3313,
+      "transform": "followup_cost"
+    },
+    {
+      "source": "artifacts/followup_20261203_v1/protocol.json",
+      "source_sha256": "278240cce813affb787795c4c71b19abc5931a0114b8615fc6521d9f8df003bc",
+      "export": "20261203/protocol.json",
+      "export_sha256": "9b1c16feec51be5e9acc21902e5a30aa9e754938c5e7a370e8c670629f6e063c",
+      "bytes": 4908,
+      "transform": "json"
+    },
+    {
+      "source": "artifacts/followup_20261203_v1/summary/alpha_control.json",
+      "source_sha256": "10408d7c8ce305f6a8c344a3ddf7f9a750176ff8277372f9d624f7e3e25c241e",
+      "export": "20261203/summary/alpha_control.json",
+      "export_sha256": "36870e01c97bd300452f2fc4ae774fc2aca974b912efd2c1446236e084df41c1",
+      "bytes": 210472,
+      "transform": "followup_alpha"
+    },
+    {
+      "source": "artifacts/followup_20261203_v1/summary/dense_diagnostics.json",
+      "source_sha256": "1f424dc3c7c6e0628416cf6a2da8d8d81273ca4fade2f2a6a92285a1f38fe9aa",
+      "export": "20261203/summary/dense_diagnostics.json",
+      "export_sha256": "cdd8a9d1eb1fab96246907dcdb4aee84e8e699a4371eed4f608fe666c4db9eb0",
+      "bytes": 77992,
+      "transform": "followup_dense"
+    },
+    {
+      "source": "artifacts/followup_20261203_v1/summary/alpha_scenes.csv",
+      "source_sha256": "a4eae9a923f83e913387fb3e689038acc1f6e93a6700e244a486d12482d838f9",
+      "export": "20261203/summary/alpha_scenes.csv",
+      "export_sha256": "a4eae9a923f83e913387fb3e689038acc1f6e93a6700e244a486d12482d838f9",
+      "bytes": 17375,
+      "transform": "csv"
+    },
+    {
+      "source": "artifacts/followup_20261203_v1/summary/dense_comparisons.csv",
+      "source_sha256": "c87fce92cb3053fec33fbb068bb3cdce6e35eb37440895ec18565d2ae9c1f314",
+      "export": "20261203/summary/dense_comparisons.csv",
+      "export_sha256": "c87fce92cb3053fec33fbb068bb3cdce6e35eb37440895ec18565d2ae9c1f314",
+      "bytes": 3246,
+      "transform": "csv"
+    },
+    {
+      "source": "artifacts/followup_20261203_v1/summary/p0_numerical_modules.csv",
+      "source_sha256": "515e9e7b479d7a1256b0bb200d21985766e5a33a12bdf1aa755a4a06e4bb0e4d",
+      "export": "20261203/summary/p0_numerical_modules.csv",
+      "export_sha256": "515e9e7b479d7a1256b0bb200d21985766e5a33a12bdf1aa755a4a06e4bb0e4d",
+      "bytes": 12142,
+      "transform": "csv"
+    },
+    {
+      "source": "artifacts/followup_20261203_v1/figures/alpha_minimum_recovery.pdf",
+      "source_sha256": "1d23b632fd9d9bc1cf9be42cc8338b2cd0a3ffdc5701ee9b7004ef2ae09a37ff",
+      "export": "20261203/figures/alpha_minimum_recovery.pdf",
+      "export_sha256": "1d23b632fd9d9bc1cf9be42cc8338b2cd0a3ffdc5701ee9b7004ef2ae09a37ff",
+      "bytes": 19878,
+      "transform": "binary"
+    },
+    {
+      "source": "artifacts/followup_20261203_v1/figures/alpha_minimum_recovery.svg",
+      "source_sha256": "122477641c94aa100263ab6f2c17c3f1664caa0cb70bb38ead0f1ce7ae9cf898",
+      "export": "20261203/figures/alpha_minimum_recovery.svg",
+      "export_sha256": "122477641c94aa100263ab6f2c17c3f1664caa0cb70bb38ead0f1ce7ae9cf898",
+      "bytes": 27424,
+      "transform": "binary"
+    },
+    {
+      "source": "artifacts/followup_20261203_v1/figures/alpha_minimum_recovery.png",
+      "source_sha256": "e2f3f1b786e2dadcbeff904682dd53e35b50b172022821a17a1f26b12505b7be",
+      "export": "20261203/figures/alpha_minimum_recovery.png",
+      "export_sha256": "e2f3f1b786e2dadcbeff904682dd53e35b50b172022821a17a1f26b12505b7be",
+      "bytes": 147664,
+      "transform": "binary"
+    },
+    {
+      "source": "artifacts/followup_20261203_v1/figures/dense_dev_comparison.pdf",
+      "source_sha256": "e2d55ac207cc6f3f2433b30c6b5a32e84159fb4124f7dc5eae37f093d3fcc357",
+      "export": "20261203/figures/dense_dev_comparison.pdf",
+      "export_sha256": "e2d55ac207cc6f3f2433b30c6b5a32e84159fb4124f7dc5eae37f093d3fcc357",
+      "bytes": 20976,
+      "transform": "binary"
+    },
+    {
+      "source": "artifacts/followup_20261203_v1/figures/dense_dev_comparison.svg",
+      "source_sha256": "6985e7b4f03816dda858385b616b0ae4a927a9d36c3042f432f756214fb0ad4c",
+      "export": "20261203/figures/dense_dev_comparison.svg",
+      "export_sha256": "6985e7b4f03816dda858385b616b0ae4a927a9d36c3042f432f756214fb0ad4c",
+      "bytes": 31800,
+      "transform": "binary"
+    },
+    {
+      "source": "artifacts/followup_20261203_v1/figures/dense_dev_comparison.png",
+      "source_sha256": "86969889fe0d8bc41e0e24cad9cf724c55904a2f6c10daf1d47657ef93c12ade",
+      "export": "20261203/figures/dense_dev_comparison.png",
+      "export_sha256": "86969889fe0d8bc41e0e24cad9cf724c55904a2f6c10daf1d47657ef93c12ade",
+      "bytes": 169230,
+      "transform": "binary"
+    },
+    {
+      "source": "artifacts/followup_20261203_v1/figures/followup_captions.md",
+      "source_sha256": "28de7714de24d575ba29b235f7f1019baf4ca3af544491ff3753d592f84d1843",
+      "export": "20261203/figures/followup_captions.md",
+      "export_sha256": "50b2697bbbe50e57865cdbd9efa0571bad0f8ae4261f9fb9141f747d544bd242",
+      "bytes": 1727,
+      "transform": "markdown"
+    },
+    {
+      "source": "artifacts/followup_20261203_v1/figures/followup_plot_data.json",
+      "source_sha256": "7d633e976024f310445f99277f084b04b1fd53371258213117a9059d3353bd75",
+      "export": "20261203/figures/followup_plot_data.json",
+      "export_sha256": "9a9f0fb7ac58feae8c5b9bc87874821ff8fd4c65b1ac61b01fde621ea3759062",
+      "bytes": 13491,
+      "transform": "followup_figure"
+    },
+    {
+      "source": "artifacts/followup_20261203_v1/audit/fresh_audit/EXPERIMENT_AUDIT.md",
+      "source_sha256": "75779c0ab7d17187e3a2380164edfdfe66c80f00d27da1e7cd8aac8c598347bf",
+      "export": "20261203/audit/fresh_audit/EXPERIMENT_AUDIT.md",
+      "export_sha256": "0ac6fd7269d7651982fb10811e102b446c5933d8f7d463df395806e22f86edac",
+      "bytes": 12983,
+      "transform": "markdown"
+    },
+    {
+      "source": "artifacts/followup_20261203_v1/audit/fresh_audit/EXPERIMENT_AUDIT.json",
+      "source_sha256": "2325af583243b0da08579043aef3f71dde2e6e7db6c461ca4e55fb192145385d",
+      "export": "20261203/audit/fresh_audit/EXPERIMENT_AUDIT.json",
+      "export_sha256": "fb1eb1dddcfe49de013fb95f4e51cc4faebbc0a811a24255d753bf0157b72e12",
+      "bytes": 15434,
+      "transform": "json"
+    },
+    {
+      "source": "artifacts/official_dare_20261203_v1/summary.json",
+      "source_sha256": "32aa2b8f41679d91e2a27888cbcdb77d12cb2a5f6c29ca582804a4747f5ca9b8",
+      "export": "20261203/official_dare/summary.json",
+      "export_sha256": "d0869bd3568b722641783f2e0c21d75468b523720908489b06bf287c80f36bf3",
+      "bytes": 94640,
+      "transform": "official_dare_aggregate_projection"
+    },
+    {
+      "source": "artifacts/official_dare_20261203_v1/protocol.json",
+      "source_sha256": "01cbc4d3954677bc4217c0d91240634eef9759107e1f9fcd770af396886000db",
+      "export": "20261203/official_dare/protocol.json",
+      "export_sha256": "2a86b878e427c85970308eaae1ac83dd27bd8995aa5c2f500f1f390694f56dc3",
+      "bytes": 3748,
+      "transform": "official_dare_aggregate_projection"
+    },
+    {
+      "source": "artifacts/official_dare_20261203_v1/official_source.json",
+      "source_sha256": "db54da9be57c89ca3433b2298dacff388b85860979b189082fdc178332a23df2",
+      "export": "20261203/official_dare/official_source.json",
+      "export_sha256": "7f0285d2af423953b3a4ef028d043615573280ab2bb5dbf32696a085249ad114",
+      "bytes": 806,
+      "transform": "official_dare_aggregate_projection"
+    },
+    {
+      "source": "artifacts/official_dare_20261203_v1/summary.json",
+      "source_sha256": "32aa2b8f41679d91e2a27888cbcdb77d12cb2a5f6c29ca582804a4747f5ca9b8",
+      "export": "20261203/official_dare/numerical_summary.json",
+      "export_sha256": "6e08d0e764e2d7cfbc4a53827894f57612f46111ad61007724157facd9beabda",
+      "bytes": 16749,
+      "transform": "official_dare_aggregate_projection"
+    },
+    {
+      "source": "artifacts/official_dare_20261203_v1/p0_vs_historical_numerical.json",
+      "source_sha256": "58f636437fa9c60a275a9cf8c804af670035bb41b6a1d76fc2bf90c0f4ac52eb",
+      "export": "20261203/official_dare/p0_vs_historical_numerical.json",
+      "export_sha256": "08394f632b2ac9357bd3ed225a537280861d89c8559451663e64461f9ae97015",
+      "bytes": 195782,
+      "transform": "official_dare_aggregate_projection"
+    },
+    {
+      "source": "artifacts/official_dare_20261203_v1/resource_amendment_R401.json",
+      "source_sha256": "81002081d6bef37589328ed0cf79f006fb8479333af197f7c310552d944e41f4",
+      "export": "20261203/official_dare/resource_amendment_R401.json",
+      "export_sha256": "2d9780d2a534202552cf4feb325a469e322ac2b4b07a82dbb1dfbb1767a34e01",
+      "bytes": 732,
+      "transform": "official_dare_aggregate_projection"
+    },
+    {
+      "source": "artifacts/official_dare_20261203_v1/resource_amendment_R402.json",
+      "source_sha256": "84c654f38898035fa72dbe3f4f6a0856661e2f9ce98878276280e399ca09df99",
+      "export": "20261203/official_dare/resource_amendment_R402.json",
+      "export_sha256": "ed5334e720d50eccbe7b8744124055e291c73eacf41af4adbe848e492542be38",
+      "bytes": 1408,
+      "transform": "official_dare_aggregate_projection"
+    },
+    {
+      "source": "artifacts/official_dare_20261203_v1/cost_summary.json",
+      "source_sha256": "026e5a18837a41ba5639593c3c83b9b5fe9d2b19a6f192563b27cda9335fed1c",
+      "export": "20261203/official_dare/cost_summary.json",
+      "export_sha256": "1c28bdf9c8f8db728543cf4b9907538fd445de701682b2c82b51edb85e2c5495",
+      "bytes": 1066,
+      "transform": "official_dare_aggregate_projection"
+    },
+    {
+      "source": "artifacts/official_dare_20261203_v1/summary.md",
+      "source_sha256": "881abd1540da257d282e68223b6f847c92441a362fd8a3d6f37023eb66b909b4",
+      "export": "20261203/official_dare/summary.md",
+      "export_sha256": "881abd1540da257d282e68223b6f847c92441a362fd8a3d6f37023eb66b909b4",
+      "bytes": 2059,
+      "transform": "verbatim_markdown"
+    },
+    {
+      "source": "artifacts/official_dare_20261203_v1/FINAL_REPORT.md",
+      "source_sha256": "3b6522c26204bc28eaf33eb2fa42a48fb526d87685f16400fbad3de8af680c71",
+      "export": "20261203/official_dare/FINAL_REPORT.md",
+      "export_sha256": "3b6522c26204bc28eaf33eb2fa42a48fb526d87685f16400fbad3de8af680c71",
+      "bytes": 4535,
+      "transform": "verbatim_markdown"
+    },
+    {
+      "source": "artifacts/author_full_model_20261203_v1/summary.json",
+      "source_sha256": "1d06e735d22adadc1d7142ca3a8061086035d61c7b10c43c565171096f21a47f",
+      "export": "20261203/author_full_model/summary.json",
+      "export_sha256": "9de4792bcebe0c64fd9392bbcb3c16dc296b3cd8c18c85b3c9f8e69708ae965e",
+      "bytes": 136643,
+      "transform": "author_full_model_aggregate_projection"
+    },
+    {
+      "source": "artifacts/author_full_model_20261203_v1/protocol.json",
+      "source_sha256": "ddd871584e10b00d4fa5f4bb5078fe066d6f99284efc5a4d2ffa594882bc00dd",
+      "export": "20261203/author_full_model/protocol.json",
+      "export_sha256": "ed586cff9f01e7e31212a3fd95257ebc36b409e635ad8863f5bb7cef4d9bdaee",
+      "bytes": 1995,
+      "transform": "author_full_model_aggregate_projection"
+    },
+    {
+      "source": "artifacts/author_full_model_20261203_v1/official_source.json",
+      "source_sha256": "db54da9be57c89ca3433b2298dacff388b85860979b189082fdc178332a23df2",
+      "export": "20261203/author_full_model/official_source.json",
+      "export_sha256": "d9e2baabb6a25a7beac93d62a5f7710436ab625b3cac3e285b997c41590931db",
+      "bytes": 810,
+      "transform": "author_full_model_aggregate_projection"
+    },
+    {
+      "source": "artifacts/author_full_model_20261203_v1/summary.json",
+      "source_sha256": "1d06e735d22adadc1d7142ca3a8061086035d61c7b10c43c565171096f21a47f",
+      "export": "20261203/author_full_model/author_call_summary.json",
+      "export_sha256": "6e86ec97e14a445f3bb1661f840425b74fe26d7a91b606b0057636edb1cdb6a2",
+      "bytes": 29950,
+      "transform": "author_full_model_aggregate_projection"
+    },
+    {
+      "source": "artifacts/author_full_model_20261203_v1/cost_summary.json",
+      "source_sha256": "976d4e254062708838e4a807ab7971c18a59610e680ffd58e97b83bb28ea9070",
+      "export": "20261203/author_full_model/cost_summary.json",
+      "export_sha256": "d6b4327dd44c2e9aed3d5902e66a433bfac9441b1a3d650ce36d4dd007b6baf4",
+      "bytes": 16278,
+      "transform": "author_full_model_aggregate_projection"
+    },
+    {
+      "source": "artifacts/author_full_model_20261203_v1/summary.md",
+      "source_sha256": "e7968904c9ea4d4de1c5fb21ff91e6a8615a7ba194329111e94a713b1ca9c37c",
+      "export": "20261203/author_full_model/summary.md",
+      "export_sha256": "e7968904c9ea4d4de1c5fb21ff91e6a8615a7ba194329111e94a713b1ca9c37c",
+      "bytes": 5386,
+      "transform": "regenerated_markdown_from_aggregate_allowlist"
+    },
+    {
+      "source": "artifacts/author_full_model_20261203_v1/FINAL_REPORT.md",
+      "source_sha256": "afe3f20e3ae6467e18256932bbf2d39385fd45f39b695cf188fb230e608bfd71",
+      "export": "20261203/author_full_model/FINAL_REPORT.md",
+      "export_sha256": "afe3f20e3ae6467e18256932bbf2d39385fd45f39b695cf188fb230e608bfd71",
+      "bytes": 6726,
+      "transform": "regenerated_markdown_from_aggregate_allowlist"
     }
   ],
   "generated_files_sha256": {
-    "README.md": "e8db988715caa7e40062110cd64919498d061167a239eb276eaccc1209bee6a4",
+    "README.md": "8e66a6197b77166cd5f16e8c304013781c28c8f7c0f9aafba69774fe30b50dc9",
     "LOCAL_EVIDENCE.md": "4a9d09419d46ba7493c191947ddef36e7eaec1054df9801d97292396bbca2b6a"
-  }
+  },
+  "additional_exporters": [
+    {
+      "exporter": "scripts/export_official_dare_records.py",
+      "exporter_sha256": "8b8de6fc7ba1a29cea37a6e365571f28cd83e02862266ffe7144ccec0fe04f06",
+      "scope": "20261203/official_dare",
+      "protocol_sha256": "01cbc4d3954677bc4217c0d91240634eef9759107e1f9fcd770af396886000db",
+      "files": [
+        "20261203/official_dare/summary.json",
+        "20261203/official_dare/protocol.json",
+        "20261203/official_dare/official_source.json",
+        "20261203/official_dare/numerical_summary.json",
+        "20261203/official_dare/p0_vs_historical_numerical.json",
+        "20261203/official_dare/resource_amendment_R401.json",
+        "20261203/official_dare/resource_amendment_R402.json",
+        "20261203/official_dare/cost_summary.json",
+        "20261203/official_dare/summary.md",
+        "20261203/official_dare/FINAL_REPORT.md"
+      ],
+      "preserved_prior_file_count": 67
+    },
+    {
+      "exporter": "scripts/export_author_full_model_records.py",
+      "exporter_sha256": "d1ce6a67c0b7b9115447315474ee53b93f1d290109544af810ebcf92b156f23a",
+      "scope": "20261203/author_full_model",
+      "protocol_sha256": "ddd871584e10b00d4fa5f4bb5078fe066d6f99284efc5a4d2ffa594882bc00dd",
+      "files": [
+        "20261203/author_full_model/summary.json",
+        "20261203/author_full_model/protocol.json",
+        "20261203/author_full_model/official_source.json",
+        "20261203/author_full_model/author_call_summary.json",
+        "20261203/author_full_model/cost_summary.json",
+        "20261203/author_full_model/summary.md",
+        "20261203/author_full_model/FINAL_REPORT.md"
+      ],
+      "preserved_prior_file_count": 77
+    }
+  ]
 }

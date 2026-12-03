@@ -1,0 +1,38 @@
+{
+  "id": "R402",
+  "numerical_changes": false,
+  "batch_size": 256,
+  "full_candidate_restart": true,
+  "jobs": [
+    {
+      "previous_attempt": "dev_42_p0p3_attempt1",
+      "seed": 42,
+      "candidate": "p0p3",
+      "previous_gpu": 3,
+      "replacement_gpu": 2,
+      "peak_mib": 12288,
+      "margin_mib": 1024,
+      "discarded_generation_rows": 256,
+      "archived_output": "artifacts/official_dare_20261203_v1/failed_attempts/dev_42_p0p3_attempt1",
+      "reason": "Rebalance final wave from four co-located GPU3 workers to unused authorized GPUs; choice based solely on resource occupancy"
+    },
+    {
+      "previous_attempt": "dev_123_p0p3_attempt1",
+      "seed": 123,
+      "candidate": "p0p3",
+      "previous_gpu": 3,
+      "replacement_gpu": 1,
+      "peak_mib": 12032,
+      "margin_mib": 1024,
+      "discarded_generation_rows": 256,
+      "archived_output": "artifacts/official_dare_20261203_v1/failed_attempts/dev_123_p0p3_attempt1",
+      "reason": "Rebalance final wave from four co-located GPU3 workers to unused authorized GPUs; choice based solely on resource occupancy"
+    }
+  ],
+  "_record_export": {
+    "source": "artifacts/official_dare_20261203_v1/resource_amendment_R402.json",
+    "source_sha256": "84c654f38898035fa72dbe3f4f6a0856661e2f9ce98878276280e399ca09df99",
+    "view": "explicit aggregate field projection",
+    "not_a_raw_reproducibility_archive": true
+  }
+}

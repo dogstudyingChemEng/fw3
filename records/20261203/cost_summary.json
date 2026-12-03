@@ -1,0 +1,73 @@
+{
+  "status": "complete",
+  "expected_formal": {
+    "models": 30,
+    "steps": 6000,
+    "rows": 29883,
+    "dense_svd_calls": 96
+  },
+  "formal": {
+    "completed_models": 30,
+    "completed_training_steps": 6000,
+    "completed_generation_units": 65,
+    "completed_generated_rows": 29883,
+    "dense_svd_calls": 96,
+    "dense_svd_seconds": 29.579070575768128,
+    "thin_qr_svd_calls_from_bound_construction_code": 192
+  },
+  "engineering": {
+    "completed_models": 3,
+    "completed_training_steps": 204,
+    "completed_generated_rows": 350,
+    "allocator_training_witness_passed": false,
+    "allocator_profile_measured_section_seconds": 36.269455,
+    "allocator_profile_timing_scope": "Training and comparison subsection within the engineering_expandable_train job receipt. Already included in completed_worker_elapsed_seconds.engineering; do not add it again. Model loading is outside this subsection but within the job receipt.",
+    "environment_witness_elapsed_seconds": 8.33043,
+    "environment_witness_timing_scope": "Separate four-GPU environment check; not in job receipts and not formal training or generation."
+  },
+  "preserved_failures": {
+    "archived_train_memory_records": 5,
+    "completed_optimizer_steps_before_failure": 5,
+    "failed_job_attempts": 6
+  },
+  "completed_worker_elapsed_seconds": {
+    "formal_success": 8310.0142,
+    "formal_failed": 309.740774,
+    "engineering": 72.43993999999999
+  },
+  "timing_definition": "Sum of completed job-receipt worker wall times on shared GPUs, including concurrent workers; not exclusive GPU-hours or elapsed campaign wall time. Allocator probe is included in engineering receipts; its subsection timer must not be added again. CPU audit/report work is not fully timed.",
+  "receipt_states": {
+    "dense_build_s13_attempt1": "completed",
+    "alpha_train_s13_r2_attempt2": "completed",
+    "alpha_train_s42_r4_attempt1": "failed",
+    "alpha_test_s123_r4_attempt1": "completed",
+    "engineering_expandable_train": "completed",
+    "dense_build_s123_attempt1": "completed",
+    "alpha_train_s42_r4_attempt2": "completed",
+    "alpha_test_s123_r2_attempt1": "completed",
+    "dense_dev_s123_attempt1": "completed",
+    "alpha_train_s123_r2_attempt1": "failed",
+    "alpha_train_s42_r2_attempt1": "failed",
+    "dense_build_s42_attempt1": "completed",
+    "alpha_test_s13_r2_attempt1": "completed",
+    "alpha_train_s42_r2_attempt2": "completed",
+    "alpha_test_s42_r4_attempt1": "completed",
+    "alpha_train_s123_r2_attempt2": "completed",
+    "engineering_preflight": "completed",
+    "alpha_test_s13_r4_attempt1": "completed",
+    "alpha_train_s123_r4_attempt2": "completed",
+    "alpha_train_s13_r4_attempt1": "failed",
+    "alpha_train_s13_r4_attempt2": "completed",
+    "dense_dev_s13_attempt1": "completed",
+    "alpha_train_s13_r2_attempt1": "failed",
+    "alpha_test_s42_r2_attempt1": "completed",
+    "dense_dev_s42_attempt1": "completed",
+    "alpha_train_s123_r4_attempt1": "failed"
+  },
+  "_record_export": {
+    "source": "artifacts/followup_20261203_v1/cost_summary.json",
+    "source_sha256": "41330f1c0a0fb9898023d33402aabec2d765611ac60bd1a5bcb2e5907a854a5f",
+    "view": "selected aggregate/statistical fields; raw inputs and bulk hash/path inventories omitted",
+    "not_a_raw_reproducibility_archive": true
+  }
+}

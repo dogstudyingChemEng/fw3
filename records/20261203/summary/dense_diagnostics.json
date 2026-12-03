@@ -1,0 +1,2006 @@
+{
+  "kind": "postreview_dense_merge_diagnostic",
+  "status": "complete",
+  "split": "val",
+  "seeds": [
+    13,
+    42,
+    123
+  ],
+  "scenes": [
+    "ai",
+    "literature",
+    "music",
+    "politics",
+    "science"
+  ],
+  "dense_candidate_seed_units": 7,
+  "new_generated_rows": 14847,
+  "p0_numerical_witness_passed": true,
+  "precision_caveat": "Dense FP32 additive linear diagnostics remove the output-rank constraint; old deployments use BF16 stored factors promoted to FP32 and two linear operations. Score differences may include storage rounding and arithmetic order effects and cannot be attributed solely to truncation.",
+  "scope": "All registered candidates are reported; historical dev-selected p/lambda are reused. Development-only post-review diagnosis, not a new test result or storage-matched competitor. No claim that every score difference is caused by truncation.",
+  "per_seed": {
+    "13": {
+      "candidates": {
+        "ta_l1_dense": {
+          "config": {
+            "name": "ta_l1_dense",
+            "drop_rate": 0.0,
+            "lambda_value": 1.0
+          },
+          "macro_f1": {
+            "entity_set": 0.24292584430338646,
+            "span_multiset": 0.02877697998479354
+          },
+          "diagnostic_file_bytes": 335557053,
+          "diagnostic_payload_bytes": 335544320,
+          "per_scene": {
+            "ai": {
+              "samples": 350,
+              "metrics": {
+                "entity_set": {
+                  "tp": 251,
+                  "fp": 985,
+                  "fn": 1280,
+                  "precision": 0.20307443365695793,
+                  "recall": 0.16394513389941215,
+                  "f1": 0.18142392482833394
+                },
+                "span_multiset": {
+                  "tp": 33,
+                  "fp": 1219,
+                  "fn": 1516,
+                  "precision": 0.026357827476038338,
+                  "recall": 0.02130406714009038,
+                  "f1": 0.023563013209568013
+                }
+              }
+            },
+            "literature": {
+              "samples": 400,
+              "metrics": {
+                "entity_set": {
+                  "tp": 555,
+                  "fp": 955,
+                  "fn": 1547,
+                  "precision": 0.3675496688741722,
+                  "recall": 0.26403425309229306,
+                  "f1": 0.3073089700996678
+                },
+                "span_multiset": {
+                  "tp": 60,
+                  "fp": 1468,
+                  "fn": 2070,
+                  "precision": 0.03926701570680628,
+                  "recall": 0.028169014084507043,
+                  "f1": 0.032804811372334604
+                }
+              }
+            },
+            "music": {
+              "samples": 380,
+              "metrics": {
+                "entity_set": {
+                  "tp": 583,
+                  "fp": 725,
+                  "fn": 2068,
+                  "precision": 0.44571865443425074,
+                  "recall": 0.21991701244813278,
+                  "f1": 0.29451881788330386
+                },
+                "span_multiset": {
+                  "tp": 54,
+                  "fp": 1264,
+                  "fn": 2625,
+                  "precision": 0.0409711684370258,
+                  "recall": 0.020156774916013438,
+                  "f1": 0.027020265198899173
+                }
+              }
+            },
+            "politics": {
+              "samples": 541,
+              "metrics": {
+                "entity_set": {
+                  "tp": 525,
+                  "fp": 1442,
+                  "fn": 2890,
+                  "precision": 0.2669039145907473,
+                  "recall": 0.15373352855051245,
+                  "f1": 0.19509476031215164
+                },
+                "span_multiset": {
+                  "tp": 65,
+                  "fp": 1944,
+                  "fn": 3417,
+                  "precision": 0.03235440517670483,
+                  "recall": 0.018667432510051693,
+                  "f1": 0.023675104716809323
+                }
+              }
+            },
+            "science": {
+              "samples": 450,
+              "metrics": {
+                "entity_set": {
+                  "tp": 478,
+                  "fp": 1087,
+                  "fn": 2003,
+                  "precision": 0.30543130990415335,
+                  "recall": 0.19266424828698106,
+                  "f1": 0.23628274839347507
+                },
+                "span_multiset": {
+                  "tp": 76,
+                  "fp": 1514,
+                  "fn": 2462,
+                  "precision": 0.04779874213836478,
+                  "recall": 0.029944838455476755,
+                  "f1": 0.03682170542635659
+                }
+              }
+            }
+          },
+          "low_rank_comparisons": {
+            "16": {
+              "candidate": "ta_l1_r16",
+              "macro_f1": {
+                "entity_set": 0.23927169833207976,
+                "span_multiset": 0.029350433245226015
+              },
+              "dense_minus_low_rank_macro_f1": {
+                "entity_set": 0.0036541459713066993,
+                "span_multiset": -0.0005734532604324757
+              },
+              "dense_minus_low_rank_per_scene": {
+                "ai": {
+                  "entity_set": 0.011195746632028242,
+                  "span_multiset": 0.0049650160707983455
+                },
+                "literature": {
+                  "entity_set": -0.00021315379413755497,
+                  "span_multiset": -0.0038472674022824588
+                },
+                "music": {
+                  "entity_set": 0.00025322432193558564,
+                  "span_multiset": -0.0033733571229742666
+                },
+                "politics": {
+                  "entity_set": 0.0027799283091815563,
+                  "span_multiset": 0.0014771425625152886
+                },
+                "science": {
+                  "entity_set": 0.00425498438752564,
+                  "span_multiset": -0.002088800410219284
+                }
+              }
+            },
+            "18": {
+              "candidate": "ta_l1_r18",
+              "macro_f1": {
+                "entity_set": 0.24173215600376144,
+                "span_multiset": 0.03017801889454973
+              },
+              "dense_minus_low_rank_macro_f1": {
+                "entity_set": 0.0011936882996250175,
+                "span_multiset": -0.0014010389097561908
+              },
+              "dense_minus_low_rank_per_scene": {
+                "ai": {
+                  "entity_set": 0.0013735107123814816,
+                  "span_multiset": 0.00224105158909893
+                },
+                "literature": {
+                  "entity_set": 0.007336848549625963,
+                  "span_multiset": -0.00026214922287069037
+                },
+                "music": {
+                  "entity_set": -0.0018333833745577954,
+                  "span_multiset": -0.00586463764116062
+                },
+                "politics": {
+                  "entity_set": -0.0019841821910837054,
+                  "span_multiset": -0.0002509420477366277
+                },
+                "science": {
+                  "entity_set": 0.0010756478017591165,
+                  "span_multiset": -0.0028685172261119427
+                }
+              }
+            }
+          }
+        },
+        "dare_p0p5_l1_dense": {
+          "config": {
+            "name": "dare_p0p5_l1_dense",
+            "drop_rate": 0.5,
+            "lambda_value": 1.0
+          },
+          "macro_f1": {
+            "entity_set": 0.24271935379883727,
+            "span_multiset": 0.029172087130221434
+          },
+          "diagnostic_file_bytes": 335557053,
+          "diagnostic_payload_bytes": 335544320,
+          "per_scene": {
+            "ai": {
+              "samples": 350,
+              "metrics": {
+                "entity_set": {
+                  "tp": 251,
+                  "fp": 989,
+                  "fn": 1280,
+                  "precision": 0.20241935483870968,
+                  "recall": 0.16394513389941215,
+                  "f1": 0.18116203536629377
+                },
+                "span_multiset": {
+                  "tp": 28,
+                  "fp": 1231,
+                  "fn": 1521,
+                  "precision": 0.022239872915011914,
+                  "recall": 0.018076178179470628,
+                  "f1": 0.019943019943019946
+                }
+              }
+            },
+            "literature": {
+              "samples": 400,
+              "metrics": {
+                "entity_set": {
+                  "tp": 536,
+                  "fp": 921,
+                  "fn": 1566,
+                  "precision": 0.3678792038435141,
+                  "recall": 0.25499524262607043,
+                  "f1": 0.3012082045518404
+                },
+                "span_multiset": {
+                  "tp": 62,
+                  "fp": 1408,
+                  "fn": 2068,
+                  "precision": 0.04217687074829932,
+                  "recall": 0.02910798122065728,
+                  "f1": 0.034444444444444444
+                }
+              }
+            },
+            "music": {
+              "samples": 380,
+              "metrics": {
+                "entity_set": {
+                  "tp": 583,
+                  "fp": 720,
+                  "fn": 2068,
+                  "precision": 0.4474290099769762,
+                  "recall": 0.21991701244813278,
+                  "f1": 0.29489124936772887
+                },
+                "span_multiset": {
+                  "tp": 63,
+                  "fp": 1249,
+                  "fn": 2616,
+                  "precision": 0.04801829268292683,
+                  "recall": 0.023516237402015677,
+                  "f1": 0.03157103482836382
+                }
+              }
+            },
+            "politics": {
+              "samples": 541,
+              "metrics": {
+                "entity_set": {
+                  "tp": 517,
+                  "fp": 1427,
+                  "fn": 2898,
+                  "precision": 0.26594650205761317,
+                  "recall": 0.1513909224011713,
+                  "f1": 0.19294644523231946
+                },
+                "span_multiset": {
+                  "tp": 56,
+                  "fp": 1926,
+                  "fn": 3426,
+                  "precision": 0.028254288597376387,
+                  "recall": 0.016082711085583,
+                  "f1": 0.020497803806734993
+                }
+              }
+            },
+            "science": {
+              "samples": 450,
+              "metrics": {
+                "entity_set": {
+                  "tp": 497,
+                  "fp": 1106,
+                  "fn": 1984,
+                  "precision": 0.31004366812227074,
+                  "recall": 0.20032245062474807,
+                  "f1": 0.24338883447600393
+                },
+                "span_multiset": {
+                  "tp": 82,
+                  "fp": 1542,
+                  "fn": 2456,
+                  "precision": 0.050492610837438424,
+                  "recall": 0.03230890464933018,
+                  "f1": 0.03940413262854397
+                }
+              }
+            }
+          },
+          "low_rank_comparisons": {
+            "16": {
+              "candidate": "dare_p0p5_l1_r16",
+              "macro_f1": {
+                "entity_set": 0.24230114570202863,
+                "span_multiset": 0.02833390462007284
+              },
+              "dense_minus_low_rank_macro_f1": {
+                "entity_set": 0.0004182080968086477,
+                "span_multiset": 0.0008381825101485933
+              },
+              "dense_minus_low_rank_per_scene": {
+                "ai": {
+                  "entity_set": 0.0029513571556155915,
+                  "span_multiset": -0.0021446181047178534
+                },
+                "literature": {
+                  "entity_set": -0.00010062307277675098,
+                  "span_multiset": 0.003624411422980499
+                },
+                "music": {
+                  "entity_set": -0.00470794902906474,
+                  "span_multiset": 0.004268974763831677
+                },
+                "politics": {
+                  "entity_set": -0.002202601240555907,
+                  "span_multiset": -0.0013005613158808133
+                },
+                "science": {
+                  "entity_set": 0.0061508566708251,
+                  "span_multiset": -0.0002572942154705424
+                }
+              }
+            },
+            "18": {
+              "candidate": "dare_p0p5_l1_r18",
+              "macro_f1": {
+                "entity_set": 0.24195639054954113,
+                "span_multiset": 0.029263234545860908
+              },
+              "dense_minus_low_rank_macro_f1": {
+                "entity_set": 0.0007629632492961447,
+                "span_multiset": -9.114741563947398e-05
+              },
+              "dense_minus_low_rank_per_scene": {
+                "ai": {
+                  "entity_set": 0.00018590426547437922,
+                  "span_multiset": -0.0018495986861540442
+                },
+                "literature": {
+                  "entity_set": -0.0009620792545035339,
+                  "span_multiset": -0.00019949286652613807
+                },
+                "music": {
+                  "entity_set": -0.002128535255361552,
+                  "span_multiset": 0.0038001446721525646
+                },
+                "politics": {
+                  "entity_set": 4.924897063723899e-05,
+                  "span_multiset": 0.001066089782903644
+                },
+                "science": {
+                  "entity_set": 0.006670277520234247,
+                  "span_multiset": -0.0032728799805733927
+                }
+              }
+            }
+          }
+        }
+      },
+      "numerical": {
+        "module_count": 32,
+        "per_module": {
+          "model.layers.0.self_attn.q_proj": {
+            "dense_relative": 6.537279337987518e-08,
+            "thin_qr_untruncated_relative": 4.91302607821925e-06,
+            "fp32_truncated_relative": 6.480313010996e-06,
+            "bf16_deployment_relative": 0.00024255556722461378
+          },
+          "model.layers.0.self_attn.v_proj": {
+            "dense_relative": 6.523357846768874e-08,
+            "thin_qr_untruncated_relative": 5.39368862133716e-06,
+            "fp32_truncated_relative": 6.4406920268793e-06,
+            "bf16_deployment_relative": 0.0003356342707363002
+          },
+          "model.layers.1.self_attn.q_proj": {
+            "dense_relative": 6.675313177840662e-08,
+            "thin_qr_untruncated_relative": 6.483803046656831e-06,
+            "fp32_truncated_relative": 7.607830575385366e-06,
+            "bf16_deployment_relative": 0.00036446197751933507
+          },
+          "model.layers.1.self_attn.v_proj": {
+            "dense_relative": 6.594295965785194e-08,
+            "thin_qr_untruncated_relative": 4.1200097285575654e-06,
+            "fp32_truncated_relative": 1.525410028547602e-05,
+            "bf16_deployment_relative": 0.0003486916553195022
+          },
+          "model.layers.10.self_attn.q_proj": {
+            "dense_relative": 6.619137529878895e-08,
+            "thin_qr_untruncated_relative": 3.327378201752406e-05,
+            "fp32_truncated_relative": 3.556933433688972e-05,
+            "bf16_deployment_relative": 0.0005285641116639983
+          },
+          "model.layers.10.self_attn.v_proj": {
+            "dense_relative": 6.544035305567291e-08,
+            "thin_qr_untruncated_relative": 4.447052564966095e-06,
+            "fp32_truncated_relative": 5.958898061702125e-06,
+            "bf16_deployment_relative": 0.00032047472323336454
+          },
+          "model.layers.11.self_attn.q_proj": {
+            "dense_relative": 6.543015710173595e-08,
+            "thin_qr_untruncated_relative": 5.502982809971525e-06,
+            "fp32_truncated_relative": 5.936125337321999e-06,
+            "bf16_deployment_relative": 0.0002522545332654484
+          },
+          "model.layers.11.self_attn.v_proj": {
+            "dense_relative": 6.480212887070794e-08,
+            "thin_qr_untruncated_relative": 3.894343132016321e-06,
+            "fp32_truncated_relative": 3.860926362147267e-06,
+            "bf16_deployment_relative": 0.000346996206252575
+          },
+          "model.layers.12.self_attn.q_proj": {
+            "dense_relative": 6.705291542491059e-08,
+            "thin_qr_untruncated_relative": 5.433731802135681e-06,
+            "fp32_truncated_relative": 5.631923035015506e-06,
+            "bf16_deployment_relative": 0.0002731758344155579
+          },
+          "model.layers.12.self_attn.v_proj": {
+            "dense_relative": 6.540853984051365e-08,
+            "thin_qr_untruncated_relative": 4.2557933194746705e-06,
+            "fp32_truncated_relative": 4.54188141247834e-06,
+            "bf16_deployment_relative": 0.0002686148342733075
+          },
+          "model.layers.13.self_attn.q_proj": {
+            "dense_relative": 6.719156173511158e-08,
+            "thin_qr_untruncated_relative": 5.36864598752109e-06,
+            "fp32_truncated_relative": 6.0172517054361724e-06,
+            "bf16_deployment_relative": 0.00022745315582382316
+          },
+          "model.layers.13.self_attn.v_proj": {
+            "dense_relative": 6.475086416428602e-08,
+            "thin_qr_untruncated_relative": 3.392672554979435e-06,
+            "fp32_truncated_relative": 3.4737280030686875e-06,
+            "bf16_deployment_relative": 0.00018060844219026958
+          },
+          "model.layers.14.self_attn.q_proj": {
+            "dense_relative": 6.571605725543349e-08,
+            "thin_qr_untruncated_relative": 3.1724547206106203e-06,
+            "fp32_truncated_relative": 3.426204996847457e-06,
+            "bf16_deployment_relative": 0.00034526725281708195
+          },
+          "model.layers.14.self_attn.v_proj": {
+            "dense_relative": 6.515172167457118e-08,
+            "thin_qr_untruncated_relative": 5.169436570441589e-06,
+            "fp32_truncated_relative": 5.346824594059393e-06,
+            "bf16_deployment_relative": 0.00021389501445515322
+          },
+          "model.layers.15.self_attn.q_proj": {
+            "dense_relative": 6.608393808528734e-08,
+            "thin_qr_untruncated_relative": 5.22024090308961e-06,
+            "fp32_truncated_relative": 5.334056975156955e-06,
+            "bf16_deployment_relative": 0.00023071316763761523
+          },
+          "model.layers.15.self_attn.v_proj": {
+            "dense_relative": 6.517838287552663e-08,
+            "thin_qr_untruncated_relative": 3.7442323489951876e-06,
+            "fp32_truncated_relative": 3.9359418059238375e-06,
+            "bf16_deployment_relative": 0.0002982796815788548
+          },
+          "model.layers.2.self_attn.q_proj": {
+            "dense_relative": 6.703692338916287e-08,
+            "thin_qr_untruncated_relative": 7.059854941442991e-06,
+            "fp32_truncated_relative": 7.79802263764256e-06,
+            "bf16_deployment_relative": 0.00029536341626272783
+          },
+          "model.layers.2.self_attn.v_proj": {
+            "dense_relative": 6.531667096213609e-08,
+            "thin_qr_untruncated_relative": 3.6716005746436806e-06,
+            "fp32_truncated_relative": 6.5606646422481815e-06,
+            "bf16_deployment_relative": 0.00023058860038572537
+          },
+          "model.layers.3.self_attn.q_proj": {
+            "dense_relative": 6.578363638052484e-08,
+            "thin_qr_untruncated_relative": 6.7285993011057505e-06,
+            "fp32_truncated_relative": 1.452705273827176e-05,
+            "bf16_deployment_relative": 0.0003588075898905476
+          },
+          "model.layers.3.self_attn.v_proj": {
+            "dense_relative": 6.538133057092436e-08,
+            "thin_qr_untruncated_relative": 4.527858645909305e-06,
+            "fp32_truncated_relative": 4.9782577978772055e-06,
+            "bf16_deployment_relative": 0.0004262656808290036
+          },
+          "model.layers.4.self_attn.q_proj": {
+            "dense_relative": 6.55679972977335e-08,
+            "thin_qr_untruncated_relative": 5.064874847800395e-06,
+            "fp32_truncated_relative": 5.544156676128686e-06,
+            "bf16_deployment_relative": 0.00021787788115935973
+          },
+          "model.layers.4.self_attn.v_proj": {
+            "dense_relative": 6.466875606504322e-08,
+            "thin_qr_untruncated_relative": 3.8666385594889915e-06,
+            "fp32_truncated_relative": 4.396197758707248e-06,
+            "bf16_deployment_relative": 0.00029193914578091876
+          },
+          "model.layers.5.self_attn.q_proj": {
+            "dense_relative": 6.652780941841491e-08,
+            "thin_qr_untruncated_relative": 4.168596268584888e-06,
+            "fp32_truncated_relative": 4.290310059753009e-06,
+            "bf16_deployment_relative": 0.00018971073163476644
+          },
+          "model.layers.5.self_attn.v_proj": {
+            "dense_relative": 6.444838319447415e-08,
+            "thin_qr_untruncated_relative": 4.265439164492072e-06,
+            "fp32_truncated_relative": 4.552811684070785e-06,
+            "bf16_deployment_relative": 0.0003225615210266542
+          },
+          "model.layers.6.self_attn.q_proj": {
+            "dense_relative": 6.772258423294187e-08,
+            "thin_qr_untruncated_relative": 6.1149535993885e-06,
+            "fp32_truncated_relative": 1.5207798937063535e-05,
+            "bf16_deployment_relative": 0.0002452550907031148
+          },
+          "model.layers.6.self_attn.v_proj": {
+            "dense_relative": 6.312498329287056e-08,
+            "thin_qr_untruncated_relative": 2.416598660019359e-06,
+            "fp32_truncated_relative": 2.548439723262633e-06,
+            "bf16_deployment_relative": 0.000424593772557786
+          },
+          "model.layers.7.self_attn.q_proj": {
+            "dense_relative": 6.551114852109851e-08,
+            "thin_qr_untruncated_relative": 5.256644669163964e-06,
+            "fp32_truncated_relative": 5.4392889598752485e-06,
+            "bf16_deployment_relative": 0.00025238589602095415
+          },
+          "model.layers.7.self_attn.v_proj": {
+            "dense_relative": 6.523220568841928e-08,
+            "thin_qr_untruncated_relative": 4.767480767759959e-06,
+            "fp32_truncated_relative": 4.863807087894251e-06,
+            "bf16_deployment_relative": 0.00024159687689922035
+          },
+          "model.layers.8.self_attn.q_proj": {
+            "dense_relative": 6.557287583918908e-08,
+            "thin_qr_untruncated_relative": 5.793597978346106e-06,
+            "fp32_truncated_relative": 5.92586692047067e-06,
+            "bf16_deployment_relative": 0.0002817315106798166
+          },
+          "model.layers.8.self_attn.v_proj": {
+            "dense_relative": 6.572253761300767e-08,
+            "thin_qr_untruncated_relative": 4.703648687228999e-06,
+            "fp32_truncated_relative": 5.001169289478982e-06,
+            "bf16_deployment_relative": 0.00032267990195674104
+          },
+          "model.layers.9.self_attn.q_proj": {
+            "dense_relative": 6.5049859954531e-08,
+            "thin_qr_untruncated_relative": 5.878228093964303e-06,
+            "fp32_truncated_relative": 6.105435766641967e-06,
+            "bf16_deployment_relative": 0.0002525920070437433
+          },
+          "model.layers.9.self_attn.v_proj": {
+            "dense_relative": 6.566740918546763e-08,
+            "thin_qr_untruncated_relative": 5.30391658183356e-06,
+            "fp32_truncated_relative": 5.560863088975623e-06,
+            "bf16_deployment_relative": 0.00019103745040185315
+          }
+        },
+        "max_errors": {
+          "dense_relative": 6.772258423294187e-08,
+          "thin_qr_untruncated_relative": 3.327378201752406e-05,
+          "fp32_truncated_relative": 3.556933433688972e-05,
+          "bf16_deployment_relative": 0.0005285641116639983
+        },
+        "checks": {
+          "dense_relative": true,
+          "fp32_truncated_relative": true,
+          "bf16_deployment_relative": true,
+          "thin_qr_untruncated_relative": true
+        },
+        "tolerances": {
+          "dense_relative": 1e-06,
+          "fp32_truncated_relative": 0.0001,
+          "bf16_deployment_relative": 0.01
+        },
+        "passed": true
+      },
+      "samples": 4242
+    },
+    "42": {
+      "candidates": {
+        "ta_l1_dense": {
+          "config": {
+            "name": "ta_l1_dense",
+            "drop_rate": 0.0,
+            "lambda_value": 1.0
+          },
+          "macro_f1": {
+            "entity_set": 0.24912920165580005,
+            "span_multiset": 0.02923287487174547
+          },
+          "diagnostic_file_bytes": 335557053,
+          "diagnostic_payload_bytes": 335544320,
+          "per_scene": {
+            "ai": {
+              "samples": 350,
+              "metrics": {
+                "entity_set": {
+                  "tp": 239,
+                  "fp": 981,
+                  "fn": 1292,
+                  "precision": 0.1959016393442623,
+                  "recall": 0.15610711952971915,
+                  "f1": 0.1737549981824791
+                },
+                "span_multiset": {
+                  "tp": 30,
+                  "fp": 1207,
+                  "fn": 1519,
+                  "precision": 0.024252223120452707,
+                  "recall": 0.019367333763718526,
+                  "f1": 0.021536252692031587
+                }
+              }
+            },
+            "literature": {
+              "samples": 400,
+              "metrics": {
+                "entity_set": {
+                  "tp": 558,
+                  "fp": 908,
+                  "fn": 1544,
+                  "precision": 0.3806275579809004,
+                  "recall": 0.2654614652711703,
+                  "f1": 0.312780269058296
+                },
+                "span_multiset": {
+                  "tp": 75,
+                  "fp": 1406,
+                  "fn": 2055,
+                  "precision": 0.05064145847400405,
+                  "recall": 0.035211267605633804,
+                  "f1": 0.04153973968429798
+                }
+              }
+            },
+            "music": {
+              "samples": 380,
+              "metrics": {
+                "entity_set": {
+                  "tp": 601,
+                  "fp": 712,
+                  "fn": 2050,
+                  "precision": 0.45773038842345776,
+                  "recall": 0.22670690305545077,
+                  "f1": 0.3032290615539859
+                },
+                "span_multiset": {
+                  "tp": 68,
+                  "fp": 1257,
+                  "fn": 2611,
+                  "precision": 0.05132075471698113,
+                  "recall": 0.0253826054497947,
+                  "f1": 0.03396603396603397
+                }
+              }
+            },
+            "politics": {
+              "samples": 541,
+              "metrics": {
+                "entity_set": {
+                  "tp": 571,
+                  "fp": 1427,
+                  "fn": 2844,
+                  "precision": 0.2857857857857858,
+                  "recall": 0.167203513909224,
+                  "f1": 0.2109735821171254
+                },
+                "span_multiset": {
+                  "tp": 47,
+                  "fp": 1991,
+                  "fn": 3435,
+                  "precision": 0.023061825318940136,
+                  "recall": 0.013497989661114302,
+                  "f1": 0.01702898550724638
+                }
+              }
+            },
+            "science": {
+              "samples": 450,
+              "metrics": {
+                "entity_set": {
+                  "tp": 493,
+                  "fp": 1052,
+                  "fn": 1988,
+                  "precision": 0.31909385113268607,
+                  "recall": 0.19871019750100766,
+                  "f1": 0.2449080973671138
+                },
+                "span_multiset": {
+                  "tp": 66,
+                  "fp": 1509,
+                  "fn": 2472,
+                  "precision": 0.0419047619047619,
+                  "recall": 0.026004728132387706,
+                  "f1": 0.032093362509117436
+                }
+              }
+            }
+          },
+          "low_rank_comparisons": {
+            "16": {
+              "candidate": "ta_l1_r16",
+              "macro_f1": {
+                "entity_set": 0.2480349948515814,
+                "span_multiset": 0.029852328152524924
+              },
+              "dense_minus_low_rank_macro_f1": {
+                "entity_set": 0.0010942068042186504,
+                "span_multiset": -0.0006194532807794542
+              },
+              "dense_minus_low_rank_per_scene": {
+                "ai": {
+                  "entity_set": -0.004505871382738252,
+                  "span_multiset": 0.002924942742138961
+                },
+                "literature": {
+                  "entity_set": 0.011494634625652034,
+                  "span_multiset": -0.0032363797186870935
+                },
+                "music": {
+                  "entity_set": -0.001393317834748664,
+                  "span_multiset": 0.0009577819030182136
+                },
+                "politics": {
+                  "entity_set": 0.0015766157834221362,
+                  "span_multiset": -0.0029310943330729776
+                },
+                "science": {
+                  "entity_set": -0.0017010271704940294,
+                  "span_multiset": -0.0008125169972943713
+                }
+              }
+            },
+            "18": {
+              "candidate": "ta_l1_r18",
+              "macro_f1": {
+                "entity_set": 0.2498660095953178,
+                "span_multiset": 0.028348626465102143
+              },
+              "dense_minus_low_rank_macro_f1": {
+                "entity_set": -0.0007368079395177474,
+                "span_multiset": 0.0008842484066433273
+              },
+              "dense_minus_low_rank_per_scene": {
+                "ai": {
+                  "entity_set": -0.005723013973402191,
+                  "span_multiset": 0.0017552565775843937
+                },
+                "literature": {
+                  "entity_set": 0.002367695384425661,
+                  "span_multiset": 0.001051664254458816
+                },
+                "music": {
+                  "entity_set": 0.003432313586506197,
+                  "span_multiset": 0.00277891122961545
+                },
+                "politics": {
+                  "entity_set": -0.003801459541826646,
+                  "span_multiset": -0.003660669665167409
+                },
+                "science": {
+                  "entity_set": 4.042484670815916e-05,
+                  "span_multiset": 0.002496079636725393
+                }
+              }
+            }
+          }
+        },
+        "dare_p0p3_l1_dense": {
+          "config": {
+            "name": "dare_p0p3_l1_dense",
+            "drop_rate": 0.3,
+            "lambda_value": 1.0
+          },
+          "macro_f1": {
+            "entity_set": 0.24901121481217964,
+            "span_multiset": 0.027469475172422163
+          },
+          "diagnostic_file_bytes": 335557053,
+          "diagnostic_payload_bytes": 335544320,
+          "per_scene": {
+            "ai": {
+              "samples": 350,
+              "metrics": {
+                "entity_set": {
+                  "tp": 245,
+                  "fp": 985,
+                  "fn": 1286,
+                  "precision": 0.1991869918699187,
+                  "recall": 0.16002612671456565,
+                  "f1": 0.17747193045997825
+                },
+                "span_multiset": {
+                  "tp": 27,
+                  "fp": 1218,
+                  "fn": 1522,
+                  "precision": 0.021686746987951807,
+                  "recall": 0.017430600387346677,
+                  "f1": 0.019327129563350035
+                }
+              }
+            },
+            "literature": {
+              "samples": 400,
+              "metrics": {
+                "entity_set": {
+                  "tp": 560,
+                  "fp": 921,
+                  "fn": 1542,
+                  "precision": 0.37812288993923027,
+                  "recall": 0.2664129400570885,
+                  "f1": 0.31258721741557355
+                },
+                "span_multiset": {
+                  "tp": 75,
+                  "fp": 1424,
+                  "fn": 2055,
+                  "precision": 0.05003335557038025,
+                  "recall": 0.035211267605633804,
+                  "f1": 0.041333700744006614
+                }
+              }
+            },
+            "music": {
+              "samples": 380,
+              "metrics": {
+                "entity_set": {
+                  "tp": 586,
+                  "fp": 690,
+                  "fn": 2065,
+                  "precision": 0.4592476489028213,
+                  "recall": 0.22104866088268577,
+                  "f1": 0.2984466513878279
+                },
+                "span_multiset": {
+                  "tp": 61,
+                  "fp": 1232,
+                  "fn": 2618,
+                  "precision": 0.04717710750193349,
+                  "recall": 0.02276969018290407,
+                  "f1": 0.03071500503524673
+                }
+              }
+            },
+            "politics": {
+              "samples": 541,
+              "metrics": {
+                "entity_set": {
+                  "tp": 572,
+                  "fp": 1405,
+                  "fn": 2843,
+                  "precision": 0.2893272635306019,
+                  "recall": 0.16749633967789165,
+                  "f1": 0.2121661721068249
+                },
+                "span_multiset": {
+                  "tp": 52,
+                  "fp": 1969,
+                  "fn": 3430,
+                  "precision": 0.025729836714497772,
+                  "recall": 0.014933946008041356,
+                  "f1": 0.01889878248228239
+                }
+              }
+            },
+            "science": {
+              "samples": 450,
+              "metrics": {
+                "entity_set": {
+                  "tp": 495,
+                  "fp": 1075,
+                  "fn": 1986,
+                  "precision": 0.31528662420382164,
+                  "recall": 0.19951632406287786,
+                  "f1": 0.24438410269069363
+                },
+                "span_multiset": {
+                  "tp": 56,
+                  "fp": 1543,
+                  "fn": 2482,
+                  "precision": 0.035021888680425266,
+                  "recall": 0.02206461780929866,
+                  "f1": 0.027072758037225045
+                }
+              }
+            }
+          },
+          "low_rank_comparisons": {
+            "16": {
+              "candidate": "dare_p0p3_l1_r16",
+              "macro_f1": {
+                "entity_set": 0.24992872742392735,
+                "span_multiset": 0.027835402844826426
+              },
+              "dense_minus_low_rank_macro_f1": {
+                "entity_set": -0.0009175126117477173,
+                "span_multiset": -0.00036592767240426274
+              },
+              "dense_minus_low_rank_per_scene": {
+                "ai": {
+                  "entity_set": -5.133367745910333e-05,
+                  "span_multiset": 0.0009395765223316442
+                },
+                "literature": {
+                  "entity_set": -0.0005243285726848068,
+                  "span_multiset": 0.0031910805118341434
+                },
+                "music": {
+                  "entity_set": -0.005012071156983988,
+                  "span_multiset": -0.002776622057979964
+                },
+                "politics": {
+                  "entity_set": 0.001969227508996807,
+                  "span_multiset": 0.0008417221717009551
+                },
+                "science": {
+                  "entity_set": -0.0009690571606074949,
+                  "span_multiset": -0.004025395509908096
+                }
+              }
+            },
+            "18": {
+              "candidate": "dare_p0p3_l1_r18",
+              "macro_f1": {
+                "entity_set": 0.2506239127719509,
+                "span_multiset": 0.026862925756872612
+              },
+              "dense_minus_low_rank_macro_f1": {
+                "entity_set": -0.0016126979597712587,
+                "span_multiset": 0.000606549415549551
+              },
+              "dense_minus_low_rank_per_scene": {
+                "ai": {
+                  "entity_set": -0.002650064516699163,
+                  "span_multiset": 0.0023118867416556006
+                },
+                "literature": {
+                  "entity_set": 0.00549620680697499,
+                  "span_multiset": 0.001609562812972136
+                },
+                "music": {
+                  "entity_set": -0.012062503365119215,
+                  "span_multiset": -0.0020393373965150556
+                },
+                "politics": {
+                  "entity_set": 0.002182749745432394,
+                  "span_multiset": 0.002274279410363348
+                },
+                "science": {
+                  "entity_set": -0.001029878469445189,
+                  "span_multiset": -0.0011236444907282844
+                }
+              }
+            }
+          }
+        }
+      },
+      "numerical": {
+        "module_count": 32,
+        "per_module": {
+          "model.layers.0.self_attn.q_proj": {
+            "dense_relative": 6.667277103513264e-08,
+            "thin_qr_untruncated_relative": 5.073382442595334e-06,
+            "fp32_truncated_relative": 5.711836975688364e-06,
+            "bf16_deployment_relative": 0.00021431827871859187
+          },
+          "model.layers.0.self_attn.v_proj": {
+            "dense_relative": 6.490313664630577e-08,
+            "thin_qr_untruncated_relative": 4.084576860467266e-06,
+            "fp32_truncated_relative": 4.489355566848644e-06,
+            "bf16_deployment_relative": 0.0005361447208090079
+          },
+          "model.layers.1.self_attn.q_proj": {
+            "dense_relative": 6.748920741817506e-08,
+            "thin_qr_untruncated_relative": 6.1601603456055705e-06,
+            "fp32_truncated_relative": 1.1330800653556844e-05,
+            "bf16_deployment_relative": 0.00032701331070137296
+          },
+          "model.layers.1.self_attn.v_proj": {
+            "dense_relative": 6.60131463107216e-08,
+            "thin_qr_untruncated_relative": 5.368521130674861e-06,
+            "fp32_truncated_relative": 5.7326257508084425e-06,
+            "bf16_deployment_relative": 0.0002324603311992181
+          },
+          "model.layers.10.self_attn.q_proj": {
+            "dense_relative": 6.571885486954459e-08,
+            "thin_qr_untruncated_relative": 6.868471324854134e-06,
+            "fp32_truncated_relative": 7.348441255727519e-06,
+            "bf16_deployment_relative": 0.00024107177023799487
+          },
+          "model.layers.10.self_attn.v_proj": {
+            "dense_relative": 6.588977330998936e-08,
+            "thin_qr_untruncated_relative": 5.050456720041799e-06,
+            "fp32_truncated_relative": 7.5645763212121025e-06,
+            "bf16_deployment_relative": 0.00026158985962578815
+          },
+          "model.layers.11.self_attn.q_proj": {
+            "dense_relative": 6.558405133119396e-08,
+            "thin_qr_untruncated_relative": 9.726626403717794e-06,
+            "fp32_truncated_relative": 1.0074966957317036e-05,
+            "bf16_deployment_relative": 0.00029631568316351145
+          },
+          "model.layers.11.self_attn.v_proj": {
+            "dense_relative": 6.539407447098321e-08,
+            "thin_qr_untruncated_relative": 6.000688004212327e-06,
+            "fp32_truncated_relative": 6.198250245384795e-06,
+            "bf16_deployment_relative": 0.00023344896052861867
+          },
+          "model.layers.12.self_attn.q_proj": {
+            "dense_relative": 6.670573202759063e-08,
+            "thin_qr_untruncated_relative": 4.4433781065237e-06,
+            "fp32_truncated_relative": 4.8505373281358635e-06,
+            "bf16_deployment_relative": 0.0002132949230912588
+          },
+          "model.layers.12.self_attn.v_proj": {
+            "dense_relative": 6.565668132990258e-08,
+            "thin_qr_untruncated_relative": 2.985112239907003e-06,
+            "fp32_truncated_relative": 3.0601567843815073e-06,
+            "bf16_deployment_relative": 0.00019427457234136598
+          },
+          "model.layers.13.self_attn.q_proj": {
+            "dense_relative": 6.643948707531369e-08,
+            "thin_qr_untruncated_relative": 5.2129686675428785e-06,
+            "fp32_truncated_relative": 5.1899920851228344e-06,
+            "bf16_deployment_relative": 0.0002732109914085973
+          },
+          "model.layers.13.self_attn.v_proj": {
+            "dense_relative": 6.503168393081975e-08,
+            "thin_qr_untruncated_relative": 5.579837889071565e-06,
+            "fp32_truncated_relative": 5.860992696177697e-06,
+            "bf16_deployment_relative": 0.00018327834576763424
+          },
+          "model.layers.14.self_attn.q_proj": {
+            "dense_relative": 6.5699014077716e-08,
+            "thin_qr_untruncated_relative": 5.829371369787282e-06,
+            "fp32_truncated_relative": 6.292302002504882e-06,
+            "bf16_deployment_relative": 0.00033949219071222454
+          },
+          "model.layers.14.self_attn.v_proj": {
+            "dense_relative": 6.503249853197612e-08,
+            "thin_qr_untruncated_relative": 4.033478712373733e-06,
+            "fp32_truncated_relative": 4.056006442854714e-06,
+            "bf16_deployment_relative": 0.00029568614424709563
+          },
+          "model.layers.15.self_attn.q_proj": {
+            "dense_relative": 6.587421765804814e-08,
+            "thin_qr_untruncated_relative": 8.779896810023956e-06,
+            "fp32_truncated_relative": 9.091822653678043e-06,
+            "bf16_deployment_relative": 0.00034169051310839807
+          },
+          "model.layers.15.self_attn.v_proj": {
+            "dense_relative": 6.519415994699974e-08,
+            "thin_qr_untruncated_relative": 1.043071866002191e-05,
+            "fp32_truncated_relative": 1.0159698807113626e-05,
+            "bf16_deployment_relative": 0.00040094796402891737
+          },
+          "model.layers.2.self_attn.q_proj": {
+            "dense_relative": 6.680890998068471e-08,
+            "thin_qr_untruncated_relative": 6.8193940203625405e-06,
+            "fp32_truncated_relative": 8.13761269035118e-06,
+            "bf16_deployment_relative": 0.00029761311196298805
+          },
+          "model.layers.2.self_attn.v_proj": {
+            "dense_relative": 6.577070957257078e-08,
+            "thin_qr_untruncated_relative": 4.096304727937357e-06,
+            "fp32_truncated_relative": 5.024190545844395e-06,
+            "bf16_deployment_relative": 0.00024235562965450167
+          },
+          "model.layers.3.self_attn.q_proj": {
+            "dense_relative": 6.576706816319484e-08,
+            "thin_qr_untruncated_relative": 3.7292927728185536e-06,
+            "fp32_truncated_relative": 4.315603288022562e-06,
+            "bf16_deployment_relative": 0.0003230476572412743
+          },
+          "model.layers.3.self_attn.v_proj": {
+            "dense_relative": 6.518926253119036e-08,
+            "thin_qr_untruncated_relative": 5.05984603922951e-06,
+            "fp32_truncated_relative": 5.256959820580191e-06,
+            "bf16_deployment_relative": 0.00027873887475999296
+          },
+          "model.layers.4.self_attn.q_proj": {
+            "dense_relative": 6.543437873654267e-08,
+            "thin_qr_untruncated_relative": 8.913376951137358e-06,
+            "fp32_truncated_relative": 1.0840799285034098e-05,
+            "bf16_deployment_relative": 0.0002979717782728553
+          },
+          "model.layers.4.self_attn.v_proj": {
+            "dense_relative": 6.468370099240722e-08,
+            "thin_qr_untruncated_relative": 3.7351739004079887e-06,
+            "fp32_truncated_relative": 3.979799318494155e-06,
+            "bf16_deployment_relative": 0.0003925552543032904
+          },
+          "model.layers.5.self_attn.q_proj": {
+            "dense_relative": 6.651772204995063e-08,
+            "thin_qr_untruncated_relative": 6.914047570209122e-06,
+            "fp32_truncated_relative": 7.848842712744715e-06,
+            "bf16_deployment_relative": 0.0003416211430461282
+          },
+          "model.layers.5.self_attn.v_proj": {
+            "dense_relative": 6.467880138949346e-08,
+            "thin_qr_untruncated_relative": 5.848432983005038e-06,
+            "fp32_truncated_relative": 6.140387901544497e-06,
+            "bf16_deployment_relative": 0.00034226652390540764
+          },
+          "model.layers.6.self_attn.q_proj": {
+            "dense_relative": 6.698003171919691e-08,
+            "thin_qr_untruncated_relative": 5.824146542511673e-06,
+            "fp32_truncated_relative": 6.375482901405017e-06,
+            "bf16_deployment_relative": 0.00021430559507707144
+          },
+          "model.layers.6.self_attn.v_proj": {
+            "dense_relative": 6.344213098003196e-08,
+            "thin_qr_untruncated_relative": 2.9905044091799193e-06,
+            "fp32_truncated_relative": 3.26176097325099e-06,
+            "bf16_deployment_relative": 0.00018803126192413512
+          },
+          "model.layers.7.self_attn.q_proj": {
+            "dense_relative": 6.545908892579859e-08,
+            "thin_qr_untruncated_relative": 6.677271740296083e-06,
+            "fp32_truncated_relative": 9.097375459735466e-06,
+            "bf16_deployment_relative": 0.00034483478180929224
+          },
+          "model.layers.7.self_attn.v_proj": {
+            "dense_relative": 6.460129554031653e-08,
+            "thin_qr_untruncated_relative": 4.444904338177687e-06,
+            "fp32_truncated_relative": 4.695441379247895e-06,
+            "bf16_deployment_relative": 0.00022181063175326
+          },
+          "model.layers.8.self_attn.q_proj": {
+            "dense_relative": 6.631583417331156e-08,
+            "thin_qr_untruncated_relative": 4.860124211228816e-06,
+            "fp32_truncated_relative": 1.2322078263786124e-05,
+            "bf16_deployment_relative": 0.00028197134537239654
+          },
+          "model.layers.8.self_attn.v_proj": {
+            "dense_relative": 6.556914295821561e-08,
+            "thin_qr_untruncated_relative": 5.2346852937146035e-06,
+            "fp32_truncated_relative": 5.478161269576931e-06,
+            "bf16_deployment_relative": 0.00022436939901291102
+          },
+          "model.layers.9.self_attn.q_proj": {
+            "dense_relative": 6.59296216727969e-08,
+            "thin_qr_untruncated_relative": 7.171889290179046e-06,
+            "fp32_truncated_relative": 7.622547325057819e-06,
+            "bf16_deployment_relative": 0.00020017198616482481
+          },
+          "model.layers.9.self_attn.v_proj": {
+            "dense_relative": 6.509096176118865e-08,
+            "thin_qr_untruncated_relative": 6.089310184692145e-06,
+            "fp32_truncated_relative": 6.3618613719939396e-06,
+            "bf16_deployment_relative": 0.00021157873459794842
+          }
+        },
+        "max_errors": {
+          "dense_relative": 6.748920741817506e-08,
+          "thin_qr_untruncated_relative": 1.043071866002191e-05,
+          "fp32_truncated_relative": 1.2322078263786124e-05,
+          "bf16_deployment_relative": 0.0005361447208090079
+        },
+        "checks": {
+          "dense_relative": true,
+          "fp32_truncated_relative": true,
+          "bf16_deployment_relative": true,
+          "thin_qr_untruncated_relative": true
+        },
+        "tolerances": {
+          "dense_relative": 1e-06,
+          "fp32_truncated_relative": 0.0001,
+          "bf16_deployment_relative": 0.01
+        },
+        "passed": true
+      },
+      "samples": 4242
+    },
+    "123": {
+      "candidates": {
+        "ta_l1_dense": {
+          "config": {
+            "name": "ta_l1_dense",
+            "drop_rate": 0.0,
+            "lambda_value": 1.0
+          },
+          "macro_f1": {
+            "entity_set": 0.2523412475534664,
+            "span_multiset": 0.03114135691313688
+          },
+          "diagnostic_file_bytes": 335557181,
+          "diagnostic_payload_bytes": 335544320,
+          "per_scene": {
+            "ai": {
+              "samples": 350,
+              "metrics": {
+                "entity_set": {
+                  "tp": 243,
+                  "fp": 1003,
+                  "fn": 1288,
+                  "precision": 0.19502407704654895,
+                  "recall": 0.15871979098628347,
+                  "f1": 0.17500900252070578
+                },
+                "span_multiset": {
+                  "tp": 26,
+                  "fp": 1240,
+                  "fn": 1523,
+                  "precision": 0.020537124802527645,
+                  "recall": 0.016785022595222725,
+                  "f1": 0.018472468916518648
+                }
+              }
+            },
+            "literature": {
+              "samples": 400,
+              "metrics": {
+                "entity_set": {
+                  "tp": 538,
+                  "fp": 903,
+                  "fn": 1564,
+                  "precision": 0.37335183900069396,
+                  "recall": 0.2559467174119886,
+                  "f1": 0.30369743155517925
+                },
+                "span_multiset": {
+                  "tp": 68,
+                  "fp": 1391,
+                  "fn": 2062,
+                  "precision": 0.04660726525017135,
+                  "recall": 0.03192488262910798,
+                  "f1": 0.03789356366675954
+                }
+              }
+            },
+            "music": {
+              "samples": 380,
+              "metrics": {
+                "entity_set": {
+                  "tp": 588,
+                  "fp": 697,
+                  "fn": 2063,
+                  "precision": 0.4575875486381323,
+                  "recall": 0.22180309317238778,
+                  "f1": 0.2987804878048781
+                },
+                "span_multiset": {
+                  "tp": 66,
+                  "fp": 1232,
+                  "fn": 2613,
+                  "precision": 0.05084745762711865,
+                  "recall": 0.02463605823068309,
+                  "f1": 0.03319084737239125
+                }
+              }
+            },
+            "politics": {
+              "samples": 541,
+              "metrics": {
+                "entity_set": {
+                  "tp": 628,
+                  "fp": 1338,
+                  "fn": 2787,
+                  "precision": 0.31943031536113936,
+                  "recall": 0.18389458272327966,
+                  "f1": 0.23341386359412747
+                },
+                "span_multiset": {
+                  "tp": 59,
+                  "fp": 1950,
+                  "fn": 3423,
+                  "precision": 0.02936784469885515,
+                  "recall": 0.01694428489373923,
+                  "f1": 0.02148971043525769
+                }
+              }
+            },
+            "science": {
+              "samples": 450,
+              "metrics": {
+                "entity_set": {
+                  "tp": 506,
+                  "fp": 1048,
+                  "fn": 1975,
+                  "precision": 0.3256113256113256,
+                  "recall": 0.20395002015316405,
+                  "f1": 0.25080545229244117
+                },
+                "span_multiset": {
+                  "tp": 92,
+                  "fp": 1490,
+                  "fn": 2446,
+                  "precision": 0.05815423514538559,
+                  "recall": 0.036249014972419225,
+                  "f1": 0.04466019417475728
+                }
+              }
+            }
+          },
+          "low_rank_comparisons": {
+            "16": {
+              "candidate": "ta_l1_r16",
+              "macro_f1": {
+                "entity_set": 0.2542035282852188,
+                "span_multiset": 0.03184855898649548
+              },
+              "dense_minus_low_rank_macro_f1": {
+                "entity_set": -0.0018622807317524304,
+                "span_multiset": -0.000707202073358601
+              },
+              "dense_minus_low_rank_per_scene": {
+                "ai": {
+                  "entity_set": -0.009551141105865107,
+                  "span_multiset": -0.002051239505278947
+                },
+                "literature": {
+                  "entity_set": -0.0018891606235917346,
+                  "span_multiset": -0.0051646753616699445
+                },
+                "music": {
+                  "entity_set": 0.005514922366504527,
+                  "span_multiset": -0.0010229891055961726
+                },
+                "politics": {
+                  "entity_set": 0.002002775146139335,
+                  "span_multiset": 0.000769972158267504
+                },
+                "science": {
+                  "entity_set": -0.00538879944194931,
+                  "span_multiset": 0.003932921447484548
+                }
+              }
+            },
+            "18": {
+              "candidate": "ta_l1_r18",
+              "macro_f1": {
+                "entity_set": 0.2542624362605149,
+                "span_multiset": 0.0303237160592047
+              },
+              "dense_minus_low_rank_macro_f1": {
+                "entity_set": -0.001921188707048549,
+                "span_multiset": 0.0008176408539321799
+              },
+              "dense_minus_low_rank_per_scene": {
+                "ai": {
+                  "entity_set": -0.005757447226221207,
+                  "span_multiset": -0.0007651513186078228
+                },
+                "literature": {
+                  "entity_set": 0.002204053138723905,
+                  "span_multiset": 0.0011350005924069886
+                },
+                "music": {
+                  "entity_set": 0.0010376524003637422,
+                  "span_multiset": -0.0009456988123477048
+                },
+                "politics": {
+                  "entity_set": 0.0017292224635956643,
+                  "span_multiset": 0.001066661565819322
+                },
+                "science": {
+                  "entity_set": -0.008819424311704904,
+                  "span_multiset": 0.0035973922423901267
+                }
+              }
+            }
+          }
+        },
+        "dare_p0p1_l1_dense": {
+          "config": {
+            "name": "dare_p0p1_l1_dense",
+            "drop_rate": 0.1,
+            "lambda_value": 1.0
+          },
+          "macro_f1": {
+            "entity_set": 0.2549811888599314,
+            "span_multiset": 0.030546707533660372
+          },
+          "diagnostic_file_bytes": 335557181,
+          "diagnostic_payload_bytes": 335544320,
+          "per_scene": {
+            "ai": {
+              "samples": 350,
+              "metrics": {
+                "entity_set": {
+                  "tp": 248,
+                  "fp": 1002,
+                  "fn": 1283,
+                  "precision": 0.1984,
+                  "recall": 0.1619856303069889,
+                  "f1": 0.17835311039194535
+                },
+                "span_multiset": {
+                  "tp": 28,
+                  "fp": 1239,
+                  "fn": 1521,
+                  "precision": 0.022099447513812154,
+                  "recall": 0.018076178179470628,
+                  "f1": 0.019886363636363636
+                }
+              }
+            },
+            "literature": {
+              "samples": 400,
+              "metrics": {
+                "entity_set": {
+                  "tp": 544,
+                  "fp": 907,
+                  "fn": 1558,
+                  "precision": 0.3749138525155066,
+                  "recall": 0.2588011417697431,
+                  "f1": 0.3062200956937799
+                },
+                "span_multiset": {
+                  "tp": 70,
+                  "fp": 1397,
+                  "fn": 2060,
+                  "precision": 0.047716428084526245,
+                  "recall": 0.03286384976525822,
+                  "f1": 0.03892132332499305
+                }
+              }
+            },
+            "music": {
+              "samples": 380,
+              "metrics": {
+                "entity_set": {
+                  "tp": 580,
+                  "fp": 696,
+                  "fn": 2071,
+                  "precision": 0.45454545454545453,
+                  "recall": 0.2187853640135798,
+                  "f1": 0.29539088362617777
+                },
+                "span_multiset": {
+                  "tp": 64,
+                  "fp": 1225,
+                  "fn": 2615,
+                  "precision": 0.04965089216446858,
+                  "recall": 0.023889511011571482,
+                  "f1": 0.03225806451612903
+                }
+              }
+            },
+            "politics": {
+              "samples": 541,
+              "metrics": {
+                "entity_set": {
+                  "tp": 635,
+                  "fp": 1328,
+                  "fn": 2780,
+                  "precision": 0.3234844625573102,
+                  "recall": 0.18594436310395315,
+                  "f1": 0.23614726664187433
+                },
+                "span_multiset": {
+                  "tp": 58,
+                  "fp": 1948,
+                  "fn": 3424,
+                  "precision": 0.028913260219341975,
+                  "recall": 0.01665709362435382,
+                  "f1": 0.021137026239067054
+                }
+              }
+            },
+            "science": {
+              "samples": 450,
+              "metrics": {
+                "entity_set": {
+                  "tp": 526,
+                  "fp": 1058,
+                  "fn": 1955,
+                  "precision": 0.33207070707070707,
+                  "recall": 0.21201128577186618,
+                  "f1": 0.25879458794587945
+                },
+                "span_multiset": {
+                  "tp": 84,
+                  "fp": 1523,
+                  "fn": 2454,
+                  "precision": 0.0522713130056005,
+                  "recall": 0.03309692671394799,
+                  "f1": 0.040530759951749096
+                }
+              }
+            }
+          },
+          "low_rank_comparisons": {
+            "16": {
+              "candidate": "dare_p0p1_l1_r16",
+              "macro_f1": {
+                "entity_set": 0.25548466816886384,
+                "span_multiset": 0.03178138602381723
+              },
+              "dense_minus_low_rank_macro_f1": {
+                "entity_set": -0.0005034793089324641,
+                "span_multiset": -0.0012346784901568555
+              },
+              "dense_minus_low_rank_per_scene": {
+                "ai": {
+                  "entity_set": -0.008877879565013042,
+                  "span_multiset": -0.0027444708756589956
+                },
+                "literature": {
+                  "entity_set": 0.0028998931051473775,
+                  "span_multiset": -0.003359622433004167
+                },
+                "music": {
+                  "entity_set": -0.004710845773618799,
+                  "span_multiset": -0.0029797910086633225
+                },
+                "politics": {
+                  "entity_set": 0.002746119980139544,
+                  "span_multiset": 0.0011914233378884503
+                },
+                "science": {
+                  "entity_set": 0.005425315708682654,
+                  "span_multiset": 0.00171906852865375
+                }
+              }
+            },
+            "18": {
+              "candidate": "dare_p0p1_l1_r18",
+              "macro_f1": {
+                "entity_set": 0.25403192561715726,
+                "span_multiset": 0.030527519371002763
+              },
+              "dense_minus_low_rank_macro_f1": {
+                "entity_set": 0.0009492632427741121,
+                "span_multiset": 1.9188162657609448e-05
+              },
+              "dense_minus_low_rank_per_scene": {
+                "ai": {
+                  "entity_set": -0.0074589169757176,
+                  "span_multiset": 0.0007238370217433378
+                },
+                "literature": {
+                  "entity_set": 0.004957823604018308,
+                  "span_multiset": -0.00152188997140585
+                },
+                "music": {
+                  "entity_set": -0.004888091773264325,
+                  "span_multiset": 0.0001617756495292319
+                },
+                "politics": {
+                  "entity_set": 0.007042789029934049,
+                  "span_multiset": 0.0017373190648357212
+                },
+                "science": {
+                  "entity_set": 0.005092712328900184,
+                  "span_multiset": -0.0010051009514143935
+                }
+              }
+            }
+          }
+        },
+        "dare_p0p3_l1_dense": {
+          "config": {
+            "name": "dare_p0p3_l1_dense",
+            "drop_rate": 0.3,
+            "lambda_value": 1.0
+          },
+          "macro_f1": {
+            "entity_set": 0.25512690119821263,
+            "span_multiset": 0.03370606910329313
+          },
+          "diagnostic_file_bytes": 335557181,
+          "diagnostic_payload_bytes": 335544320,
+          "per_scene": {
+            "ai": {
+              "samples": 350,
+              "metrics": {
+                "entity_set": {
+                  "tp": 255,
+                  "fp": 993,
+                  "fn": 1276,
+                  "precision": 0.20432692307692307,
+                  "recall": 0.16655780535597647,
+                  "f1": 0.18351925152932708
+                },
+                "span_multiset": {
+                  "tp": 37,
+                  "fp": 1229,
+                  "fn": 1512,
+                  "precision": 0.029225908372827805,
+                  "recall": 0.023886378308586184,
+                  "f1": 0.026287744227353464
+                }
+              }
+            },
+            "literature": {
+              "samples": 400,
+              "metrics": {
+                "entity_set": {
+                  "tp": 545,
+                  "fp": 936,
+                  "fn": 1557,
+                  "precision": 0.3679945982444294,
+                  "recall": 0.2592768791627022,
+                  "f1": 0.3042143455205135
+                },
+                "span_multiset": {
+                  "tp": 77,
+                  "fp": 1420,
+                  "fn": 2053,
+                  "precision": 0.05143620574482298,
+                  "recall": 0.03615023474178404,
+                  "f1": 0.042459332781913425
+                }
+              }
+            },
+            "music": {
+              "samples": 380,
+              "metrics": {
+                "entity_set": {
+                  "tp": 593,
+                  "fp": 708,
+                  "fn": 2058,
+                  "precision": 0.4558032282859339,
+                  "recall": 0.22368917389664278,
+                  "f1": 0.30010121457489874
+                },
+                "span_multiset": {
+                  "tp": 76,
+                  "fp": 1238,
+                  "fn": 2603,
+                  "precision": 0.0578386605783866,
+                  "recall": 0.028368794326241134,
+                  "f1": 0.03806661657901327
+                }
+              }
+            },
+            "politics": {
+              "samples": 541,
+              "metrics": {
+                "entity_set": {
+                  "tp": 623,
+                  "fp": 1359,
+                  "fn": 2792,
+                  "precision": 0.3143289606458123,
+                  "recall": 0.18243045387994145,
+                  "f1": 0.23086900129701687
+                },
+                "span_multiset": {
+                  "tp": 59,
+                  "fp": 1969,
+                  "fn": 3423,
+                  "precision": 0.029092702169625246,
+                  "recall": 0.01694428489373923,
+                  "f1": 0.021415607985480943
+                }
+              }
+            },
+            "science": {
+              "samples": 450,
+              "metrics": {
+                "entity_set": {
+                  "tp": 519,
+                  "fp": 1040,
+                  "fn": 1962,
+                  "precision": 0.33290570878768444,
+                  "recall": 0.20918984280532044,
+                  "f1": 0.256930693069307
+                },
+                "span_multiset": {
+                  "tp": 83,
+                  "fp": 1498,
+                  "fn": 2455,
+                  "precision": 0.05249841872232764,
+                  "recall": 0.032702915681639085,
+                  "f1": 0.04030104394270454
+                }
+              }
+            }
+          },
+          "low_rank_comparisons": {
+            "16": {
+              "candidate": "dare_p0p3_l1_r16",
+              "macro_f1": {
+                "entity_set": 0.25442402524424707,
+                "span_multiset": 0.03177006700152243
+              },
+              "dense_minus_low_rank_macro_f1": {
+                "entity_set": 0.0007028759539655649,
+                "span_multiset": 0.0019360021017707021
+              },
+              "dense_minus_low_rank_per_scene": {
+                "ai": {
+                  "entity_set": 0.004328500084240378,
+                  "span_multiset": 0.006344724284333518
+                },
+                "literature": {
+                  "entity_set": 0.001133113027516286,
+                  "span_multiset": 0.0009425876947282627
+                },
+                "music": {
+                  "entity_set": -0.0025603823832761607,
+                  "span_multiset": 0.004942400769728454
+                },
+                "politics": {
+                  "entity_set": 0.0008394154982002966,
+                  "span_multiset": 0.0010999903544270696
+                },
+                "science": {
+                  "entity_set": -0.00022626645685297486,
+                  "span_multiset": -0.0036496925943638042
+                }
+              }
+            },
+            "18": {
+              "candidate": "dare_p0p3_l1_r18",
+              "macro_f1": {
+                "entity_set": 0.2559479272195718,
+                "span_multiset": 0.03270730285848971
+              },
+              "dense_minus_low_rank_macro_f1": {
+                "entity_set": -0.0008210260213591947,
+                "span_multiset": 0.0009987662448034187
+              },
+              "dense_minus_low_rank_per_scene": {
+                "ai": {
+                  "entity_set": -0.0020108344305583004,
+                  "span_multiset": 0.00439508886012183
+                },
+                "literature": {
+                  "entity_set": 0.0024441853631659294,
+                  "span_multiset": 0.004681555004135647
+                },
+                "music": {
+                  "entity_set": 0.0008886161497018708,
+                  "span_multiset": 0.0013739802382241317
+                },
+                "politics": {
+                  "entity_set": -0.007803383562203697,
+                  "span_multiset": -0.0023634298780639586
+                },
+                "science": {
+                  "entity_set": 0.002376286373098224,
+                  "span_multiset": -0.0030933630004005702
+                }
+              }
+            }
+          }
+        }
+      },
+      "numerical": {
+        "module_count": 32,
+        "per_module": {
+          "model.layers.0.self_attn.q_proj": {
+            "dense_relative": 6.596826095768894e-08,
+            "thin_qr_untruncated_relative": 5.190668093491553e-06,
+            "fp32_truncated_relative": 5.902475574480271e-06,
+            "bf16_deployment_relative": 0.00032724910311781094
+          },
+          "model.layers.0.self_attn.v_proj": {
+            "dense_relative": 6.501899270195157e-08,
+            "thin_qr_untruncated_relative": 4.792402307632741e-06,
+            "fp32_truncated_relative": 5.479656147621955e-06,
+            "bf16_deployment_relative": 0.00018071443870752333
+          },
+          "model.layers.1.self_attn.q_proj": {
+            "dense_relative": 6.678556870484863e-08,
+            "thin_qr_untruncated_relative": 6.4411844417551875e-06,
+            "fp32_truncated_relative": 7.557574478781945e-06,
+            "bf16_deployment_relative": 0.0003096151053829966
+          },
+          "model.layers.1.self_attn.v_proj": {
+            "dense_relative": 6.651159962930254e-08,
+            "thin_qr_untruncated_relative": 6.3976088875459925e-06,
+            "fp32_truncated_relative": 6.859444568061723e-06,
+            "bf16_deployment_relative": 0.0002433127658189119
+          },
+          "model.layers.10.self_attn.q_proj": {
+            "dense_relative": 6.557603927400171e-08,
+            "thin_qr_untruncated_relative": 5.518980449434562e-06,
+            "fp32_truncated_relative": 5.989089665869138e-06,
+            "bf16_deployment_relative": 0.00018632602660554004
+          },
+          "model.layers.10.self_attn.v_proj": {
+            "dense_relative": 6.57554168800896e-08,
+            "thin_qr_untruncated_relative": 8.174360941338184e-06,
+            "fp32_truncated_relative": 8.416447200676952e-06,
+            "bf16_deployment_relative": 0.0002660543831152797
+          },
+          "model.layers.11.self_attn.q_proj": {
+            "dense_relative": 6.561711131528648e-08,
+            "thin_qr_untruncated_relative": 5.812548441950394e-06,
+            "fp32_truncated_relative": 6.46547057973858e-06,
+            "bf16_deployment_relative": 0.0004499677936561959
+          },
+          "model.layers.11.self_attn.v_proj": {
+            "dense_relative": 6.406972679897987e-08,
+            "thin_qr_untruncated_relative": 5.184153448008314e-06,
+            "fp32_truncated_relative": 5.111426597515794e-06,
+            "bf16_deployment_relative": 0.00018155757247438015
+          },
+          "model.layers.12.self_attn.q_proj": {
+            "dense_relative": 6.649585080499669e-08,
+            "thin_qr_untruncated_relative": 4.1271120099825714e-06,
+            "fp32_truncated_relative": 4.4553829831237485e-06,
+            "bf16_deployment_relative": 0.00030219197818329944
+          },
+          "model.layers.12.self_attn.v_proj": {
+            "dense_relative": 6.565742506316346e-08,
+            "thin_qr_untruncated_relative": 5.399668515532238e-06,
+            "fp32_truncated_relative": 6.200214765124612e-06,
+            "bf16_deployment_relative": 0.00017454055083417492
+          },
+          "model.layers.13.self_attn.q_proj": {
+            "dense_relative": 6.656130596871179e-08,
+            "thin_qr_untruncated_relative": 6.779152487705806e-06,
+            "fp32_truncated_relative": 8.166856508119669e-06,
+            "bf16_deployment_relative": 0.0002388712474647858
+          },
+          "model.layers.13.self_attn.v_proj": {
+            "dense_relative": 6.482488335849629e-08,
+            "thin_qr_untruncated_relative": 5.8365429758062285e-06,
+            "fp32_truncated_relative": 6.149696320336129e-06,
+            "bf16_deployment_relative": 0.00021009541165324482
+          },
+          "model.layers.14.self_attn.q_proj": {
+            "dense_relative": 6.494548169819133e-08,
+            "thin_qr_untruncated_relative": 9.253064034536316e-06,
+            "fp32_truncated_relative": 9.58211966923909e-06,
+            "bf16_deployment_relative": 0.0003360186321178426
+          },
+          "model.layers.14.self_attn.v_proj": {
+            "dense_relative": 6.480354193305108e-08,
+            "thin_qr_untruncated_relative": 5.747467231372431e-06,
+            "fp32_truncated_relative": 6.162874095229374e-06,
+            "bf16_deployment_relative": 0.00025884585023507907
+          },
+          "model.layers.15.self_attn.q_proj": {
+            "dense_relative": 6.642584470693618e-08,
+            "thin_qr_untruncated_relative": 4.200659786190244e-06,
+            "fp32_truncated_relative": 4.450499145930432e-06,
+            "bf16_deployment_relative": 0.00020649569243667295
+          },
+          "model.layers.15.self_attn.v_proj": {
+            "dense_relative": 6.515505127102302e-08,
+            "thin_qr_untruncated_relative": 5.966212987969136e-06,
+            "fp32_truncated_relative": 6.440512584764954e-06,
+            "bf16_deployment_relative": 0.00021069787476966708
+          },
+          "model.layers.2.self_attn.q_proj": {
+            "dense_relative": 6.677775414729765e-08,
+            "thin_qr_untruncated_relative": 7.636457740900135e-06,
+            "fp32_truncated_relative": 9.045443334484875e-06,
+            "bf16_deployment_relative": 0.0003387721064839038
+          },
+          "model.layers.2.self_attn.v_proj": {
+            "dense_relative": 6.509956039465283e-08,
+            "thin_qr_untruncated_relative": 6.577482109481772e-06,
+            "fp32_truncated_relative": 6.577403449200299e-06,
+            "bf16_deployment_relative": 0.00035226919290418953
+          },
+          "model.layers.3.self_attn.q_proj": {
+            "dense_relative": 6.606197192226622e-08,
+            "thin_qr_untruncated_relative": 6.497089312388874e-06,
+            "fp32_truncated_relative": 7.043517642329241e-06,
+            "bf16_deployment_relative": 0.00025630050908143374
+          },
+          "model.layers.3.self_attn.v_proj": {
+            "dense_relative": 6.448840318246762e-08,
+            "thin_qr_untruncated_relative": 5.92388739462242e-06,
+            "fp32_truncated_relative": 6.137657787921791e-06,
+            "bf16_deployment_relative": 0.0003040679995837082
+          },
+          "model.layers.4.self_attn.q_proj": {
+            "dense_relative": 6.585645722946584e-08,
+            "thin_qr_untruncated_relative": 5.276220293200824e-06,
+            "fp32_truncated_relative": 6.254588416903276e-06,
+            "bf16_deployment_relative": 0.00047819349396535475
+          },
+          "model.layers.4.self_attn.v_proj": {
+            "dense_relative": 6.39228930303811e-08,
+            "thin_qr_untruncated_relative": 4.8703786430023206e-06,
+            "fp32_truncated_relative": 5.067311403662528e-06,
+            "bf16_deployment_relative": 0.00016817326235492615
+          },
+          "model.layers.5.self_attn.q_proj": {
+            "dense_relative": 6.701328557834218e-08,
+            "thin_qr_untruncated_relative": 4.7778767811413986e-06,
+            "fp32_truncated_relative": 5.991881384417186e-06,
+            "bf16_deployment_relative": 0.0003277711171839964
+          },
+          "model.layers.5.self_attn.v_proj": {
+            "dense_relative": 6.47184264800588e-08,
+            "thin_qr_untruncated_relative": 3.852676337588493e-06,
+            "fp32_truncated_relative": 4.128811284541995e-06,
+            "bf16_deployment_relative": 0.0002378583719200655
+          },
+          "model.layers.6.self_attn.q_proj": {
+            "dense_relative": 6.69754569392725e-08,
+            "thin_qr_untruncated_relative": 4.354004384135566e-06,
+            "fp32_truncated_relative": 4.5769810278174845e-06,
+            "bf16_deployment_relative": 0.00030208852190824145
+          },
+          "model.layers.6.self_attn.v_proj": {
+            "dense_relative": 6.360330285273033e-08,
+            "thin_qr_untruncated_relative": 4.882316087525067e-06,
+            "fp32_truncated_relative": 4.921530715112262e-06,
+            "bf16_deployment_relative": 0.00022281493132292183
+          },
+          "model.layers.7.self_attn.q_proj": {
+            "dense_relative": 6.543622848169076e-08,
+            "thin_qr_untruncated_relative": 4.818183187658246e-06,
+            "fp32_truncated_relative": 4.984574110461458e-06,
+            "bf16_deployment_relative": 0.0002876671971539561
+          },
+          "model.layers.7.self_attn.v_proj": {
+            "dense_relative": 6.488486145315387e-08,
+            "thin_qr_untruncated_relative": 6.364140440844749e-06,
+            "fp32_truncated_relative": 6.542553118930776e-06,
+            "bf16_deployment_relative": 0.00024214078130503516
+          },
+          "model.layers.8.self_attn.q_proj": {
+            "dense_relative": 6.532457372853325e-08,
+            "thin_qr_untruncated_relative": 4.823477552524657e-06,
+            "fp32_truncated_relative": 4.7990868324262795e-06,
+            "bf16_deployment_relative": 0.00046618249250470346
+          },
+          "model.layers.8.self_attn.v_proj": {
+            "dense_relative": 6.565060541488254e-08,
+            "thin_qr_untruncated_relative": 4.951286753406483e-06,
+            "fp32_truncated_relative": 5.377071207945124e-06,
+            "bf16_deployment_relative": 0.00017902386514975695
+          },
+          "model.layers.9.self_attn.q_proj": {
+            "dense_relative": 6.564238507079918e-08,
+            "thin_qr_untruncated_relative": 3.9628807841136315e-06,
+            "fp32_truncated_relative": 4.27027402064756e-06,
+            "bf16_deployment_relative": 0.00023470225861178318
+          },
+          "model.layers.9.self_attn.v_proj": {
+            "dense_relative": 6.58742196474578e-08,
+            "thin_qr_untruncated_relative": 3.7398236617822704e-06,
+            "fp32_truncated_relative": 3.845381356418228e-06,
+            "bf16_deployment_relative": 0.00024297524615287273
+          }
+        },
+        "max_errors": {
+          "dense_relative": 6.701328557834218e-08,
+          "thin_qr_untruncated_relative": 9.253064034536316e-06,
+          "fp32_truncated_relative": 9.58211966923909e-06,
+          "bf16_deployment_relative": 0.00047819349396535475
+        },
+        "checks": {
+          "dense_relative": true,
+          "fp32_truncated_relative": true,
+          "bf16_deployment_relative": true,
+          "thin_qr_untruncated_relative": true
+        },
+        "tolerances": {
+          "dense_relative": 1e-06,
+          "fp32_truncated_relative": 0.0001,
+          "bf16_deployment_relative": 0.01
+        },
+        "passed": true
+      },
+      "samples": 6363
+    }
+  },
+  "_record_export": {
+    "source": "artifacts/followup_20261203_v1/summary/dense_diagnostics.json",
+    "source_sha256": "1f424dc3c7c6e0628416cf6a2da8d8d81273ca4fade2f2a6a92285a1f38fe9aa",
+    "view": "selected aggregate/statistical fields; raw inputs and bulk hash/path inventories omitted",
+    "not_a_raw_reproducibility_archive": true
+  }
+}
